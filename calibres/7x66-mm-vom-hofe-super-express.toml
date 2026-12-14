@@ -3,7 +3,14 @@ name = "7x66 mm Vom Hofe Super Express"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7x66", "7mm se", "7x66se"]
+aliases = [
+  "7x66",
+  "7mm se",
+  "7x66se",
+  "7 mm super express vom hofe",
+  "7x66 super express vom hofe",
+  "7x66 se vom hofe",
+]
 
 origin = "DE"
 origin_sources = [
@@ -26,7 +33,10 @@ neck = 8.17
 case_length = 66.0
 overall_length = 84.0
 bullet = 7.24
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page42.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page42.pdf",
+  "book:krcma p. 153",
+]
 
 [introduced]
 year = 1956

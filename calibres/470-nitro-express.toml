@@ -3,7 +3,14 @@ name = ".470 Nitro Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["470ne"]
+aliases = [
+  "470ne",
+  "500/470 nitro express",
+  "470 nitro express 3 1/4",
+  "470 rigby",
+  "11.9x82r",
+  "12x82.5r",
+]
 
 origin = "GB"
 origin_sources = [
@@ -26,12 +33,13 @@ neck_base = 12.85
 shoulder_angle = 7.2
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page119.pdf"]
 neck = 12.8
-case_length = 83.0
-overall_length = 101.0
+case_length = 82.55
+overall_length = 101.09
 bullet = 12.0
 sources = [
   "https://en.wikipedia.org/wiki/.470_Nitro_Express",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page119.pdf",
+  "book:krcma p. 470",
 ]
 
 [introduced]

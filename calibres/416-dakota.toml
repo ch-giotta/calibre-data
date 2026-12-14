@@ -32,6 +32,7 @@ bullet = 10.57
 sources = [
   "book:cotw-18 p. 453",
   "https://loaddata.com/Cartridge/416-Dakota-Hornady-Handbook-of-Cartridge-Reloading-7th-8th-Editions/1737",
+  "book:krcma p. 420",
 ]
 
 [introduced]

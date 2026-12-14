@@ -4,7 +4,7 @@ name = "8x52 mm R Siamese Type 66"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["8x52r", "8x52r siamese"]
+aliases = ["8x52r", "8x52r siamese", "8x52 r mauser siamese", "8 mm mod. 66", "8 mm mauser siamese"]
 
 origin = "TH"
 origin_sources = ["https://municion.org/producto/8-x-52-r-siamese-type-66/"]

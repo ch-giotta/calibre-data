@@ -4,7 +4,7 @@ name = ".38-45 Bullard"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["38-45 bullard"]
+aliases = ["38-45 bullard", "38-45-190 bullard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/38-45-190-bullard/"]
@@ -24,7 +24,7 @@ cite.flat = ["https://municion.org/producto/38-45-190-bullard/"]
 # A straight, tapered case: there is no shoulder on municion.org's drawing
 # (https://municion.org/producto/38-45-190-bullard/) or naboje.org's photo (https://naboje.org/node/19456).
 # COTW 18 prints a .448 in. "shoulder" Ø, probably the body just below the mouth.
-sources = ["book:cotw-18 p. 250"]
+sources = ["book:cotw-18 p. 250", "book:krcma p. 397"]
 
 [introduced]
 # COTW: introduced about 1887.

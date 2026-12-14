@@ -1,0 +1,56 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Eric Danis's round of 2004 on the .50 BMG case (atlas p. 487), 3.2 mm shorter on the C.I.P.
+# sheets.
+name = ".510 DTC"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 487.
+profile = "spitzer"
+aliases = ["510 dtc europe", "510 dtc europ", "50 dan tec"]
+
+# The atlas names its French designer. The C.I.P. sheet names GB.
+origin = "FR"
+origin_sources = ["book:krcma p. 487"]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 20.42
+base = 20.38
+shoulder = 19.28
+shoulder_at = 72.04
+neck_at = 79.48
+neck_base = 14.22
+# Half the cone angle alpha on the C.I.P. sheet (37°33'42").
+shoulder_angle = 18.8
+neck = 14.22
+case_length = 96.14
+overall_length = 137.47
+bullet = 12.98
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page155.pdf",
+  "book:krcma p. 487",
+]
+
+[introduced]
+year = 2004
+sources = ["book:krcma p. 487"]
+
+[primer]
+# Not checked: the .50 BMG case it is made from takes the .50 BMG primer.
+size = "bmg-35"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 2.26
+ramp_top = 6.2
+groove_diameter = 17.27
+ramp_angle = 36.0
+groove_width = 1.8
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page155.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

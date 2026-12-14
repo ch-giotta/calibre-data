@@ -6,7 +6,14 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11x53r", "11x53r comblain"]
+aliases = [
+  "11x53r",
+  "11x53r comblain",
+  "11.4x50.5r",
+  "11x53 r comblain belgian",
+  "11 mm comblain belgian",
+  "11x51 r comblain belgian m. 71",
+]
 display_aliases = ["11x53 mm R Belgian Comblain M71"]
 
 origin = "BE"
@@ -31,7 +38,7 @@ bullet = 11.07
 # prints such a neck (H .38 in., 9.65 mm) behind a shoulder that starts at 38.86 mm (J 1.53 in.); on his own he is
 # not a source.
 unsourced = ["shoulder_at"]
-sources = ["book:cotw-18 p. 574"]
+sources = ["book:cotw-18 p. 574", "book:krcma p. 261"]
 
 [introduced]
 year = 1871

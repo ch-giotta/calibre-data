@@ -5,7 +5,13 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/103-x-65-r-banziger/).
 profile = "flat"
-aliases = ["10.3x65r", "10.3x65r baenziger"]
+aliases = [
+  "10.3x65r",
+  "10.3x65r baenziger",
+  "10.3x65 r bänzinger",
+  "10.35x65",
+  "10.3x65 r lancaster",
+]
 
 origin = "CH"
 origin_sources = ["https://naboje.org/node/12541"]
@@ -22,7 +28,7 @@ bullet = 10.74
 # flat: the drawing gives the flat tip as Ø 7,00 (whole millimetres).
 flat = 7.0
 cite.flat = ["https://municion.org/producto/103-x-65-r-banziger/"]
-sources = ["book:cotw-18 p. 652"]
+sources = ["book:cotw-18 p. 652", "book:krcma p. 247"]
 
 [introduced]
 unknown = "DWM listed the case in 1904; COTW 18 p. 646 gives no year of origin."

@@ -3,7 +3,7 @@ name = "7 mm Remington Ultra Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7rum"]
+aliases = ["7rum", "7 mm ultra mag"]
 
 origin = "US"
 origin_sources = [
@@ -23,13 +23,14 @@ neck_base = 8.18
 # C.I.P. 7 mm Rem. Ultra Mag.
 shoulder_angle = 30
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page41.pdf"]
-neck = 8.1
+neck = 8.18
 case_length = 72.4
 overall_length = 91.4
 bullet = 7.2
 sources = [
   "https://en.wikipedia.org/wiki/7mm_Remington_Ultra_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page41.pdf",
+  "book:krcma p. 154",
 ]
 
 [introduced]

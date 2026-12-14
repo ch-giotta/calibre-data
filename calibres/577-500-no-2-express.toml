@@ -6,7 +6,16 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["577/500 no 2", "577/500 no. 2"]
+aliases = [
+  "577/500 no 2",
+  "577/500 no. 2",
+  "500/no.2 express (577/500)",
+  "500-130-340 no.2 express",
+  "577/500 no.2 b.p. express",
+  "12.7 mm british-500 no. 2",
+  "13x72r",
+  "577/500 2 13/16",
+]
 display_aliases = [".577/500 No. 2 BPE"]
 
 origin = "GB"

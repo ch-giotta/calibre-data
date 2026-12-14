@@ -4,7 +4,7 @@ guns = ["rifle"]
 kind = "rimless"
 # Nose: COTW 18 (p. 615) gives the bullet's weight, not its nose; left pointed.
 profile = "spitzer"
-aliases = ["6x58"]
+aliases = ["6x58", "6x58 förster"]
 
 origin = "DE"
 origin_sources = ["https://naboje.org/node/13746"]
@@ -29,7 +29,11 @@ bullet = 6.17
 # shoulder_at from the drawing 06-058-BGC-020 (municion.org, filed as «6,2 x 58 Förster»): SL 41.80 on a case of
 # CL 57.93, taken from the mouth (case_length - (CL - SL)). Its rim, base, shoulder and neck are within 0.2 mm of the
 # book's and its case is 0.53 mm longer. naboje.org shows the same drawing with the C.I.P. letters (node 13746).
-sources = ["book:cotw-18 p. 651", "https://municion.org/producto/62-x-58-forster/"]
+sources = [
+  "book:cotw-18 p. 651",
+  "book:krcma p. 129",
+  "https://municion.org/producto/62-x-58-forster/",
+]
 
 [introduced]
 year = 1904

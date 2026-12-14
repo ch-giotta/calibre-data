@@ -1,0 +1,55 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Finnish hunting round: Mosin-Nagant M1891 rifles rebarrelled for an 8.22 mm bullet on the 7.62x54
+# mm R case (atlas p. 208).
+name = "8.2x53 mm R"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 208.
+profile = "round"
+aliases = ["8.2x54 r lapua", "8x53 r finnish"]
+
+origin = "FI"
+origin_sources = [
+  "book:krcma p. 208",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page45.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 14.4
+base = 12.42
+shoulder = 11.61
+shoulder_at = 39.61
+neck_at = 43.55
+neck_base = 8.9
+# Half the cone angle alpha on the C.I.P. sheet (37°57'24").
+shoulder_angle = 19.0
+neck = 8.82
+case_length = 53.3
+overall_length = 76.0
+bullet = 8.22
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page45.pdf",
+  "book:krcma p. 208",
+]
+
+[introduced]
+# The atlas: developed in the 1940s; the decade's first year is kept.
+year = 1940
+sources = ["book:krcma p. 208"]
+
+[primer]
+# Not checked.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.6
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page45.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

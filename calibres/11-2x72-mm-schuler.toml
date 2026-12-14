@@ -4,7 +4,7 @@ name = "11.2x72 mm Schüler"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["11.2x72", "11.2x72 schuler"]
+aliases = ["11.2x72", "11.2x72 schuler", "11x71.5", "444 schüler", "11.2 mm krieghof"]
 display_aliases = ["11.2x72 mm Mauser"]
 
 origin = "DE"
@@ -29,9 +29,10 @@ bullet = 11.18
 sources = ["book:cotw-18 p. 652", "https://municion.org/producto/112-x-72-schuler/"]
 
 [introduced]
-# COTW: listed in the 1911 Alpha catalogue, though the page also guesses 1920 to 1922; the earliest year is kept.
-year = 1911
-sources = ["book:cotw-18 p. 648"]
+# The atlas: introduced around 1907 for Krieghoff-Schüler rifles, in its Czech text (COTW: listed in the 1911
+# Alpha catalogue); the earliest year is kept.
+year = 1907
+sources = ["book:krcma p. 267", "book:cotw-18 p. 648"]
 
 [primer]
 # The table gives a .217 in. Berdan primer, within 0.2 mm of the large Boxer size.

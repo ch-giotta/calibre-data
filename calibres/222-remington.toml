@@ -2,7 +2,7 @@ name = ".222 Remington"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["222rem"]
+aliases = ["222rem", "5.56x43", "5.7x43"]
 
 origin = "US"
 origin_sources = [
@@ -31,6 +31,7 @@ sources = [
   "book:donnelly p. 148",
   "book:cotw-18 p. 175",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page84.pdf",
+  "book:krcma p. 303",
 ]
 
 [introduced]

@@ -4,7 +4,7 @@ name = ".338 Excaliber"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["338 excaliber", "338 a-square excaliber"]
+aliases = ["338 excaliber", "338 a-square excaliber", "338 excalibur"]
 
 origin = "US"
 origin_sources = ["https://naboje.org/node/12295"]

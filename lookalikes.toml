@@ -86,9 +86,10 @@ differ_by = ["rim", "length", "load"]
 calibres = [".45 ACP", ".45 Auto Rim", ".45 HP", ".450 SMC"]
 
 [[group]]
+# The 6x50 mm R Scheiring is the 5.6x50 mm R Magnum necked up (atlas p. 128).
 name = "5.6x50 mm Magnum"
-differ_by = ["rim"]
-calibres = ["5.6x50 mm Magnum", "5.6x50 mm R Magnum"]
+differ_by = ["rim", "bore"]
+calibres = ["5.6x50 mm Magnum", "5.6x50 mm R Magnum", "6x50 mm R Scheiring"]
 
 [[group]]
 name = "5.6x57 mm"
@@ -135,6 +136,30 @@ calibres = ["6x58 mm Forster", "6x58 mm R Forster", ".244 Halger Magnum"]
 name = "6x62 mm Frères"
 differ_by = ["rim"]
 calibres = ["6x62 mm Frères", "6x62 mm R Frères"]
+
+[[group]]
+# The atlas (p. 209): the rimless round was made after the rimmed one.
+name = "8.5x63 mm"
+differ_by = ["rim"]
+calibres = ["8.5x63 mm R", "8.5x63 mm"]
+
+[[group]]
+# Holland & Holland's flanged and belted rimless versions of one case (COTW 18 p. 577).
+name = ".240 Magnum"
+differ_by = ["rim"]
+calibres = [".240 Magnum Flanged", ".240 Belted Rimless Nitro Express"]
+
+[[group]]
+# The .303 British case shortened, for France (atlas p. 346).
+name = ".303 British"
+differ_by = ["length"]
+calibres = [".303 British", ".303 Sporting"]
+
+[[group]]
+# The 6.5x70 mm R case necked down to 6 mm with a slight shoulder (atlas p. 130).
+name = "6.5x70 mm R"
+differ_by = ["bore"]
+calibres = ["6.5x70 mm R", "6x70 mm R"]
 
 [[group]]
 name = "6.5x61 mm Mauser"
@@ -352,6 +377,12 @@ differ_by = ["length"]
 calibres = [".380 Short Revolver", ".380 Long Revolver"]
 
 [[group]]
+# C.I.P. 320 Short and 320 Long: case 16.60 against 20.50 mm, bullet 8.00 against 7.70 mm.
+name = ".320 Revolver"
+differ_by = ["length", "bore"]
+calibres = [".320 Revolver", ".320 Long"]
+
+[[group]]
 # COTW 18 p. 512: the .45 Webley has a slightly longer case, and the two interchange in most revolvers.
 name = ".450 Adams"
 differ_by = ["length", "bore"]
@@ -549,13 +580,16 @@ calibres = [".22 LR", ".21 Sharp"]
 # COTW 18 pp. 657 and 660: smokeless-only rounds for the Winchester 1903 and the Remington Model 16
 # autoloaders; they do not interchange.
 name = ".22 Winchester Automatic"
-differ_by = ["bore"]
+differ_by = ["bore", "length"]
 calibres = [".22 Winchester Automatic", ".22 Remington Automatic"]
 
 [[group]]
+# Flobert's ball caps: Wikipedia's Flobert page counts the BB and CB Caps as the 6 mm Flobert; the
+# atlas (pp. 61, 63) has the C.I.P. rounds as its European and modern versions. The 6 mm Flobert à
+# balle, the original by the atlas, has a wider rim and base (7.40 and 5.92 mm) than the others.
 name = ".22 BB Cap"
-differ_by = ["length", "seating"]
-calibres = [".22 BB Cap", ".22 CB Cap"]
+differ_by = ["bore", "length", "seating"]
+calibres = [".22 BB Cap", ".22 CB Cap", "5.6 mm Flobert à balle", "6 mm Flobert à balle", "6 mm ME Flobert Court"]
 
 [[group]]
 # COTW 18 p. 661: the short one fires in .25 Stevens rifles.
@@ -664,6 +698,29 @@ calibres = [".338 Lapua Magnum", ".33 XC"]
 name = ".416 Rigby"
 differ_by = ["rim"]
 calibres = [".416 Rigby", ".416 Rigby No. 2"]
+
+[[group]]
+name = "8x75 mm S"
+differ_by = ["rim"]
+calibres = ["8x75 mm S", "8x75 mm RS"]
+
+[[group]]
+# The .30 Carbine case shortened, for hunting in France (atlas p. 329).
+name = ".30 Carbine"
+differ_by = ["length"]
+calibres = [".30 Carbine", ".30 Court"]
+
+[[group]]
+# The .510 DTC is the .50 BMG case shortened (atlas p. 487), by 3.2 mm on the C.I.P. sheets.
+name = ".50 BMG"
+differ_by = ["length"]
+calibres = [".50 BMG", ".510 DTC"]
+
+[[group]]
+# COTW 18 p. 98: the 6 mm PPC is the .22 PPC case with its neck expanded.
+name = ".22 PPC-USA"
+differ_by = ["bore"]
+calibres = [".22 PPC-USA", "6 mm PPC"]
 
 [[group]]
 # Cannon rounds (catalogue only): loadings of one case that only their own gun fires, with another

@@ -4,7 +4,7 @@ name = "7.7 mm Bittner"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["7.7bittner", "7.7 bittner"]
+aliases = ["7.7bittner", "7.7 bittner", "7.7 mm repeating pistol system bittner"]
 
 origin = "AH"
 origin_sources = []

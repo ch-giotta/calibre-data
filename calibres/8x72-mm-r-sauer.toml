@@ -4,7 +4,18 @@ name = "8x72 mm R Sauer"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["8x72r", "8x72r sauer"]
+aliases = [
+  "8x72r",
+  "8x72r sauer",
+  "8x72 r s&s",
+  "express cartridge 8x72",
+  "8x72r/360",
+  "8.1x72 r/360",
+  "8x72 r brenneke",
+  "360x72",
+  "360/8x72",
+  "8x72 r sauer & sohn",
+]
 
 origin = "DE"
 origin_sources = [
@@ -21,7 +32,10 @@ case_length = 72.0
 overall_length = 98.0
 bullet = 8.09
 # L6 as printed on the sheet; COTW 18 p. 652 gives 3.40 in. (86.4 mm) for the factory round.
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page41.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page41.pdf",
+  "book:krcma p. 205",
+]
 
 [introduced]
 # COTW dates it by its old DWM case number to about 1910.

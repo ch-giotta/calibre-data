@@ -20,7 +20,10 @@ neck = 12.22
 case_length = 63.5
 overall_length = 84.84
 bullet = 11.66
-sources = ["https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=172"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=172",
+  "book:krcma p. 463",
+]
 
 [introduced]
 year = 1956

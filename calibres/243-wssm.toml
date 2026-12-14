@@ -3,7 +3,7 @@ name = ".243 WSSM"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["243wssm"]
+aliases = ["243wssm", "243 winchester super short magnum"]
 
 origin = "US"
 origin_sources = [
@@ -15,7 +15,7 @@ obsolete = true
 rare = true
 
 [mm]
-rim = 13.6
+rim = 13.49
 base = 14.1
 shoulder = 13.8
 shoulder_at = 29.21
@@ -24,7 +24,7 @@ neck_base = 7.29
 # C.I.P. 243 Win. Super Short Mag.
 shoulder_angle = 28
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf"]
-neck = 7.4
+neck = 7.29
 case_length = 42.4
 overall_length = 60.0
 bullet = 6.2
@@ -35,6 +35,7 @@ cite.nose = ["https://municion.org/producto/243-winchester-super-short-magnum/"]
 sources = [
   "https://en.wikipedia.org/wiki/.243_Winchester_Super_Short_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page89.pdf",
+  "book:krcma p. 308",
 ]
 
 [introduced]

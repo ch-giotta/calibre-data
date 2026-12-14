@@ -5,7 +5,16 @@ name = ".56-46 Spencer"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["56-46", "56-46 spencer", "46 spencer"]
+aliases = [
+  "56-46",
+  "56-46 spencer",
+  "46 spencer",
+  "no. 56-caliber 46/100",
+  "46-100",
+  "56-46 spencer short case",
+  "eley's 56-46",
+  "56-46 spencer short neck",
+]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 742"]

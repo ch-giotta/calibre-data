@@ -3,7 +3,7 @@ name = ".348 Winchester"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["348win"]
+aliases = ["348win", "34 winchester", "348 w.c.f", "34 w.c.f", "8.5x58r"]
 
 origin = "US"
 origin_sources = [
@@ -25,13 +25,14 @@ cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-e
 neck = 9.61
 case_length = 57.3
 overall_length = 71.0
-bullet = 8.8
+bullet = 8.88
 # flat: the drawing gives the flat tip as Ø 4,00 (whole millimetres).
 flat = 4.0
 cite.flat = ["https://municion.org/producto/348-winchester/"]
 sources = [
   "https://en.wikipedia.org/wiki/.348_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page85.pdf",
+  "book:krcma p. 371",
 ]
 
 [introduced]

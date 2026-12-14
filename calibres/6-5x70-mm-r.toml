@@ -1,0 +1,49 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The sheet gives no shoulder: the body tapers to 7.52 mm at 60 mm (H1 at L2) and runs on as the
+# neck, so the file has none either.
+name = "6.5x70 mm R"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 145.
+profile = "round"
+aliases = ["6.6x70 r", "6.5x70r"]
+
+# The C.I.P. sheet names DE/AT. The atlas's Czech text has it developed by the firm Roth at the end
+# of the 19th century; Roth was in Vienna, so AT first.
+origin_candidates = ["AT", "DE"]
+origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page19.pdf"]
+# The atlas: still made for a time after the Second World War, quite obsolete today.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 10.7
+base = 9.0
+neck = 7.42
+case_length = 70.0
+overall_length = 90.0
+bullet = 6.64
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page19.pdf",
+  "book:krcma p. 145",
+]
+
+[introduced]
+unknown = "The atlas: developed towards the end of the 19th century, too broad a period to pick a year from."
+sources = ["book:krcma p. 145"]
+
+[primer]
+# Not checked; a 9 mm base takes a small rifle primer.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.52
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page19.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

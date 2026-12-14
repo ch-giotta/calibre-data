@@ -5,7 +5,16 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "flat"
-aliases = ["32-40", "32-40win", "32-40winchester"]
+aliases = [
+  "32-40",
+  "32-40win",
+  "32-40winchester",
+  "32-40-165 winchester",
+  "32-40-200 bullard",
+  "32-40 marlin",
+  "32-40 wcf",
+  "7.65x54r",
+]
 
 origin = "US"
 origin_sources = [

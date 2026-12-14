@@ -4,7 +4,7 @@ name = ".242 Rimless Nitro Express"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["242 rimless", "242 manton"]
+aliases = ["242 rimless", "242 manton", "242 vickers nitro express"]
 display_aliases = [".242 Manton"]
 
 origin = "GB"

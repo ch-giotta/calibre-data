@@ -4,7 +4,12 @@ name = ".476 Nitro Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["476 ne", "476 westley richards"]
+aliases = [
+  "476 ne",
+  "476 westley richards",
+  "500/476 nitro express 3",
+  "476 westley richards nitro express",
+]
 display_aliases = [".476 Westley Richards"]
 
 origin = "GB"

@@ -4,7 +4,7 @@ guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
 # The 40-60 Marlin (COTW 18 p. 219) used the same case with another load.
-aliases = ["40-65", "40-60 marlin"]
+aliases = ["40-65", "40-60 marlin", "40-65-260 winchester", "40-65 winchester & marlin"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.40-65_Winchester"]

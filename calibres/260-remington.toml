@@ -27,6 +27,7 @@ bullet = 6.7
 sources = [
   "book:cotw-18 p. 175",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page97.pdf",
+  "book:krcma p. 318",
 ]
 
 [introduced]

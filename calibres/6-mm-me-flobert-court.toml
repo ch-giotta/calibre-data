@@ -1,0 +1,45 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# A modern German 6 mm Flobert, a little smaller and weaker than the original (atlas p. 63).
+name = "6 mm ME Flobert Court"
+# Guns: book:krcma p. 63 (the original 6 mm Flobert's short and long guns, which the ME, its modern version, is taken to share).
+guns = ["handgun", "rifle"]
+kind = "rimfire"
+# Nose: atlas photo, p. 63 (a ball of 1.05 g).
+profile = "ball"
+aliases = ["6 mm me flobert short", "6 mm me"]
+
+origin = "DE"
+origin_sources = [
+  "book:krcma p. 63",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/6mm-me-flobert-court-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 7.25
+base = 5.75
+neck = 5.73
+case_length = 6.8
+overall_length = 9.2
+bullet = 5.65
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/6mm-me-flobert-court-en.pdf",
+  "book:krcma p. 63",
+]
+
+[introduced]
+# C.I.P. dates its sheet 24 January 1996; no earlier source found.
+year = 1996
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/6mm-me-flobert-court-en.pdf"]
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/6mm-me-flobert-court-en.pdf"]
+
+[bullet]
+# Not checked: the atlas does not name the bullet's metal.
+type = "lead"
+sources = []

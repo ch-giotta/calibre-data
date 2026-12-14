@@ -3,7 +3,7 @@ name = ".442 Webley"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["442webley", "442ric", "44webley", "10.5x17r"]
+aliases = ["442webley", "442ric", "44webley", "10.5x17r", "44 webley revolver", "44-18-200 webley"]
 
 origin = "GB"
 origin_sources = [

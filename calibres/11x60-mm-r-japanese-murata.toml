@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11x60r murata", "murata"]
+aliases = ["11x60r murata", "murata", "11 mm murata", "11 mm mourata"]
 
 origin = "JP"
 origin_sources = ["book:ammo-encyclopedia-2 p. 543"]

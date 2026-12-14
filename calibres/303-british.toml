@@ -6,7 +6,21 @@ kind = "rimmed"
 profile = "round"
 # Today: pointed, since the Mk VII round of 1910 (https://en.wikipedia.org/wiki/.303_British).
 profile_today = "spitzer"
-aliases = ["303", "303brit", "7.7x56r"]
+aliases = [
+  "303",
+  "303brit",
+  "7.7x56r",
+  "303 lee metford",
+  "303 vickers",
+  "7.7 mm breda",
+  "303 bren",
+  "7.7 mm patrone s.s. 274",
+  "7.7 mm mark 89",
+  "7.62x56r",
+  "7.7x56r enfield",
+  "7.7 mm patrone s.272 (e)",
+  "303 lee enfield m.1892",
+]
 
 origin = "GB"
 origin_sources = [
@@ -33,6 +47,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page74.pdf",
   "book:cotw-18 p. 608",
   "book:donnelly p. 347",
+  "book:krcma p. 347",
 ]
 
 [introduced]

@@ -8,7 +8,15 @@ name = ".32 S&W Long Wadcutter"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["32wc", "32swlwc", "32longwc", "32 s&w long wc", "32 s&w lwc"]
+aliases = [
+  "32wc",
+  "32swlwc",
+  "32longwc",
+  "32 s&w long wc",
+  "32 s&w lwc",
+  "32 smith & wesson long wad cutter",
+  "32x25 wad cutter",
+]
 display_aliases = [".32 S&W Long WC"]
 
 # the C.I.P. sheet gives "DE/FI"
@@ -22,7 +30,10 @@ neck = 8.56
 case_length = 23.27
 overall_length = 23.27
 bullet = 8.0
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page46.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page46.pdf",
+  "book:krcma p. 355",
+]
 
 [introduced]
 unknown = "C.I.P. sheet dated 1984-06-14 like the .32 S&W Long's; no launch year found"

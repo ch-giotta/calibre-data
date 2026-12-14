@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["35-30 maynard", "35-30 maynard 1882"]
+aliases = ["35-30 maynard", "35-30 maynard 1882", "35-30 maynard m. 1882", "35-30-250 maynard"]
 
 origin = "US"
 origin_sources = []

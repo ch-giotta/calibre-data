@@ -3,7 +3,7 @@ name = "9.3x53 mm R Swiss"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["9.3x53r swiss"]
+aliases = ["9.3x53r swiss", "9.3x53 r swiss m 26", "9.3 mm r swiss m.26"]
 
 origin = "CH"
 origin_sources = ["https://municion.org/producto/93-x-53-r-swiss-m-26/"]
@@ -25,7 +25,11 @@ case_length = 53.59
 overall_length = 71.88
 bullet = 9.27
 # The table gives both twins in one row; its rim thickness is left out, as it does not say whose it is.
-sources = ["book:cotw-18 p. 652", "https://municion.org/producto/93-x-53-r-swiss-m-26/"]
+sources = [
+  "book:cotw-18 p. 652",
+  "book:krcma p. 228",
+  "https://municion.org/producto/93-x-53-r-swiss-m-26/",
+]
 
 [introduced]
 # COTW: the mid-1920s, possibly 1925.

@@ -3,7 +3,7 @@ name = ".356 Winchester"
 guns = ["rifle"]
 kind = "semi-rimmed"
 profile = "flat"
-aliases = ["356win"]
+aliases = ["356win", "357 winchester"]
 
 origin = "US"
 origin_sources = [
@@ -34,6 +34,7 @@ cite.flat = ["https://municion.org/producto/356-winchester/"]
 sources = [
   "https://en.wikipedia.org/wiki/.356_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page90.pdf",
+  "book:krcma p. 376",
 ]
 
 [introduced]

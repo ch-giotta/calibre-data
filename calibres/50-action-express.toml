@@ -5,7 +5,7 @@ name = ".50 Action Express"
 guns = ["handgun"]
 kind = "rimless"
 profile = "flat"
-aliases = ["50ae"]
+aliases = ["50ae", "50 magnum", "12.7x33"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.50_Action_Express"]
@@ -21,7 +21,10 @@ bullet = 12.75
 # flat: the drawing gives the flat tip as Ø 8,00 (whole millimetres).
 flat = 8.0
 cite.flat = ["https://municion.org/producto/50-action-express-semi-rimmed/"]
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=66"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=66",
+  "book:krcma p. 475",
+]
 
 [introduced]
 year = 1988

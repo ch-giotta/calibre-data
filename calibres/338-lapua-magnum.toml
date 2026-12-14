@@ -2,7 +2,16 @@ name = ".338 Lapua Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["338lm", "338lapua", "338", "8.58x71", "8.58x70", "8.6x70", "338 lapua mag"]
+aliases = [
+  "338lm",
+  "338lapua",
+  "338",
+  "8.58x71",
+  "8.58x70",
+  "8.6x70",
+  "338 lapua mag",
+  "8.6x71 sniper",
+]
 
 origin = "FI"
 origin_sources = [
@@ -29,6 +38,7 @@ sources = [
   "book:hornady-10 p. 668",
   "book:cotw-18 p. 176",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page132.pdf",
+  "book:krcma p. 366",
 ]
 
 [introduced]

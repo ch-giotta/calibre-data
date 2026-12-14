@@ -884,10 +884,11 @@ def _read_calibre(f, countries, books=None):
     today = facts.get("today", {})
     if "jacket" in today:
         b = facts.get("bullet", {})
-        if b.get("type") not in JACKETED_BULLETS:
+        # A bare lead bullet may be jacketed today (the Kadettenpatrone: hard lead in 1897, jacketed later).
+        if b.get("type") not in JACKETED_BULLETS + ((LEAD,) if kind not in LOOSE else ()):
             f.problem(f.line("today", "jacket"), f"only a bullet with a jacket ({', '.join(JACKETED_BULLETS)}) "
-                                                 f"has a [today] jacket")
-        elif today["jacket"] == b.get("jacket", COPPER):
+                                                 f"or a lead bullet has a [today] jacket")
+        elif b.get("type") != LEAD and today["jacket"] == b.get("jacket", COPPER):
             f.problem(f.line("today", "jacket"), "[today] jacket is the original one: remove it")
     for k in TODAY_KEYS:
         if k in today and not _note_above(f, f.line("today", k)):

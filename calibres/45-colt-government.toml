@@ -4,7 +4,12 @@ name = ".45 Colt Government"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["45 colt government", "45 government revolver", "45 revolver ball"]
+aliases = [
+  "45 colt government",
+  "45 government revolver",
+  "45 revolver ball",
+  "45 colt gov't (45 s&w)",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/45-colt-government-model-1874/"]

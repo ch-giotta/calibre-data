@@ -3,7 +3,7 @@ name = ".22 LR"
 guns = ["rifle", "handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["22lr", "22", "kk", "22l.r."]
+aliases = ["22lr", "22", "kk", "22l.r.", "22 lang für büchsen", "22-5-40 long rifle rf"]
 display_aliases = [".22 Long Rifle", "KK"]
 
 origin = "US"
@@ -26,6 +26,7 @@ sources = [
   "book:janes-ammo-2002 p. 681",
   "book:cotw-18 p. 670",
   "book:tm-43-0001-27 p. 3-5",
+  "book:krcma p. 80",
 ]
 
 [introduced]

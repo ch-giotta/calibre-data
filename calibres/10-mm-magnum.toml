@@ -5,7 +5,7 @@ guns = ["handgun"]
 kind = "rimless"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/10-mm-auto-magnum/).
 profile = "flat"
-aliases = ["10mm magnum", "10 mm mag", "10mm mag"]
+aliases = ["10mm magnum", "10 mm mag", "10mm mag", "10 mm auto magnum", "10 mm amp"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/10-mm-auto-magnum/"]

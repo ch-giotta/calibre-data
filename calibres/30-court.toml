@@ -1,0 +1,50 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The .30 Carbine case shortened, so that surplus rounds could be used for hunting in France (atlas
+# p. 329).
+name = ".30 Court"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 329.
+profile = "round"
+aliases = ["30 short carbine", "7.62x31"]
+
+# The atlas has it made and used in France after the Second World War. The C.I.P. sheet names DE.
+origin = "FR"
+origin_sources = ["book:krcma p. 329"]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 9.14
+base = 9.06
+neck = 8.55
+case_length = 31.45
+overall_length = 41.35
+bullet = 7.85
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page107.pdf",
+  "book:krcma p. 329",
+]
+
+[introduced]
+unknown = "The atlas: developed after the Second World War; it gives no year."
+sources = ["book:krcma p. 329"]
+
+[primer]
+# Not checked: the .30 Carbine takes small rifle primers.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.27
+ramp_top = 2.9
+groove_diameter = 7.87
+ramp_angle = 37.0
+groove_width = 0.84
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page107.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

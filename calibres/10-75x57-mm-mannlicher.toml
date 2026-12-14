@@ -4,7 +4,14 @@ name = "10.75x57 mm Mannlicher"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["10.75x57"]
+aliases = [
+  "10.75x57",
+  "10.75x56.7",
+  "10.75x56 mannlicher",
+  "10.75x57 mauser",
+  "cartridge mod. 88-10.75",
+  "cartridge mod. 88/10.75",
+]
 
 origin = "AH"
 # Ammo Encyclopedia p. 446 names Austria, today's state; in 1900 that was Austria-Hungary.
@@ -23,7 +30,7 @@ overall_length = 77.47
 bullet = 10.77
 # shoulder_at estimated: a neck one calibre long and the shoulder at 32 degrees.
 unsourced = ["shoulder_at"]
-sources = ["book:cotw-18 p. 652"]
+sources = ["book:cotw-18 p. 652", "book:krcma p. 254"]
 
 [introduced]
 # COTW: around 1900, possibly earlier.

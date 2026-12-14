@@ -4,7 +4,7 @@ name = ".40-70 Winchester"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["40-70 winchester", "40-70 wcf"]
+aliases = ["40-70 winchester", "40-70 wcf", "40-70-330 winchester"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 441"]
@@ -25,7 +25,11 @@ overall_length = 72.39
 bullet = 10.29
 # shoulder_at: 1.75 in. on the dimension drawing in Bert H.'s post (2 June 2024) on the Winchester Arms
 # Collectors forum; its rim, base, shoulder and neck diameters and its case and overall lengths are COTW's to the thou.
-sources = ["book:cotw-18 p. 251", "https://winchestercollector.org/forum/winchester-swap-meet/wtb-40-70-wcf/"]
+sources = [
+  "book:cotw-18 p. 251",
+  "https://winchestercollector.org/forum/winchester-swap-meet/wtb-40-70-wcf/",
+  "book:krcma p. 405",
+]
 
 [introduced]
 year = 1894

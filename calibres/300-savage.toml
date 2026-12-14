@@ -3,7 +3,7 @@ name = ".300 Savage"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["300savage"]
+aliases = ["300savage", "7.67x48", "7.62x47.5"]
 
 origin = "US"
 origin_sources = [
@@ -29,6 +29,7 @@ bullet = 7.8
 sources = [
   "https://en.wikipedia.org/wiki/.300_Savage",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page120.pdf",
+  "book:krcma p. 340",
 ]
 
 [introduced]

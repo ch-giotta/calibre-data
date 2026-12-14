@@ -4,7 +4,7 @@ name = ".450 Assegai"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["450 assegai"]
+aliases = ["450 assegai", "450 walker"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/450-assegai/"]

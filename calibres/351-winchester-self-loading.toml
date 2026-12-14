@@ -3,7 +3,7 @@ name = ".351 Winchester Self-Loading"
 guns = ["rifle"]
 kind = "semi-rimmed"
 profile = "round"
-aliases = ["351wsl"]
+aliases = ["351wsl", "8.5x35 hr", "351 sl", "8.8x35", "9x35"]
 
 origin = "US"
 origin_sources = [
@@ -25,6 +25,7 @@ bullet = 8.94
 sources = [
   "https://en.wikipedia.org/wiki/.351_Winchester_Self-Loading",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/351-win-sl-en.pdf",
+  "book:krcma p. 375",
 ]
 
 [introduced]

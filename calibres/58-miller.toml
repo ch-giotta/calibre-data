@@ -5,7 +5,17 @@ name = ".58 Miller"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["58 miller", "58 allin", "58 miller rimfire"]
+aliases = [
+  "58 miller",
+  "58 allin",
+  "58 miller rimfire",
+  "58 springfield",
+  "58 allin, miller",
+  "58 miller short",
+  "58 rifled musket",
+  "58 storm-robert",
+  "58-60-530 musket",
+]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 745"]

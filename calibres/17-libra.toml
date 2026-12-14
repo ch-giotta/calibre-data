@@ -1,0 +1,57 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Libra's rimless .22 Hornet case necked down (atlas p. 290).
+name = ".17 Libra"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 290.
+profile = "spitzer"
+aliases = ["17 libra"]
+
+origin = "CZ"
+origin_sources = [
+  "book:krcma p. 290",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page76.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 7.65
+base = 7.56
+shoulder = 6.88
+shoulder_at = 21.78
+neck_at = 25.01
+neck_base = 4.9
+# Half the cone angle alpha on the C.I.P. sheet (34°04'50").
+shoulder_angle = 17.0
+neck = 4.9
+case_length = 30.1
+overall_length = 41.0
+bullet = 4.28
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page76.pdf",
+  "book:krcma p. 290",
+]
+
+[introduced]
+year = 1996
+sources = ["book:krcma p. 290"]
+
+[primer]
+# Not checked.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.24
+ramp_top = 3.5
+groove_diameter = 6.4
+ramp_angle = 20.0
+groove_width = 0.75
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page76.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

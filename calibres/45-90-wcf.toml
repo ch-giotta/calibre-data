@@ -3,7 +3,20 @@ name = ".45-90 WCF"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["45-90", "4590", "45-90wcf", "45-82", "45-85", "45-90hv"]
+aliases = [
+  "45-90",
+  "4590",
+  "45-90wcf",
+  "45-82",
+  "45-85",
+  "45-90hv",
+  "45-90 winchester",
+  "45-82 winchester",
+  "45-82-405 winchester",
+  "45-85 winchester",
+  "45-85-350 winchester",
+  "45-90-300 winchester",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/45-90-300-winchester-cf/"]

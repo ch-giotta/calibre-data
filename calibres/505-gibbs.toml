@@ -3,7 +3,7 @@ name = ".505 Gibbs"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["505gibbs"]
+aliases = ["505gibbs", "505 magnum gibbs", "505 rimless magnum (gibbs)", "505 gibbs magnum"]
 
 origin = "GB"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 12.8
 sources = [
   "https://en.wikipedia.org/wiki/.505_Gibbs",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page154.pdf",
+  "book:krcma p. 486",
 ]
 
 [introduced]

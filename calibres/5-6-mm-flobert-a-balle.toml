@@ -1,0 +1,47 @@
+# Measurements from the C.I.P. sheet «5,6mm (22) Flobert à balle» (maximum cartridge); the atlas
+# prints its rim, base, mouth, case length and bullet.
+# The atlas (p. 61) calls it the European version of the .22 BB Cap, loaded with smokeless powder.
+# Its sheet's case is 0.4 mm shorter than the .22 BB Cap's 7.2 mm, and its conical bullet stands
+# 5.9 mm out of it, where the BB Cap's ball stands 1.5 mm out.
+name = "5.6 mm Flobert à balle"
+# Guns: book:cotw-18 p. 656 (the .22 BB Cap's, of which the atlas, p. 61, calls this the European version).
+guns = ["rifle", "handgun"]
+kind = "rimfire"
+# Nose: atlas photo, p. 61 (a conical bullet).
+profile = "spitzer"
+aliases = ["22 flobert", "22 flobert cb", "5.6 mm (22) flobert ball", "5.6 mm flobert ball", "5.6 mm (22) flobert a balle"]
+
+# The C.I.P. sheet names IT/DE, and the atlas gives the same.
+origin_candidates = ["IT", "DE"]
+origin_sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page4.pdf",
+  "book:krcma p. 61",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 7.06
+base = 5.74
+neck = 5.73
+case_length = 6.8
+overall_length = 12.7
+bullet = 5.71
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page4.pdf",
+  "book:krcma p. 61",
+]
+
+[introduced]
+unknown = "The atlas gives no year."
+sources = ["book:krcma p. 61"]
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.12
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page4.pdf"]
+
+[bullet]
+# Not checked: the atlas does not name the bullet's metal.
+type = "lead"
+sources = []

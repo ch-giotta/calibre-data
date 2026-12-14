@@ -4,7 +4,17 @@ name = "5.45x39 mm"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["5.45x39", "545x39"]
+aliases = [
+  "5.45x39",
+  "545x39",
+  "5.45x39 kalašnikov",
+  "5.45 mm kalašnikov",
+  "5.45x39 m 74",
+  "5.45 mm m 74",
+  "5.45x39.5",
+  "5.45 mm sovietic",
+  "215 rws",
+]
 
 origin = "SU"
 origin_sources = [
@@ -29,6 +39,7 @@ bullet = 5.6
 sources = [
   "https://en.wikipedia.org/wiki/5.45×39mm",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page2.pdf",
+  "book:krcma p. 111",
 ]
 
 [introduced]

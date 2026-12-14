@@ -4,7 +4,14 @@ name = "7.35x51 mm Carcano"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.35carcano", "7.35x51"]
+aliases = [
+  "7.35carcano",
+  "7.35x51",
+  "7.35 mm breda",
+  "7.35 mm italian carcano",
+  "7.35x51 italian",
+  "7.35 mm finnish",
+]
 
 origin = "IT"
 origin_sources = ["https://en.wikipedia.org/wiki/7.35×51mm_Carcano"]

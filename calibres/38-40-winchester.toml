@@ -6,7 +6,30 @@ name = ".38-40 Winchester"
 guns = ["handgun", "rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["38-40", "38wcf"]
+aliases = [
+  "38-40",
+  "38wcf",
+  "38 c.l.m.r",
+  "38 winchester, marlin & colt",
+  "38 winchester, marlin & remington",
+  "38 colt l.m. rifle",
+  "38-40 dominion",
+  "38 colt lightning magazine rifle",
+  "38-40 marlin",
+  "38 colt m.r.",
+  "38 colt n.l.m.r.",
+  "38-40 w.c.f.",
+  "38/40 winchester",
+  "38 colt new l.m. rifle",
+  "38-40 winchester c.f.",
+  "38 marlin",
+  "38-40-160 winchester",
+  "38-40-180 winchester",
+  "38 winchester c.f.",
+  "10.1x33 (cal. no. 38) winchester",
+  "38 winchester h.v.",
+  "10.1x33.0-winchester 38",
+]
 
 origin = "US"
 origin_sources = [
@@ -35,6 +58,7 @@ cite.flat = ["https://municion.org/producto/38-40-winchester-cf/"]
 sources = [
   "https://en.wikipedia.org/wiki/.38-40_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page98.pdf",
+  "book:krcma p. 396",
 ]
 
 [introduced]

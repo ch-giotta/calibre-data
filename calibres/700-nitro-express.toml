@@ -3,7 +3,7 @@ name = ".700 Nitro Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["700ne"]
+aliases = ["700ne", "700 holland & holland nitro express", "700 nitro express 3 1/2"]
 
 origin = "GB"
 origin_sources = [
@@ -21,7 +21,10 @@ neck = 18.54
 case_length = 88.9
 overall_length = 106.68
 bullet = 17.78
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page131.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page131.pdf",
+  "book:krcma p. 495",
+]
 
 [introduced]
 year = 1988

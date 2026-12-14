@@ -348,9 +348,10 @@ class GapTests(unittest.TestCase):
         # The two Comblain rounds keep their estimates. The drawing with the sizes of the 11x53 is the Brazilian
         # Model 1889, whose page says it differs from the Belgian round in its shorter neck; three drawings of other
         # rounds fit the 11.4x50 and start the shoulder up to 6.4 mm apart. No drawing is cited for either.
-        for name, start, gaps in [
-                ("11.4x50 mm R Brazilian Comblain", 39.1, ("measurements", "shoulder_angle")),
-                ("11x53 mm R Comblain", 40.8, ("measurements", "shoulder_angle"))]:
+        for name, start, gaps, books in [
+                ("11.4x50 mm R Brazilian Comblain", 39.1, ("measurements", "shoulder_angle"), ["book:cotw-18 p. 574"]),
+                ("11x53 mm R Comblain", 40.8, ("measurements", "shoulder_angle"),
+                 ["book:cotw-18 p. 574", "book:krcma p. 261"])]:
             with self.subTest(name):
                 s = self.spec(name)
                 self.assertEqual(outline.gaps(s), gaps)
@@ -358,7 +359,7 @@ class GapTests(unittest.TestCase):
                 self.assertEqual(s["sh_at"], start)
                 self.assertEqual(cartridges.unsourced(name), ("shoulder_at",))
                 self.assertEqual(cartridges.shoulder_angle(name), cartridges.DEFAULT_SHOULDER_ANGLE)
-                self.assertEqual(cartridges.sources(name, "mm"), ["book:cotw-18 p. 574"])
+                self.assertEqual(cartridges.sources(name, "mm"), books)
         self.assertEqual(cartridges.rim_thickness("11.4x50 mm R Brazilian Comblain"), 2.16)  # .085 in., Donnelly
         self.assertEqual(cartridges.rim_thickness("11x53 mm R Comblain"), 2.08)
         self.assertEqual(cartridges.sources("11x53 mm R Comblain", "case_head"), ["book:cotw-18 p. 574"])
@@ -1061,7 +1062,7 @@ class OutlineTests(unittest.TestCase):
         # A new angle from a drawing records its reading, so no name is added here.
         no_reading = {
             ".17 Winchester Super Magnum", ".22 Nosler", ".22 TCM", ".25 NAA",
-            ".256 Winchester Magnum", ".308 Norma Magnum", ".32 NAA", ".38-56 WCF", ".38-90 Winchester Express",
+            ".256 Winchester Magnum", ".32 NAA", ".38-56 WCF", ".38-90 Winchester Express",
             ".40-70 Peabody What Cheer", ".400 A-Square DPM", ".400 Cor-Bon", ".416 Barrett",
             ".500/450 Magnum Express", ".500/450 Nitro Express", ".55 Boys", "11x52 mm R Beaumont M71/78",
             "11x59 mm R Gras", "7.35x51 mm Carcano", "7.5 mm Kadettenpatrone", "7.7x58 mm Arisaka",

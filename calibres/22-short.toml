@@ -3,7 +3,7 @@ name = ".22 Short"
 guns = ["handgun", "rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = []
+aliases = ["22 courte", "22 kurz", "no. 1 pistol cartridge"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.22_Short"]
@@ -18,7 +18,10 @@ neck = 5.74
 case_length = 10.69
 overall_length = 17.65
 bullet = 5.72
-sources = ["https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=19"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=19",
+  "book:krcma p. 78",
+]
 
 [introduced]
 year = 1857

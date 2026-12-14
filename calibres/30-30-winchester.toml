@@ -2,7 +2,18 @@ name = ".30-30 Winchester"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["30-30", "3030", "30-30 win", "30 wcf"]
+aliases = [
+  "30-30",
+  "3030",
+  "30-30 win",
+  "30 wcf",
+  "30 winchester center fire smokeless",
+  "treinta-treinta",
+  "30-30-170",
+  "7.62x51 r m94",
+  "7.62x52 r",
+  "30-30-165",
+]
 
 origin = "US"
 origin_sources = [
@@ -32,6 +43,7 @@ sources = [
   "book:hornady-10 p. 444",
   "book:cotw-18 p. 176",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page70.pdf",
+  "book:krcma p. 335",
 ]
 
 [introduced]

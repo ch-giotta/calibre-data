@@ -4,7 +4,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["577snider"]
+aliases = ["577snider", "577 solid snider 2", "577 mk i", "14.5x51r", "577-70-480 snider 2"]
 
 origin = "GB"
 origin_sources = [
@@ -23,7 +23,10 @@ neck = 15.32
 case_length = 50.8
 overall_length = 62.74
 bullet = 14.58
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page129.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page129.pdf",
+  "book:krcma p. 489",
+]
 
 [introduced]
 year = 1866

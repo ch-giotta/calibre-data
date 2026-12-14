@@ -5,7 +5,7 @@ name = ".25 Short Rimfire"
 guns = ["handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["25 short", "25 short rf", "25 bacon & bliss"]
+aliases = ["25 short", "25 short rf", "25 bacon & bliss", "no. 25 pistol"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/25-bacon-bliss-rf-short/"]

@@ -7,7 +7,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["30-30 wesson"]
+aliases = ["30-30 wesson", "30-30-165 wesson"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 402"]

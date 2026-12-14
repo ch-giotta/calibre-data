@@ -9,7 +9,15 @@ kind = "rimmed"
 # width. (Some factory lead loads are round nose with a small flat: Winchester X45CP2 "255 gr Lead
 # Round Nose", the maintainer's W-W round of 2026-11-08.)
 profile = "flat"
-aliases = ["45colt", "45lc", "45longcolt"]
+aliases = [
+  "45colt",
+  "45lc",
+  "45longcolt",
+  "45 colt, army & double action",
+  "45 colt long",
+  "45-40-250 colt revolver",
+  "45 colt usa",
+]
 display_aliases = [".45 Long Colt"]
 
 origin = "US"
@@ -31,7 +39,11 @@ bullet = 11.53
 # The maintainer's 2026-11-19 capture of a lead truncated cone shows about 0.4 of its width (4.6).
 flat = 5.0
 cite.flat = ["https://municion.org/producto/45-long-colt-d-a/"]
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=59", "book:cotw-18 p. 529"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=59",
+  "book:cotw-18 p. 529",
+  "book:krcma p. 440",
+]
 
 [introduced]
 # designed 1872, produced from 1873

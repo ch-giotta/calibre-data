@@ -2,7 +2,15 @@ name = ".50 BMG"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["50bmg", "12.7x99"]
+aliases = [
+  "50bmg",
+  "12.7x99",
+  "50 browning",
+  "50 m1",
+  "12.7 mm modele 1942",
+  "50 m2",
+  "12.7 mm patrone 48",
+]
 display_aliases = ["12,7x99 mm NATO"]
 
 origin = "US"
@@ -30,6 +38,7 @@ bullet = 12.98
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page152.pdf",
   "book:cotw-18 p. 177",
+  "book:krcma p. 478",
 ]
 
 [introduced]

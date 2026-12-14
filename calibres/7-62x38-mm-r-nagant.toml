@@ -5,7 +5,18 @@ name = "7.62x38 mm R Nagant"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["nagant", "7.62nagant"]
+aliases = [
+  "nagant",
+  "7.62nagant",
+  "7.62 mm nagant greek 95",
+  "7.5 mm nagant russian",
+  "7.62 mm nagant greek 1912",
+  "7.62 mm revolver cartridge 2602r",
+  "7.62 mm nagant-russian model",
+  "8 mm nagant russian",
+  "7.62 mm nagant polish",
+  "8x38",
+]
 
 # Léon Nagant, Liège, designed it for the Russian M1895 contract; made in Russia; issued by Russia 1895-1952 and the Polish police 1928-39 (wz. 30): BE
 origin = "RUE"

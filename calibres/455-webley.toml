@@ -5,7 +5,15 @@ name = ".455 Webley"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["455webley", "455"]
+aliases = [
+  "455webley",
+  "455",
+  "455 mk ii",
+  "455 webley revolver mk ii",
+  "455 webley mk iii",
+  "455 webley mk iv",
+  "455 webley mk vi",
+]
 
 origin = "GB"
 origin_sources = [
@@ -21,7 +29,10 @@ neck = 12.14
 case_length = 19.5
 overall_length = 32.0
 bullet = 11.57
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page87.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page87.pdf",
+  "book:krcma p. 460",
+]
 
 [introduced]
 year = 1891

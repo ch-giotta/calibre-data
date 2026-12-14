@@ -4,7 +4,7 @@ name = ".45-125 Winchester Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["45-125 winchester", "45-125 express", "45 express"]
+aliases = ["45-125 winchester", "45-125 express", "45 express", "45-125-300 winchester"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 462"]

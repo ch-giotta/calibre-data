@@ -4,7 +4,7 @@ name = "6.5x54 mm Mauser"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["6.5x54mauser"]
+aliases = ["6.5x54mauser", "kal. 6.5 mm mod. short"]
 
 origin = "DE"
 origin_sources = [
@@ -27,7 +27,10 @@ neck = 7.59
 case_length = 54.0
 overall_length = 68.0
 bullet = 6.64
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page21.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page21.pdf",
+  "book:krcma p. 140",
+]
 
 [introduced]
 year = 1900

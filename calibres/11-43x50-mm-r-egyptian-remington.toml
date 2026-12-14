@@ -7,7 +7,15 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/43-egyptian-remington-flat-base/).
 profile = "flat"
-aliases = ["11.43x50r", "43 egyptian"]
+aliases = [
+  "11.43x50r",
+  "43 egyptian",
+  "11x49 r remington egyptian",
+  "11.43 r (.43) remington egyptian",
+  "11 mm remington egyptian",
+  "44 egyptian",
+  "43-70-350 remington egyptian",
+]
 display_aliases = [".43 Egyptian"]
 
 origin = "EG"

@@ -3,7 +3,7 @@ name = ".454 Casull"
 guns = ["handgun", "rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["454casull"]
+aliases = ["454casull", "454 casull magnum", "454 magnum revolver"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.454_Casull"]

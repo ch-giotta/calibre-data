@@ -4,7 +4,7 @@
 # «12 D T 64»: Thun, December 1964, Dornach brass): length 77.5, case 54.8, rim 12.7, base 12.6,
 # shoulder 11.5, neck 8.6, bullet 7.8, head to shoulder 45.0, primer 5.4. A late round on the longer
 # case of 1923: drawn at the GP 90/23's 54.6 (0.2 apart on single rounds), so the two are one chamber. Jacketed round-nose bullet
-# with a silver-coloured jacket on the maintainer's round (see [bullet]). Kaliberfinder's LiDAR captures
+# with a silver-coloured jacket on the maintainer's round (see [today]; the 1897 bullet was hard lead, see [bullet]). Kaliberfinder's LiDAR captures
 # of the same round (training package of 2026-11-07, filed under GP 1890 with the note
 # "Kadettenpatrone") gave 79.0.
 name = "7.5 mm Kadettenpatrone"
@@ -65,9 +65,19 @@ groove_width = 1
 sources = ["https://municion.org/producto/75-x-545-swiss-gp-90-23/"]
 
 [bullet]
-# Silver-coloured jacket on the maintainer's 1964 round. No source names the metal or the
-# 1897 bullet, so the 1964 jacket stands in for the original; the GP 90/23 of the same case has a
-# cupronickel jacket (Poyer p. 50).
-type = "jacketed"
+# The first issue had a hard-lead bullet: the cadet rifle's handbook of 1898 («Anleitung zur Kenntnis
+# und Behandlung des Schweizerischen Kadetten-Gewehrs Mod. 1897», p. 13, in the Federal Archives
+# dossier E27#1000/721#18161*) lists the «Scharfe Kadettenpatrone mit Hartblei-Geschoss, Kaliber
+# 7,5 mm» (packets with a red label). It says «Hartblei-Geschoss» of the army's round too, which had
+# a paper patch and a steel cap, so the cadet bullet may have been patched as well; no drawing of it
+# is in the dossier. The Federal Council approved the regulation for the live and blank cadet rounds
+# on 8 September 1897 (extract of its minutes in the same dossier).
+type = "lead"
+sources = ["https://www.recherche.bar.admin.ch/recherche/#/de/archiv/einheit/Vz%20%20%20%20%20%20d57bd090-2eeb-5e23-8433-23da2d99d473"]
+
+[today]
+# Later rounds have a jacketed bullet: silver-coloured on the maintainer's round of December 1964
+# («12 D T 64»). No source names its metal: cupronickel is taken from the GP 90/23 of the same case
+# (Poyer p. 50).
 jacket = "cupronickel"
-sources = []
+sources = ["measured:ravench 2026-11-08", "book:poyer p. 50"]

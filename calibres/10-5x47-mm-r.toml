@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/105-x-47-r-mb-target/).
 profile = "flat"
-aliases = ["10.5x47r"]
+aliases = ["10.5x47r", "10.5x47 r mb target type lorenz", "10.55x47.4 r", "10.4x46 r"]
 
 origin = "DE"
 origin_sources = []
@@ -31,9 +31,10 @@ flat = 9.0
 sources = ["book:cotw-18 p. 652", "https://municion.org/producto/105-x-47-r-mb-target/"]
 
 [introduced]
-# COTW: the 1880s and 1890s; the earliest year is kept.
-year = 1880
-sources = ["book:cotw-18 p. 646"]
+# The atlas: Lorenz's and Egestorff's target cartridge of 1877 (COTW: the 1880s and 1890s); the earliest year is
+# kept.
+year = 1877
+sources = ["book:krcma p. 250", "book:cotw-18 p. 646"]
 
 [primer]
 # The table gives a .254 in. Berdan primer.

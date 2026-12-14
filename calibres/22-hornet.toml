@@ -6,7 +6,19 @@ kind = "rimmed"
 # Nose: round, the blunt soft point in the photo (COTW 18 p. 84); Winchester first loaded it in 1930.
 # Today's factory loads are pointed and blunt alike (p. 85), so there is no single nose of today.
 profile = "round"
-aliases = ["22hornet", "5.6x35r"]
+aliases = [
+  "22hornet",
+  "5.6x35r",
+  "22-13-45 winchester",
+  "22 w.c.f. hornet",
+  "22-13-45 usa",
+  "22 w.r.a. hornet",
+  "22 m 65",
+  "22 winchester hornet",
+  "5.6x35 r hornet",
+  "22x36 ho",
+  "vierling rasant",
+]
 
 origin = "US"
 origin_sources = [
@@ -32,6 +44,7 @@ bullet = 5.69
 sources = [
   "https://en.wikipedia.org/wiki/.22_Hornet",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page56.pdf",
+  "book:krcma p. 297",
 ]
 
 [introduced]

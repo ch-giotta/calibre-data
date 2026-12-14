@@ -4,7 +4,16 @@ name = ".30-03 Springfield"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["30-03", "30-03 government", "30-03 gov't"]
+aliases = [
+  "30-03",
+  "30-03 government",
+  "30-03 gov't",
+  "7.62 mm (30) m. 03",
+  "30 govt. mod.03",
+  "7.62x65",
+  "7.8x65",
+  "30-45",
+]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 518"]

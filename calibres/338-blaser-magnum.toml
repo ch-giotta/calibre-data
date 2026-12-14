@@ -23,7 +23,10 @@ neck = 9.36
 case_length = 63.7
 overall_length = 84.84
 bullet = 8.59
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page130.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page130.pdf",
+  "book:krcma p. 366",
+]
 
 [introduced]
 # C.I.P. sheet 2009-05-05, no earlier source

@@ -4,7 +4,7 @@ name = "9x70 mm R Mauser"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["9x70r", "400/360 westley richards"]
+aliases = ["9x70r", "400/360 westley richards", "400/360 nitro express 2 3/4 westley richards"]
 display_aliases = [".400/360 Westley Richards"]
 
 origin = "GB"

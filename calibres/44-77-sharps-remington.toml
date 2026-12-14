@@ -7,7 +7,15 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/44-77-300-remington-sharps-2-1-4/).
 profile = "flat"
-aliases = ["44-77", "44-77 sharps", "44-2 1/4 sharps"]
+aliases = [
+  "44-77",
+  "44-77 sharps",
+  "44-2 1/4 sharps",
+  "44-77-2 1/4 sharps",
+  "44-77-470 sharps 2 1/4",
+  "44-77-365 sharps & remington 2.25",
+  "44-90-520 sharps & remington",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/44-77-300-remington-sharps-2-1-4/"]

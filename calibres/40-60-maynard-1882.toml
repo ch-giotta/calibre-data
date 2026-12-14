@@ -6,7 +6,12 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["40-60 maynard", "40-60 maynard 1882"]
+aliases = [
+  "40-60 maynard",
+  "40-60 maynard 1882",
+  "40-60 maynard m. 1882",
+  "40-60-330 (340) maynard",
+]
 
 origin = "US"
 origin_sources = []
@@ -20,7 +25,7 @@ neck = 11.38
 case_length = 55.88
 overall_length = 69.85
 bullet = 10.59
-sources = ["book:cotw-18 p. 251"]
+sources = ["book:cotw-18 p. 251", "book:krcma p. 404"]
 
 [introduced]
 # The year of the Maynard Model 1882 rifles it was made for.

@@ -3,7 +3,7 @@ name = ".220 Swift"
 guns = ["rifle"]
 kind = "semi-rimmed"
 profile = "spitzer"
-aliases = ["220swift"]
+aliases = ["220swift", "22-4000", "5.6x56 hv"]
 
 origin = "US"
 origin_sources = [
@@ -33,6 +33,7 @@ cite.nose = ["https://municion.org/producto/220-swift/"]
 sources = [
   "https://en.wikipedia.org/wiki/.220_Swift",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page83.pdf",
+  "book:krcma p. 302",
 ]
 
 [introduced]

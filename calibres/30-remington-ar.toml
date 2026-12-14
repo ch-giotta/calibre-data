@@ -3,7 +3,7 @@ name = ".30 Remington AR"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["30remar"]
+aliases = ["30remar", "30 rar"]
 
 origin = "US"
 origin_sources = [

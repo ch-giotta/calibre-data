@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "semi-rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/32-winchester-self-loading/).
 profile = "flat"
-aliases = ["32wsl", "32 wsl", "32 win. sl"]
+aliases = ["32wsl", "32 wsl", "32 win. sl", "32 winchester sl"]
 
 origin = "US"
 origin_sources = [
@@ -26,7 +26,10 @@ bullet = 8.18
 # flat: the drawing gives the flat tip as Ø 4,00 (whole millimetres).
 flat = 4.0
 cite.flat = ["https://municion.org/producto/32-winchester-self-loading/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page79.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page79.pdf",
+  "book:krcma p. 356",
+]
 
 [introduced]
 # COTW: the Model 1905 rifle came out in 1905-06.

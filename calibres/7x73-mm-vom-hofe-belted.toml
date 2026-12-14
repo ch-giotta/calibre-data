@@ -3,7 +3,7 @@ name = "7x73 mm Vom Hofe Belted"
 guns = ["rifle"]
 kind = "belted"
 profile = "spitzer"
-aliases = ["7x73", "7x73 vom hofe"]
+aliases = ["7x73", "7x73 vom hofe", "7x73 vom hofe express", "7 mm hofmann express"]
 
 origin = "DE"
 origin_sources = ["https://naboje.org/node/15514"]
@@ -26,7 +26,11 @@ case_length = 72.9
 overall_length = 98.55
 bullet = 7.21
 # belt: LØ 13.88 on the drawing 07-073-BFC-010, over a rim of RØ 13.54.
-sources = ["book:cotw-18 p. 651", "https://municion.org/producto/7-x-73-b-vom-hofe-super-express/"]
+sources = [
+  "book:cotw-18 p. 651",
+  "book:krcma p. 162",
+  "https://municion.org/producto/7-x-73-b-vom-hofe-super-express/",
+]
 
 [introduced]
 year = 1931

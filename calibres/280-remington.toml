@@ -4,7 +4,7 @@ name = ".280 Remington"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["280rem", "7mmexpress", "7mmexpressremington"]
+aliases = ["280rem", "7mmexpress", "7mmexpressremington", "7 mm remington express"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 7.2
 sources = [
   "https://en.wikipedia.org/wiki/.280_Remington",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page103.pdf",
+  "book:krcma p. 325",
 ]
 
 [introduced]

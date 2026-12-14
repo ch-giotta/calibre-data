@@ -5,7 +5,17 @@ name = ".44 Henry"
 guns = ["rifle", "handgun"]
 kind = "rimfire"
 profile = "flat"
-aliases = ["44henry"]
+aliases = [
+  "44henry",
+  "44 henry rf",
+  "44 henry rim fire",
+  "44 henry pointed",
+  "44 henry flat-short case",
+  "44 henry flat-long case",
+  "44 henry short rim fire",
+  "eley's 44",
+  "cartridge for the winchester repeating rifle",
+]
 
 origin = "US"
 origin_sources = [

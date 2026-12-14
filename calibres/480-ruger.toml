@@ -27,7 +27,10 @@ bullet = 12.08
 # flat: the drawing gives the flat tip as Ø 7,00 (whole millimetres).
 flat = 7.0
 cite.flat = ["https://municion.org/producto/480-ruger/"]
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=65"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=65",
+  "book:krcma p. 474",
+]
 
 [introduced]
 # Introduced for 2001 (Gun Tests, 12 April 2001, with Hornady's ammunition still to come); Ruger's

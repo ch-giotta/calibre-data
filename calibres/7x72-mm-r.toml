@@ -3,7 +3,7 @@ name = "7x72 mm R"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["7x72r"]
+aliases = ["7x72r", "7x72/360"]
 
 origin = "DE"
 origin_sources = [
@@ -26,7 +26,10 @@ neck = 7.92
 case_length = 72.0
 overall_length = 92.0
 bullet = 7.25
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page26.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page26.pdf",
+  "book:krcma p. 162",
+]
 
 [introduced]
 # naboje.org: designed by Wilhelm Brenneke in 1927; COTW 18 p. 623 gives no date.

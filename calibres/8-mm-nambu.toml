@@ -5,7 +5,7 @@ name = "8 mm Nambu"
 guns = ["handgun"]
 kind = "semi-rimmed"
 profile = "round"
-aliases = ["nambu", "8nambu"]
+aliases = ["nambu", "8nambu", "8 mm japanese nambu", "8 mm nambu semi-auto pistol"]
 
 origin = "JP"
 origin_sources = [

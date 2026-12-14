@@ -3,7 +3,7 @@ name = "9.3x57 mm Mauser"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["9.3x57"]
+aliases = ["9.3x57", "9.2 mm mauser", "9.3/8x57 mauser", "9.2x57 mauser"]
 
 # the Swedish and Norwegian hunting round (Husqvarna rifles, Norma ammunition); a German necked-up 8x57 of c. 1900: DE
 origin = "SE"
@@ -29,6 +29,7 @@ bullet = 9.3
 sources = [
   "https://en.wikipedia.org/wiki/9.3×57mm_Mauser",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page68.pdf",
+  "book:krcma p. 229",
 ]
 
 [introduced]

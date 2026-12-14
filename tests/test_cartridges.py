@@ -29,6 +29,18 @@ def is_source(s):
     return s.startswith("https://") or bool(BOOK_SOURCE.fullmatch(s)) or bool(MEASURED_SOURCE.fullmatch(s))
 
 
+def search_key(text):
+    """What the apps search for: lower case, a comma as a point, without spaces, dashes, dots and «mm»."""
+    return text.lower().replace(",", ".").replace(" ", "").replace("-", "").replace("mm", "").replace(".", "")
+
+
+def found_by_search(words):
+    """The calibres whose name, display aliases or aliases hold the search key of these words."""
+    return {s["name"] for s in ALL
+            if any(search_key(words) in search_key(k)
+                   for k in [s["name"], *DISPLAY_ALIASES.get(s["name"], ()), *s["aliases"]])}
+
+
 class CatalogueTests(unittest.TestCase):
     def test_tables_the_apps_read_whole_name_only_app_calibres(self):
         # The generators assert these against CATALOGUE, so a catalogue-only calibre breaks them.
@@ -100,12 +112,7 @@ class CatalogueTests(unittest.TestCase):
         # nothing in Kaliberfinder's search. The words of a whole group (blank, round ball, pellet, shotshell) are
         # not aliases: the apps translate them once, by `kind` and for blanks. The apps look for the search text
         # inside the name, the display aliases and the aliases, without spaces, dots and «mm», a comma as a point.
-        def key(text):
-            return text.lower().replace(",", ".").replace(" ", "").replace("-", "").replace("mm", "").replace(".", "")
-
-        def found(words):
-            return {s["name"] for s in ALL
-                    if any(key(words) in key(k) for k in [s["name"], *DISPLAY_ALIASES.get(s["name"], ()), *s["aliases"]])}
+        found = found_by_search
         for gauge in ("12", "16", "20", "28"):
             for words in (f"{gauge} bore", f"calibre {gauge}", f"calibro {gauge}", f"Kaliber {gauge}"):
                 self.assertEqual(found(words), {f"{gauge}/70"}, words)
@@ -126,6 +133,27 @@ class CatalogueTests(unittest.TestCase):
         for name, size in PRIMERS.items():
             if size != MINIATURE:  # a measured diameter stays near its size
                 self.assertAlmostEqual(PRIMER_MM[name], PRIMER_DIAMETERS[size], delta=0.5, msg=name)
+
+    def test_old_trade_and_service_names_find_one_calibre(self):
+        # Typed as reference books print them (comma decimals, spaced dashes), the old trade, service and
+        # foreign names of a round find that round and no other.
+        names = {
+            "380 Auto Webley": "9 mm Browning kurz (.380 ACP)", "43 German": "11x60 mm R Mauser",
+            "7,7 x 56 R Enfield": ".303 British", "trojlinějka": "7.62x54 mm R",
+            "44 Colt Lightning Magazine Rifle": ".44-40 WCF", "9,6 x 47 R Kessler - Lindener": "9.5x47 mm R",
+            "Patrone Mod. 1871 Vetterli": "10.4x38 mm R Vetterli", "400/360 Westley Richards": "9x70 mm R Mauser",
+        }
+        for words, name in names.items():
+            self.assertEqual(found_by_search(words), {name}, words)
+
+    def test_no_two_calibres_share_a_search_key(self):
+        # An alias that another calibre's name or alias also turns into would find both rounds as typed. Three
+        # short ones are older than this test: .32 S&W Long's «32s&w», and the airgun calibres 4.4 and 4.5.
+        owners = {}
+        for s in ALL:
+            for k in {search_key(n) for n in [s["name"], *DISPLAY_ALIASES.get(s["name"], ()), *s["aliases"]]}:
+                owners.setdefault(k, set()).add(s["name"])
+        self.assertEqual({k for k, names in owners.items() if len(names) > 1}, {"32s&w", "44", "45"})
 
     def test_miniature_primers_measured_on_headstamps(self):
         # Kolibri and Liliput primers are smaller than any reloading size (municion.org photos).
@@ -238,7 +266,7 @@ class CatalogueTests(unittest.TestCase):
         chamber = ("kind", "rim", "base", "shoulder", "neck", "case", "sh_at", "bullet")
         self.assertEqual([kp[k] for k in chamber], [gp[k] for k in chamber])
         self.assertNotEqual(kp["profile"], by_name["7.5x53.5 mm Swiss (Patrone Modell 1890)"]["profile"],
-                            "a jacketed round nose, not the paper-patched bullet")
+                            "a round nose, not the paper-patched bullet with its steel cap")
         self.assertEqual(kp["kind"], RIMLESS)
         self.assertEqual(kp["profile"], "round")
         self.assertIn("kadettenpatrone", kp["aliases"])
@@ -246,7 +274,9 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(INTRODUCED["7.5 mm Kadettenpatrone"][0], 1897)
         self.assertEqual(ORIGIN["7.5 mm Kadettenpatrone"], "CH")
         self.assertEqual(tags("7.5 mm Kadettenpatrone"), ["obsolete", "rare"])
-        self.assertEqual(bullet("7.5 mm Kadettenpatrone"), JACKETED)
+        # Hard lead as first issued (1898 handbook), a cupronickel jacket on the later rounds found today.
+        self.assertEqual(bullet("7.5 mm Kadettenpatrone"), LEAD)
+        self.assertEqual(jacket_today("7.5 mm Kadettenpatrone"), CUPRONICKEL)
 
     def test_gp1890_and_gp90_23_are_two_cases(self):
         # A 1906 GP round measures 53.5; Poyer p. 50/54 and swissrifles.com give 53.5 for
@@ -430,6 +460,28 @@ class CatalogueTests(unittest.TestCase):
         self.assertGreater(by_name[".38-56 WCF"]["case"], 50)                     # Wikipedia mm: 2.10
         self.assertLess(by_name[".22 Nosler"]["rim"], by_name[".22 Nosler"]["base"])  # rebated rim
         self.assertIsNone(by_name["9.3x72 mm R"]["shoulder"])
+
+    def test_values_the_cip_sheet_and_the_atlas_agree_on(self):
+        # Where the C.I.P. sheet and a cartridge atlas print the same value and the file had another, the file takes
+        # the sheet's; a sheet value within 0.07 mm of the file's is the same value and stays as it was.
+        by_name = {s["name"]: s for s in ALL}
+        sheet = {  # (name, key): C.I.P. TDCC maximum cartridge; the old value in the comment
+            (".244 H&H Magnum", "neck"): 7.11,          # 6.7
+            (".308 Norma Magnum", "neck"): 8.65,        # 8.1
+            (".308 Winchester", "rim"): 12.01,          # 11.9
+            (".460 Steyr", "case"): 90.0,               # 92.46
+            (".318 Westley Richards", "case"): 60.96,   # 60.1
+            (".45-75 Winchester", "bullet"): 11.66,     # 11.39
+            (".400/350 Nitro Express", "rim"): 13.46,   # 13.2
+            ("7 mm Remington SAUM", "base"): 14.0,      # 13.61
+            (".22 Remington Automatic", "case"): 17.47,  # 16.8
+            ("6.35 mm Browning (.25 ACP)", "base"): 7.02,  # 7.1
+            (".308 Marlin Express", "neck"): 8.56,      # 8.7; the atlas prints the .308 Winchester's 8.72
+        }
+        for (name, key), value in sheet.items():
+            self.assertEqual(by_name[name][key], value, name)
+        self.assertEqual(by_name[".30-06 Springfield"]["rim"], 12.0)  # the sheet's 12.01 is the same value
+        self.assertEqual(by_name[".460 Steyr"]["oal"], 121.92)  # not the sheet's 140.0 maximum: 50 mm of bullet
 
     def test_45_colt_is_drawn_with_a_flat_nose(self):
         # The 1873 bullet was flat nosed (Wikipedia, the AECC drawing); a round nose drew it too round.
@@ -646,8 +698,11 @@ class CatalogueTests(unittest.TestCase):
         self.assertFalse(is_worldwide("no such calibre"))
         # every two-state case was decided 2026-11-07/08; a later change added the C.I.P. "DE/FI" wadcutter and
         # the cannon rounds the GAU-8/KCA 30 mm round, and 2026-11-12 the Hispano 20x110 (French firm or its
-        # Geneva arm)
-        self.assertEqual(set(ORIGIN_UNDECIDED), {".32 S&W Long Wadcutter", "20x110 mm Hispano"})
+        # Geneva arm), and 2026-12 the C.I.P. "DE/AT" 6.5x70 mm R and "IT/DE" 5.6 mm Flobert à balle
+        self.assertEqual(
+            set(ORIGIN_UNDECIDED),
+            {".32 S&W Long Wadcutter", "20x110 mm Hispano", "6.5x70 mm R", "5.6 mm Flobert à balle"},
+        )
         self.assertEqual(origin_candidates("9x19 mm"), ())  # decided
         self.assertEqual(origin_candidates("12/70"), ())  # a gauge, nothing to decide
         with patch.dict(ORIGIN_UNDECIDED, {"5.56x45 mm NATO": ("US", "BE")}):
@@ -847,6 +902,9 @@ class CatalogueTests(unittest.TestCase):
                                            ".44-75 Ballard Everlasting", ".45-100 Remington Necked",
                                            # Rimfire rounds whose municion.org sheets do not name the bullet's metal.
                                            ".22 CB Cap", ".46 Short Rimfire", ".56-46 Spencer", ".56-50 Spencer",
+                                           # Flobert rounds whose atlas page does not name the bullet's metal.
+                                           "4 mm Randz. Court", "5.6 mm Flobert à balle", "6 mm Flobert à balle",
+                                           "6 mm ME Flobert Court",
                                            # Proprietary hunting rounds whose page gives bullet weights only.
                                            "7.82 Lazzeroni Patriot", "8.59 Lazzeroni Galaxy",
                                            "9.09 Lazzeroni Eagle", "7 mm Dakota", ".300 Dakota", ".330 Dakota",
@@ -860,11 +918,11 @@ class CatalogueTests(unittest.TestCase):
 
     def test_silver_and_steel_jackets_of_service_rounds(self):
         # Record jackets that are not copper. Silver (cupronickel, or steel clad with it):
-        # COTW 18, Poyer and the rounds' Wikipedia articles; the Kadettenpatrone from the maintainer's 1964 round;
-        # the 8x48 R Sauer soft point from municion.org's sheets.
+        # COTW 18, Poyer and the rounds' Wikipedia articles (the Kadettenpatrone's first bullet was hard lead: its
+        # 1964 round's silver jacket is its [today]); the 8x48 R Sauer soft point from municion.org's sheets.
         silver = {".303 British", "8x50 mm R Lebel", "6 mm Lee Navy", "6.5x50 mm SR Arisaka", ".30-06 Springfield",
                   "8x50 mm R Siamese Type 45", "7.5x55 mm Swiss (GP 11)", "7.5x54.5 mm Swiss (GP 90/23)",
-                  "7.62x38 mm R Nagant", "7.5 mm Kadettenpatrone", "8x48 mm R Sauer",
+                  "7.62x38 mm R Nagant", "8x48 mm R Sauer",
                   # 2026-11-14: articles and the Ammo Encyclopedia that name the metal ...
                   "8x57 mm I", "8x57 mm IS", "6.5x52 mm Carcano", ".30-03 Springfield", ".30-40 Krag",
                   "7.62x54 mm R", ".55 Boys",
@@ -875,7 +933,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(JACKETS, {**dict.fromkeys(silver, CUPRONICKEL), **dict.fromkeys(steel, STEEL)})
         for name, metal in JACKETS.items():
             self.assertEqual(jacket(name), metal, name)
-        self.assertEqual({n for n in JACKETS if BULLETS[n][1] is None}, {"7.5 mm Kadettenpatrone"})  # the maintainer's round
+        self.assertEqual({n for n in JACKETS if BULLETS[n][1] is None}, set())  # every original jacket metal has a source
         self.assertEqual(jacket("9x19 mm"), COPPER)
         self.assertEqual(jacket(".308 Winchester"), COPPER)  # soft point: a copper jacket
         self.assertIsNone(jacket(".22 LR"))  # lead
@@ -1088,6 +1146,40 @@ class CatalogueTests(unittest.TestCase):
             self.assertEqual(case_material(name), BRASS, name)
             self.assertTrue(SOURCES[(name, "case")], name)
 
+    def test_rimfire_cip_rounds_from_the_cartridge_atlas(self):
+        # Flobert rounds of the atlas that calibre-data lacked and C.I.P. lists in its rimfire table: rim R1, body P1,
+        # mouth H2, case L3, length L6 and bullet G1 from the sheet, the sheet first in the sources, and R as the rim
+        # thickness. Rare until counted on marketplaces.
+        by_name = {s["name"]: s for s in ALL}
+        expected = {
+            "4 mm Randz. Court": (6.1, 4.65, 4.58, 6.6, 9.2, 4.4, 1.3),
+            "5.6 mm Flobert à balle": (7.06, 5.74, 5.73, 6.8, 12.7, 5.71, 1.12),
+            "6 mm Flobert à balle": (7.4, 5.92, 5.9, 7.9, 12.7, 5.87, 1.4),
+            "6 mm ME Flobert Court": (7.25, 5.75, 5.73, 6.8, 9.2, 5.65, 1.4),
+        }
+        rimfire = [s["name"] for cat, items in CATALOGUE if cat == "Randfeuer" for s in items]
+        for name, (*values, rim_thickness) in expected.items():
+            s = by_name[name]
+            self.assertEqual([s["rim"], s["base"], s["neck"], s["case"], s["oal"], s["bullet"]], values, name)
+            self.assertEqual(cartridges.rim_thickness(name), rim_thickness, name)
+            self.assertTrue(SOURCES[(name, "mm")][0].startswith("https://bobp.cip-bobp.org/"), name)
+            self.assertIn(name, rimfire)
+            self.assertNotIn(name, PRIMERS)
+            self.assertTrue(is_rare(name), name)
+        # The 6 mm Flobert's European and modern versions look like the .22 BB Cap.
+        self.assertEqual(lookalikes("5.6 mm Flobert à balle"),
+                         [".22 BB Cap", ".22 CB Cap", "6 mm Flobert à balle", "6 mm ME Flobert Court"])
+        self.assertEqual(lookalikes("4 mm Randz. Court"), [])
+        # Ball caps draw a ball, except where the sheet's length is a conical bullet's.
+        self.assertEqual(by_name["4 mm Randz. Court"]["profile"], BALL_NOSE)
+        self.assertEqual(by_name["6 mm ME Flobert Court"]["profile"], BALL_NOSE)
+        self.assertEqual(by_name["6 mm Flobert à balle"]["profile"], "round")
+        self.assertEqual(INTRODUCED["6 mm Flobert à balle"][0], 1845)
+        self.assertEqual(INTRODUCED["6 mm ME Flobert Court"][0], 1996)
+        self.assertEqual(cartridges.guns("6 mm ME Flobert Court"), ("handgun", "rifle"))
+        self.assertEqual([code for code, *_ in origin_candidates("5.6 mm Flobert à balle")], ["IT", "DE"])
+        self.assertEqual(tags("6 mm Flobert à balle"), ["obsolete", "rare"])
+
     def test_bbs_are_loose_steel_or_plastic_balls(self):
         by_name = {s["name"]: s for _, items in CATALOGUE for s in items}
         for name, (material, url) in BULLETS.items():
@@ -1105,6 +1197,21 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(by_name["8 mm Airsoft-BB"]["bullet"], 8.0)
         air_guns = [s["name"] for cat, items in CATALOGUE if cat == "Luftdruck" for s in items]
         self.assertIn("6 mm Airsoft-BB", air_guns)
+
+    def test_the_cartridge_atlas_confirms_measurements(self):
+        # The atlas prints a round's rim, base, mouth, case length and bullet. Its page is in [mm] sources where it
+        # agrees with all of them to a book's precision (0.07 mm); its cartridge entries run from p. 27 to p. 503.
+        by_name = {s["name"]: s for s in ALL}
+        pages = {name: int(source.split("p. ")[1]) for (name, table), sources in SOURCES.items() if table == "mm"
+                 for source in sources if source.startswith("book:krcma ")}
+        self.assertGreater(len(pages), 300)
+        self.assertTrue(all(27 <= page <= 503 for page in pages.values()), pages)
+        # An entry whose heading ends a column has its code line at the top of the next page, which is the one cited.
+        self.assertEqual((pages[".303 British"], pages[".223 Remington"], pages[".44-40 WCF"]), (347, 304, 431))
+        # The atlas's .303 British (R1, P1, H2, L3, G1) is the file's to a book's precision:
+        atlas = (13.72, 11.68, 8.59, 56.44, 7.92)
+        for key, value in zip(("rim", "base", "neck", "case", "bullet"), atlas):
+            self.assertAlmostEqual(by_name[".303 British"][key], value, delta=0.07)
 
     def test_lookalike_groups(self):
         by_name = {s["name"]: s for s in ALL}
@@ -1162,6 +1269,55 @@ class CatalogueTests(unittest.TestCase):
         for title, names in groups.items():
             self.assertTrue(title not in NAMES or title in names, title)
 
+    def test_rimmed_and_belted_cip_rounds_from_the_cartridge_atlas(self):
+        # Factory rounds of the atlas that calibre-data lacked and C.I.P. lists: measurements from the sheet (rim R1,
+        # body P1, neck H2, case L3, length L6, bullet G1) and half its cone angle alpha, the sheet first in the
+        # sources. Rare until counted on marketplaces.
+        by_name = {s["name"]: s for s in ALL}
+        expected = {
+            "6x50 mm R Scheiring": (10.9, 9.59, 6.75, 50.0, 69.0, 6.17, 23.0),
+            "6x52 mm R Bretschneider": (12.5, 10.62, 6.78, 52.0, 68.5, 6.17, 12.0),
+            "6x70 mm R": (10.7, 9.0, 7.01, 70.0, 87.0, 6.17, 20.3),
+            "6.5x70 mm R": (10.7, 9.0, 7.42, 70.0, 90.0, 6.64, None),
+            "8.2x53 mm R": (14.4, 12.42, 8.82, 53.3, 76.0, 8.22, 19.0),
+            "8.5x63 mm": (12.01, 11.89, 9.32, 63.0, 84.0, 8.59, 40.1),
+            "8.5x63 mm R": (13.32, 11.91, 9.32, 63.0, 84.0, 8.59, 40.1),
+            "9x53 mm R": (14.48, 12.42, 9.86, 53.0, 67.0, 9.27, 17.5),
+            ".30 Flanged Nitro Express Purdey": (13.84, 11.73, 8.51, 58.78, 75.69, 7.82, 14.5),
+            ".303 Sporting": (13.92, 11.7, 8.59, 52.82, 74.49, 7.92, 17.0),
+            ".369 Nitro Express Purdey": (15.85, 13.74, 10.29, 68.58, 91.44, 9.52, 10.6),
+            ".408 Winchester": (12.85, 11.33, 10.92, 51.56, 65.53, 10.31, None),
+            ".240 Belted Rimless Nitro Express": (11.89, 11.56, 7.11, 63.5, 82.55, 6.22, 17.4),
+        }
+        for name, (*values, angle) in expected.items():
+            s = by_name[name]
+            self.assertEqual([s["rim"], s["base"], s["neck"], s["case"], s["oal"], s["bullet"]], values, name)
+            self.assertEqual(SHOULDER_ANGLES.get(name, (None,))[0], angle, name)
+            self.assertTrue(SOURCES[(name, "mm")][0].startswith("https://bobp.cip-bobp.org/"), name)
+            self.assertTrue(cartridges.rim_thickness(name), name)
+            self.assertTrue(is_rare(name), name)
+        # The belt is wider than the rim; the rimmed cases leave the groove out.
+        self.assertEqual(by_name[".240 Belted Rimless Nitro Express"]["belt"], 12.12)
+        self.assertEqual(cartridges.case_head(".240 Belted Rimless Nitro Express")[1], 5.56)
+        self.assertEqual(lookalikes("8.5x63 mm R"), ["8.5x63 mm"])
+        self.assertEqual(lookalikes(".240 Belted Rimless Nitro Express"), [".240 Magnum Flanged"])
+        self.assertEqual(lookalikes(".303 Sporting"), [".303 British"])
+        self.assertEqual(lookalikes("6x70 mm R"), ["6.5x70 mm R"])
+        self.assertEqual(lookalikes("6x50 mm R Scheiring"), ["5.6x50 mm Magnum", "5.6x50 mm R Magnum"])
+        # The atlas names the primer of the 9x53 mm R: a 6.5 mm Berdan.
+        self.assertEqual(PRIMERS["9x53 mm R"], BERDAN_NITRO)
+        # COTW's factory loads of the British rounds are soft points.
+        self.assertEqual(bullet(".369 Nitro Express Purdey"), SOFT_POINT)
+        self.assertEqual(bullet(".240 Belted Rimless Nitro Express"), SOFT_POINT)
+        # A period in the sources gives its earliest probable year; the earlier of two sources wins.
+        years = {name: INTRODUCED[name][0] for name in expected if name in INTRODUCED}
+        self.assertEqual(years[".30 Flanged Nitro Express Purdey"], 1900)
+        self.assertEqual(years["6x50 mm R Scheiring"], 1987)
+        self.assertEqual(years["9x53 mm R"], 1962)
+        self.assertEqual(set(expected) - set(years), {"6.5x70 mm R", ".303 Sporting"})
+        # Roth, who made the 6.5x70 mm R, was in Vienna.
+        self.assertEqual(origin_candidates("6.5x70 mm R")[0][0], "AT")
+
     def test_cannon_loadings_of_one_case_are_calibres_of_their_own(self):
         # Cannon rounds that exist in variants become a calibre each, in a group named by
         # what they share. Only their own gun fires them (another primer, Jane's 2002).
@@ -1178,6 +1334,39 @@ class CatalogueTests(unittest.TestCase):
         # The apps' groups leave them out, as CATALOGUE leaves out the cannon rounds.
         self.assertNotIn("30x173 mm", LOOKALIKE_NAMES)
         self.assertEqual(len(cartridges.ALL_LOOKALIKES), len(LOOKALIKES) + 3)
+
+    def test_handgun_cip_rounds_from_the_cartridge_atlas(self):
+        # Factory rounds of the atlas that calibre-data lacked and C.I.P. lists in its handgun table: measurements from
+        # the sheet (rim R1, body P1, neck H2, case L3, length L6, bullet G1) and half its cone angle alpha, the sheet
+        # first in the sources. Rare until counted on marketplaces.
+        by_name = {s["name"]: s for s in ALL}
+        expected = {
+            "7x49 mm GJW": (9.6, 9.54, 7.77, 49.0, 73.5, 7.25, 40.1),
+            "7 mm Penna": (7.95, 7.95, 7.9, 23.0, 34.5, 7.04, None),
+            "9 mm FAR": (9.96, 9.93, 9.65, 24.15, 32.6, 9.03, None),
+            ".22 PICRA": (8.89, 7.59, 6.19, 35.64, 48.0, 5.7, 45),
+            ".30-357 AeT": (11.18, 9.63, 8.46, 32.77, 47.8, 7.85, 16.3),
+            ".320 Long": (9.65, 8.05, 8.0, 20.5, 30.0, 7.7, None),
+            ".357 Auto Mag": (12.01, 11.97, 9.75, 33.0, 40.65, 9.12, 20),
+        }
+        for name, (*values, angle) in expected.items():
+            s = by_name[name]
+            self.assertEqual([s["rim"], s["base"], s["neck"], s["case"], s["oal"], s["bullet"]], values, name)
+            self.assertEqual(SHOULDER_ANGLES.get(name, (None,))[0], angle, name)
+            self.assertTrue(SOURCES[(name, "mm")][0].startswith("https://bobp.cip-bobp.org/"), name)
+            self.assertTrue(cartridges.rim_thickness(name), name)
+            self.assertTrue(is_rare(name), name)
+            self.assertEqual(cartridges.guns(name)[0], "handgun", name)
+        # The .357 Auto Mag's sheet is the one the .44 Auto Mag takes its head from.
+        self.assertEqual(cartridges.case_head(".357 Auto Mag")[:3], cartridges.case_head(".44 Auto Mag")[:3])
+        self.assertEqual(lookalikes(".320 Long"), [".320 Revolver"])
+        self.assertEqual(bullet(".320 Long"), LEAD)
+        self.assertEqual(cartridges.guns(".320 Long"), ("handgun", "rifle"))
+        self.assertEqual(dict(zip(LOOKALIKE_NAMES, LOOKALIKES))[".320 Revolver"][0], (LENGTH, BORE))
+        # The earliest year of each, and the atlas's .357 Maximum dates left out.
+        self.assertEqual(INTRODUCED["7x49 mm GJW"][0], 1991)
+        self.assertEqual(INTRODUCED[".320 Long"][0], 1873)
+        self.assertEqual(INTRODUCED[".357 Auto Mag"], (1973, "book:cotw-18 p. 320"))
 
     def test_rimfire_and_centrefire_versions_are_calibres_of_their_own(self):
         # A cartridge made in numbers both as rimfire and centrefire gets a file for each
@@ -1231,6 +1420,17 @@ class CatalogueTests(unittest.TestCase):
         # municion.org gives the rimmed 6.5x65 its own 1988 launch, like the rimless one.
         self.assertEqual(INTRODUCED["6.5x65 mm R RWS"][0], 1988)
 
+    def test_earlier_years_from_the_cartridge_atlas(self):
+        # Where the atlas dates a round's launch or first making earlier than the file's source, the earliest
+        # probable year is kept and the atlas page comes first; the later source stays in the list. A year the atlas
+        # gives only for a design, a wildcat, a patent or the gun does not count.
+        years = {"10.75x68 mm Mauser": 1911, "4.85x49 mm British": 1973, ".38 Long Rimfire": 1860,
+                 ".45 Mars Long": 1895, ".35 Whelen": 1987}
+        for name, year in years.items():
+            self.assertEqual(INTRODUCED[name][0], year, name)
+            self.assertTrue(INTRODUCED[name][1].startswith("book:krcma p. "), name)
+            self.assertGreater(len(SOURCES[(name, "introduced")]), 1, name)
+
     def test_years_checked_against_cartridges_of_the_world(self):
         # 2026-11-08: years compared with Cartridges of the World (14th ed.) and a second source. A wildcat
         # counts from its first factory ammunition, a military round from its adoption.
@@ -1249,6 +1449,41 @@ class CatalogueTests(unittest.TestCase):
         # No board lists the .45 Super and it measures like the .45 ACP.
         self.assertNotIn(".45 Super", NAMES)
         self.assertIn("45super", next(s for s in ALL if s["name"] == ".45 ACP")["aliases"])
+
+    def test_rimless_cip_rounds_from_the_cartridge_atlas(self):
+        # Factory rounds of the atlas that calibre-data lacked and C.I.P. lists: measurements from the sheet (rim R1,
+        # body P1, neck H2, case L3, length L6, bullet G1) and half its cone angle alpha, the sheet first in the
+        # sources. Rare until counted on marketplaces.
+        by_name = {s["name"]: s for s in ALL}
+        expected = {
+            "5.6x39 mm": (11.35, 11.35, 6.29, 38.7, 48.7, 5.67, 20.6),
+            "6x51 mm ATZL": (9.6, 9.56, 6.65, 51.0, 68.0, 6.17, 23.1),
+            "6 XC": (11.95, 11.92, 6.96, 48.3, 70.0, 6.18, 30),
+            "6.5x63 mm Messner Magnum": (12.63, 12.85, 7.52, 63.0, 84.5, 6.71, 29.0),
+            "6.5x64 mm Brenneke": (12.01, 11.97, 7.42, 64.52, 84.84, 6.7, 17.7),
+            "7 mm BR Remington": (12.01, 11.96, 7.84, 38.61, 54.42, 7.23, 30),
+            "7.62 mm UKM": (14.93, 14.91, 8.68, 57.0, 79.0, 7.85, 20.1),
+            "8x75 mm S": (11.9, 11.86, 9.08, 74.7, 96.0, 8.22, 13),
+            ".17 Libra": (7.65, 7.56, 4.9, 30.1, 41.0, 4.28, 17.0),
+            ".22 PPC-USA": (11.3, 11.26, 6.35, 38.48, 55.7, 5.7, 30.0),
+            ".30 BR": (12.01, 11.94, 8.33, 38.41, 58.0, 7.82, 30),
+            ".30 Court": (9.14, 9.06, 8.55, 31.45, 41.35, 7.85, None),
+            ".510 DTC": (20.42, 20.38, 14.22, 96.14, 137.47, 12.98, 18.8),
+        }
+        for name, (*values, angle) in expected.items():
+            s = by_name[name]
+            self.assertEqual([s["rim"], s["base"], s["neck"], s["case"], s["oal"], s["bullet"]], values, name)
+            self.assertEqual(SHOULDER_ANGLES.get(name, (None,))[0], angle, name)
+            self.assertTrue(SOURCES[(name, "mm")][0].startswith("https://bobp.cip-bobp.org/"), name)
+            self.assertTrue(cartridges.case_head(name), name)
+            self.assertTrue(is_rare(name), name)
+        # The shortened and rimless twins of older rounds are their lookalikes.
+        self.assertEqual(lookalikes("8x75 mm S"), ["8x75 mm RS"])
+        self.assertEqual(lookalikes(".30 Court"), [".30 Carbine"])
+        self.assertEqual(lookalikes(".510 DTC"), [".50 BMG"])
+        self.assertEqual(lookalikes(".22 PPC-USA"), ["6 mm PPC"])
+        # The 7 mm BR was made for a single-shot pistol first.
+        self.assertEqual(cartridges.categories("7 mm BR Remington"), ("Kurzwaffe", "Langwaffe"))
 
 
 if __name__ == "__main__":

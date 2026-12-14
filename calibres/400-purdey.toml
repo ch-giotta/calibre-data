@@ -4,7 +4,19 @@ name = ".400 Purdey"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["400 purdey", "400 purdey light"]
+aliases = [
+  "400 purdey",
+  "400 purdey light",
+  "400 purdey 3",
+  "400 nitro for black powder 3 purdey",
+  "400 bpe purdey 3",
+  "400 nitro for black powder (3)",
+  "400 express 3",
+  "400 n.e. black powder 3",
+  "400 nitro for b.p. purdey",
+  "400-90-230",
+  "10.2x76 r",
+]
 display_aliases = [".400 Purdey Light Express"]
 
 origin = "GB"
@@ -22,7 +34,10 @@ neck = 10.85
 case_length = 76.2
 overall_length = 91.44
 bullet = 10.29
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page103.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page103.pdf",
+  "book:krcma p. 410",
+]
 
 [introduced]
 # COTW: around 1905.

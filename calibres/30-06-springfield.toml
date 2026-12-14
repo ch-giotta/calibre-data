@@ -2,7 +2,20 @@ name = ".30-06 Springfield"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["30-06", "3006", "30-06 sprg", "30-06 spfld"]
+aliases = [
+  "30-06",
+  "3006",
+  "30-06 sprg",
+  "30-06 spfld",
+  "30-20-06",
+  "7.62 mm long",
+  "30 springfield",
+  "30/06 springfield",
+  "30-06 usa springfield",
+  "7.62 mm modele 1949",
+  "7.62 mm modelo 68",
+  "7.62 mm largo",
+]
 display_aliases = ["7.62x63 mm"]
 
 origin = "US"
@@ -31,6 +44,7 @@ sources = [
   "book:cotw-18 p. 176",
   "book:donnelly p. 320",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page111.pdf",
+  "book:krcma p. 337",
 ]
 
 [introduced]

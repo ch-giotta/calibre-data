@@ -28,6 +28,7 @@ bullet = 5.7
 sources = [
   "https://en.wikipedia.org/wiki/5.6×50mm_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page4.pdf",
+  "book:krcma p. 115",
 ]
 
 [introduced]

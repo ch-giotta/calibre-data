@@ -2,7 +2,7 @@ name = ".460 S&W Magnum"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["460s&w"]
+aliases = ["460s&w", "460 smith & wesson magnum"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.460_S%26W_Magnum"]
@@ -15,7 +15,10 @@ neck = 12.14
 case_length = 45.72
 overall_length = 58.12
 bullet = 11.49
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=63"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=63",
+  "book:krcma p. 466",
+]
 
 [introduced]
 year = 2005

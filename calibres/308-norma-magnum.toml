@@ -10,19 +10,21 @@ origin_sources = ["https://en.wikipedia.org/wiki/.308_Norma_Magnum"]
 
 [mm]
 rim = 13.5
-base = 13.0
-shoulder = 12.5
-shoulder_at = 53.05
-neck_at = 57.25
-neck_base = 8.53
-# Drawing 08-065-BFC-010
-shoulder_angle = 24.8
-cite.shoulder_angle = ["https://municion.org/producto/308-norma-magnum-belted/"]
-neck = 8.1
+base = 13.03
+shoulder = 12.45
+shoulder_at = 52.94
+neck_at = 56.92
+neck_base = 8.65
+# C.I.P. 308 Norma Mag.
+shoulder_angle = 25.5
+cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/308-norma-mag-en.pdf"]
+neck = 8.65
 case_length = 65.0
 overall_length = 85.0
-bullet = 7.82
+bullet = 7.85
 sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/308-norma-mag-en.pdf",
+  "book:krcma p. 351",
   "https://en.wikipedia.org/wiki/.308_Norma_Magnum",
   "https://municion.org/producto/308-norma-magnum-belted/",
 ]

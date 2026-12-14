@@ -8,7 +8,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimfire"
 profile = "round"
-aliases = ["milbankamsler", "milbank-amsler", "milbank", "18x25r", "18x25.7r"]
+aliases = [
+  "milbankamsler",
+  "milbank-amsler",
+  "milbank",
+  "18x25r",
+  "18x25.7r",
+  "18x25 r swiss milbank-amsler",
+  "18x25 r milbank-amsler",
+]
 
 origin = "CH"
 origin_sources = ["https://municion.org/producto/18-x-257-r-rf-milbank-amsler/"]

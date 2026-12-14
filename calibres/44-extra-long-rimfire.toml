@@ -5,7 +5,12 @@ name = ".44 Extra Long Rimfire"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["44 extra long rf", "44 extra long rimfire"]
+aliases = [
+  "44 extra long rf",
+  "44 extra long rimfire",
+  "44 ballard extra long",
+  "44-50-238 extra long ballard",
+]
 
 origin = "US"
 origin_sources = []
@@ -22,9 +27,10 @@ bullet = 11.33
 sources = ["book:cotw-18 p. 670"]
 
 [introduced]
-# COTW: about 1869, though perhaps 1870-75; listed in 1876.
-year = 1869
-sources = ["book:cotw-18 p. 666"]
+# The atlas: older than 1866, when its maker Crittenden & Tibbals closed (COTW: about 1869); the year is the
+# latest the atlas allows.
+year = 1866
+sources = ["book:krcma p. 94", "book:cotw-18 p. 666"]
 
 [bullet]
 # COTW 18 p. 666 does not name the bullet's material; municion.org's sheet shows a lead one.

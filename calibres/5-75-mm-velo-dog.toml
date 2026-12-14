@@ -4,7 +4,16 @@ guns = ["handgun"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/56-mm-velo-dog/).
 profile = "flat"
-aliases = ["velodog", "5.75velodog", "5.5velodog", "5.5x30r"]
+aliases = [
+  "velodog",
+  "5.75velodog",
+  "5.5velodog",
+  "5.5x30r",
+  "5.8 mm velodog",
+  "5.5 mm no. 8 cartouches velo dog",
+  "5.8x30 für velodog",
+  "5.6 mm velo dog",
+]
 
 origin = "FR"
 origin_sources = [
@@ -24,7 +33,10 @@ bullet = 5.79
 # flat: the drawing gives the flat tip as Ø 3,00 (whole millimetres).
 flat = 3.0
 cite.flat = ["https://municion.org/producto/56-mm-velo-dog/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page3.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page3.pdf",
+  "book:krcma p. 119",
+]
 
 [introduced]
 year = 1894

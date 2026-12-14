@@ -4,7 +4,7 @@ name = ".44 Auto Mag"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["44 auto mag", "44 amp", "44 automag"]
+aliases = ["44 auto mag", "44 amp", "44 automag", "44 auto magnum", "44 auto mag pistol"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 670"]

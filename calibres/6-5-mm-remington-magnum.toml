@@ -34,6 +34,7 @@ bullet = 6.7
 sources = [
   "https://en.wikipedia.org/wiki/6.5mm_Remington_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page1.pdf",
+  "book:krcma p. 135",
 ]
 
 [introduced]

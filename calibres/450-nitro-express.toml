@@ -3,7 +3,7 @@ name = ".450 Nitro Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["450ne"]
+aliases = ["450ne", "450 nitro express 3 1/4"]
 
 origin = "GB"
 origin_sources = [
@@ -22,7 +22,10 @@ neck = 12.22
 case_length = 82.55
 overall_length = 100.33
 bullet = 11.63
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page115.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page115.pdf",
+  "book:krcma p. 455",
+]
 
 [introduced]
 year = 1898

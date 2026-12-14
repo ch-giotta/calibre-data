@@ -32,6 +32,7 @@ bullet = 7.23
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page4.pdf",
   "https://en.wikipedia.org/wiki/7mm_STW",
+  "book:krcma p. 154",
 ]
 
 [introduced]

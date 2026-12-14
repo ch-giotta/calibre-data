@@ -6,7 +6,18 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11.15x58r spanish", "43 spanish", "11x53 spanish"]
+aliases = [
+  "11.15x58r spanish",
+  "43 spanish",
+  "11x53 spanish",
+  "11x57 r remington spanish",
+  "11.15x58 r (.43) rem spanish",
+  "11 mm remington spanish",
+  "10.9x57.2",
+  "433 spanish",
+  "43-75-390 remington spanish",
+  "11.5x57.8 r",
+]
 display_aliases = [".43 Spanish"]
 
 origin = "ES"

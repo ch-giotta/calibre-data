@@ -3,7 +3,16 @@ name = ".38-55 Winchester"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["38-55", "38-55ballard"]
+aliases = [
+  "38-55",
+  "38-55ballard",
+  "38-55 winchester & marlin",
+  "38-55 winchester, marlin & ballard",
+  "38-55 marlin & ballard",
+  "38-55 everlasting",
+  "38-55-255 winchester",
+  "38-55-255 savage",
+]
 
 origin = "US"
 origin_sources = [

@@ -6,7 +6,16 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11mauser", "11x60r"]
+aliases = [
+  "11mauser",
+  "11x60r",
+  "11.15/60 mm",
+  "11.2x60r",
+  "43 mauser",
+  "43 german",
+  "11.15x60 r mauser",
+  "11 mm german",
+]
 
 origin = "DE"
 origin_sources = [
@@ -33,6 +42,7 @@ bullet = 11.4
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page53.pdf",
   "https://en.wikipedia.org/wiki/11×60mm_Mauser",
+  "book:krcma p. 266",
 ]
 
 [introduced]

@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: round, as the specimen drawing shows it (https://municion.org/producto/40-75-258-bullard-cf-straight/).
 profile = "round"
-aliases = ["40-75 bullard", "40-60 bullard"]
+aliases = ["40-75 bullard", "40-60 bullard", "40-75-260 bullard", "40-70-232 bullard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/40-75-258-bullard-cf-straight/"]
@@ -19,7 +19,7 @@ neck = 10.97
 case_length = 53.09
 overall_length = 64.52
 bullet = 10.49
-sources = ["book:cotw-18 p. 251"]
+sources = ["book:cotw-18 p. 251", "book:krcma p. 406"]
 
 [introduced]
 year = 1887

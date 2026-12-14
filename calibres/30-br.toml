@@ -1,0 +1,55 @@
+# Measurements from the C.I.P. sheet (maximum cartridge). The atlas's code line (p. 330) has «?» for
+# the type and other figures (rim 11.87, case 38.83), so it is not a source for them.
+name = ".30 BR"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 330.
+profile = "spitzer"
+aliases = ["30 bench rest", "30br"]
+
+origin = "US"
+origin_sources = [
+  "book:krcma p. 330",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-br-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.01
+base = 11.94
+shoulder = 11.66
+shoulder_at = 27.17
+neck_at = 30.05
+neck_base = 8.33
+# Half the cone angle alpha on the C.I.P. sheet (60°).
+shoulder_angle = 30
+neck = 8.33
+case_length = 38.41
+overall_length = 58.0
+bullet = 7.82
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-br-en.pdf",
+]
+
+[introduced]
+unknown = "Ronnie Long's 1999 benchrest round on the 6 mm BR Remington case, loaded by the shooters themselves (atlas p. 330); no year of a factory load was found."
+sources = ["book:krcma p. 330"]
+
+[primer]
+# Not checked: the 6 mm BR cases it is made from take small rifle primers.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.37
+ramp_top = 3.83
+groove_diameter = 10.4
+ramp_angle = 36.0
+groove_width = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-br-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

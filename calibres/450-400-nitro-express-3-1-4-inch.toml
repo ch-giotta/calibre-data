@@ -3,7 +3,14 @@ name = ".450/400 Nitro Express 3¼ inch"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["450/400magnum", "450/400mag", "450/400 3 1/4", "450/400 3.25"]
+aliases = [
+  "450/400magnum",
+  "450/400mag",
+  "450/400 3 1/4",
+  "450/400 3.25",
+  "450/400 magnum nitro express 3 1/4",
+  "450/400 3 1/4 nitro express",
+]
 
 origin = "GB"
 origin_sources = [
@@ -28,7 +35,10 @@ neck = 11.05
 case_length = 82.55
 overall_length = 100.33
 bullet = 10.41
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page118.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page118.pdf",
+  "book:krcma p. 412",
+]
 
 [introduced]
 # Lookalike variants (2026-11-08).

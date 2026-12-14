@@ -3,7 +3,7 @@ name = ".303 Savage"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["303savage", "301savage"]
+aliases = ["303savage", "301savage", "301 savage england"]
 
 origin = "US"
 origin_sources = [
@@ -27,10 +27,11 @@ cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-e
 neck = 8.5
 case_length = 51.2
 overall_length = 64.0
-bullet = 7.8
+bullet = 7.9
 sources = [
   "https://en.wikipedia.org/wiki/.303_Savage",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page75.pdf",
+  "book:krcma p. 346",
 ]
 
 [introduced]

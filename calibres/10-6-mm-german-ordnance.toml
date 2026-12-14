@@ -4,7 +4,26 @@ name = "10.6 mm German Ordnance"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["10.6 german", "10.6 reichsrevolver", "10.6mm reichsrevolver", "10.6x25r", "11mm german service", "11 mm german service revolver", "10.55 german"]
+aliases = [
+  "10.6 german",
+  "10.6 reichsrevolver",
+  "10.6mm reichsrevolver",
+  "10.6x25r",
+  "11mm german service",
+  "11 mm german service revolver",
+  "10.55 german",
+  "10.6 mm german ordnance revolver m 1879 & 83",
+  "10.6 mm deutscher reichs-revolver",
+  "10.6 mm deutscher revolver m 1880/84",
+  "10.6 mm service revolver",
+  "10.6 kavallerie revolver m. 1880",
+  "10.6 mm offiziers revolver m. 1884",
+  "10.85 mm deutscher reichsrevolver m. 79 & 84",
+  "11 mm deutscher dienst-revolver",
+  "10.8x25 m.r.r.",
+  "10.8x25 r.r.",
+  "10.85x24.90 rev. m.79 & 83",
+]
 
 origin = "DE"
 origin_sources = ["book:ammo-encyclopedia-2 p. 706"]

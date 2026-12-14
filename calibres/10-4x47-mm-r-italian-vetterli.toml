@@ -6,7 +6,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["10.4x47r", "italian vetterli"]
+aliases = [
+  "10.4x47r",
+  "italian vetterli",
+  "10.35x47r",
+  "10.4 mm vetterli italian m. 70",
+  "10.6x48r",
+  "10.4 mm vetterli-vitali",
+  "10.8x48r",
+]
 display_aliases = ["10.4 mm Vetterli M1870"]
 
 origin = "IT"

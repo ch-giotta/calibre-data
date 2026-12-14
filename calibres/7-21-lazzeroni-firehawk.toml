@@ -4,7 +4,7 @@ name = "7.21 Lazzeroni Firehawk"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.21 firehawk", "7.21mm firehawk", "lazzeroni firehawk"]
+aliases = ["7.21 firehawk", "7.21mm firehawk", "lazzeroni firehawk", "284 firehawk"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/721-mm-lazzeroni-firehawk/"]
@@ -26,7 +26,11 @@ overall_length = 90.17
 bullet = 7.21
 # shoulder_at from the drawing 07-071-BGC-030: SL 59.00 on a case of CL 71.03, taken from the
 # mouth (case_length - (CL - SL)).
-sources = ["book:cotw-18 p. 452", "https://municion.org/producto/721-mm-lazzeroni-firehawk/"]
+sources = [
+  "book:cotw-18 p. 452",
+  "book:krcma p. 163",
+  "https://municion.org/producto/721-mm-lazzeroni-firehawk/",
+]
 
 [introduced]
 year = 1996

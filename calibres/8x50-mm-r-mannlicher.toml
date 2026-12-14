@@ -4,7 +4,16 @@ name = "8x50 mm R Mannlicher"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["8x50rmannlicher", "8x50r"]
+aliases = [
+  "8x50rmannlicher",
+  "8x50r",
+  "8 mm greek",
+  "8x50 r austrian mannlicher m93",
+  "8 mm mannlicher bulgarian",
+  "8.2x50 r mannlicher",
+  "8 mm mannlicher austrian",
+  "8.2x50.5r",
+]
 
 origin = "AH"
 origin_sources = ["https://en.wikipedia.org/wiki/8×50mmR_Mannlicher"]
@@ -12,22 +21,23 @@ obsolete = true
 rare = true
 
 [mm]
-rim = 14.11
-base = 12.48
-shoulder = 12.01
+rim = 14.2
+base = 12.6
+shoulder = 12.09
 shoulder_at = 38.29
 neck_at = 44.17
 neck_base = 9.04
 # C.I.P. 8 x 50 R
 shoulder_angle = 14.5
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page30.pdf"]
-neck = 9.03
-case_length = 50.38
-overall_length = 76.21
+neck = 8.9
+case_length = 50.2
+overall_length = 76.0
 bullet = 8.22
 sources = [
   "https://en.wikipedia.org/wiki/8×50mmR_Mannlicher",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page30.pdf",
+  "book:krcma p. 194",
 ]
 
 [introduced]

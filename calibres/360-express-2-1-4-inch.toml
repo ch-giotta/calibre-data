@@ -7,7 +7,14 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/360-express-2-1-4-bp-nbp-ne/).
 profile = "flat"
-aliases = ["360 express", "360 2 1/4"]
+aliases = [
+  "360 express",
+  "360 2 1/4",
+  "360 express 2 1/4",
+  "360-50-160 boxer 2 1/4",
+  "360 nitro express 2 1/4",
+  "360 nitro for black powder",
+]
 
 origin = "GB"
 origin_sources = []

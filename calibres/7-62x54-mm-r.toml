@@ -5,7 +5,21 @@ kind = "rimmed"
 profile = "round"
 # Today: pointed, since the 150-grain bullet of 1909 (COTW 18 p. 548).
 profile_today = "spitzer"
-aliases = ["7.62x54r", "762x54r"]
+aliases = [
+  "7.62x54r",
+  "762x54r",
+  "7.62x54 r mosin",
+  "7.9x52.9 (7.62 mm) russian mosin",
+  "7.62 mm mosin-nagant m 1908/30",
+  "7.62 mm mosin-nagant m 91",
+  "cartridge s 262 (r)",
+  "7.62 mm russian long",
+  "vintovočnyj patron",
+  "7.62x54 r russian model 1891",
+  "vz. 59",
+  "7.62x54 r finnish",
+  "trojlinějka",
+]
 
 origin = "RUE"
 origin_sources = ["https://en.wikipedia.org/wiki/7.62×54mmR"]
@@ -29,6 +43,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page29.pdf",
   "book:cotw-18 p. 573",
   "book:janes-ammo-2002 p. 681",
+  "book:krcma p. 174",
 ]
 
 [introduced]

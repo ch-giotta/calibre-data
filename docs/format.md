@@ -73,7 +73,7 @@ origin_sources = [
 worldwide = true
 
 [mm]
-rim = 11.9
+rim = 12.01
 base = 11.9
 shoulder = 11.5
 shoulder_at = 39.62
@@ -87,6 +87,7 @@ bullet = 7.85
 sources = [
   "book:cotw-18 p. 176",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf",
+  "book:krcma p. 350",
 ]
 
 [introduced]
@@ -480,7 +481,9 @@ belted case, up to a belt that ends 4.3 mm in front of the rim.
   materials). The original stays in `[bullet]` and `[case]`; the posters draw the original, the apps
   draw what is found today. Only for rounds still made or loaded today (by factories or, for cases,
   reloaders): the GP 11's first bullets of 1911 were silver, today's are copper-coloured; the 7.62x54
-  R's first cases were brass, most sold today are steel. A head part (`head`, `headMaterial`) stays the
+  R's first cases were brass, most sold today are steel. For an obsolete round, the later issue most
+  rounds found today come from: the Kadettenpatrone's bullet was hard lead in 1897, jacketed later. A
+  `jacket` goes with a jacketed or a lead original bullet. A head part (`head`, `headMaterial`) stays the
   original's. Not for shot shells or loose projectiles. It needs a source, and a comment right above
   each key says what the source shows.
 

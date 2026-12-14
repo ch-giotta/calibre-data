@@ -29,6 +29,7 @@ bullet = 7.21
 sources = [
   "https://en.wikipedia.org/wiki/.284_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page105.pdf",
+  "book:krcma p. 327",
 ]
 
 [introduced]

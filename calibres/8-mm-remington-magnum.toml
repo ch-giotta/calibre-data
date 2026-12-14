@@ -30,6 +30,7 @@ bullet = 8.2
 sources = [
   "https://en.wikipedia.org/wiki/8mm_Remington_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page6.pdf",
+  "book:krcma p. 191",
 ]
 
 [introduced]

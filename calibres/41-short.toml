@@ -4,7 +4,15 @@ name = ".41 Short"
 guns = ["handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["41short", "41rf"]
+aliases = [
+  "41short",
+  "41rf",
+  "41 short rimfire",
+  "41 derringer",
+  "41 rimfire derringer",
+  "41-100 derringer",
+  "eley's 410",
+]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.41_Short"]

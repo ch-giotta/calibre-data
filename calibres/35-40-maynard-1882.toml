@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/35-40-maynard-1882/).
 profile = "flat"
-aliases = ["35-40 maynard", "35-40 maynard 1882"]
+aliases = ["35-40 maynard", "35-40 maynard 1882", "35-40 maynard m. 1882", "35-40-250 maynard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/35-40-maynard-1882/"]

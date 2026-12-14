@@ -3,7 +3,7 @@ name = ".35 Winchester"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["35win"]
+aliases = ["35win", "35 win. model 1895", "8.5x61r", "9x62r", "35 wcf"]
 
 origin = "US"
 origin_sources = [
@@ -16,22 +16,23 @@ obsolete = true
 rare = true
 
 [mm]
-rim = 13.7
-base = 11.6
-shoulder = 10.5
+rim = 13.79
+base = 11.72
+shoulder = 10.86
 shoulder_at = 51.4
 neck_at = 53.34
 neck_base = 9.8
 # C.I.P. 35 Win.
 shoulder_angle = 15.3
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page86.pdf"]
-neck = 9.6
-case_length = 61.0
-overall_length = 80.0
+neck = 9.71
+case_length = 61.34
+overall_length = 80.65
 bullet = 9.1
 sources = [
   "https://en.wikipedia.org/wiki/.35_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page86.pdf",
+  "book:krcma p. 372",
 ]
 
 [introduced]

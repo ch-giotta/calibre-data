@@ -4,7 +4,7 @@ name = ".22 BB Cap"
 guns = ["rifle", "handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["22bb", "bbcap", "flobert"]
+aliases = ["22bb", "bbcap", "flobert", "22 bullet breech cap", "22 bulleted breech cap"]
 
 origin = "FR"
 origin_sources = [

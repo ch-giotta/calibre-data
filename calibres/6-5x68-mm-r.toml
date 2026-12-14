@@ -3,7 +3,7 @@ name = "6.5x68 mm R"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["6.5x68r"]
+aliases = ["6.5x68r", "6.5x68 r rws"]
 
 origin = "DE"
 origin_sources = [
@@ -26,7 +26,10 @@ neck = 7.6
 case_length = 67.5
 overall_length = 87.5
 bullet = 6.7
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page18.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page18.pdf",
+  "book:krcma p. 144",
+]
 
 [introduced]
 # naboje.org: RWS brought it out in the 1960s, after the rimless 6.5x68; the earliest year is kept.

@@ -6,7 +6,20 @@ kind = "rimless"
 profile = "round"
 # Today: pointed, since Spain's service round of 1913 (https://en.wikipedia.org/wiki/7×57mm_Mauser).
 profile_today = "spitzer"
-aliases = ["7x57", "7mmmauser"]
+aliases = [
+  "7x57",
+  "7mmmauser",
+  "7x57 dwm",
+  "7x57 m 93",
+  "7x57 mauser m/06",
+  "patrone model 93/7 mm",
+  "patrone model 88/93 kal. 7 mm",
+  "7 mm beretta",
+  "7 mm bresel",
+  "7 mm mexican mauser",
+  "7 mm spain mauser",
+  "276 mauser",
+]
 
 origin = "DE"
 origin_sources = [
@@ -35,6 +48,7 @@ sources = [
   "book:cotw-18 p. 573",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page33.pdf",
   "https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=58",
+  "book:krcma p. 160",
 ]
 
 [introduced]

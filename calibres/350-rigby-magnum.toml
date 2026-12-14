@@ -3,7 +3,13 @@ name = ".350 Rigby Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["350rigby"]
+aliases = [
+  "350rigby",
+  "350 magnum rigby",
+  "350 no. 1 rigby",
+  "350 rimless magnum (rigby)",
+  "8.5x69.5",
+]
 
 origin = "GB"
 origin_sources = [
@@ -31,6 +37,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page138.pdf",
   "book:cotw-18 p. 608",
   "book:donnelly p. 429",
+  "book:krcma p. 374",
 ]
 
 [introduced]

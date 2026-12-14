@@ -4,7 +4,14 @@ name = "5 mm Bergmann"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["5bergmann", "5 bergmann"]
+aliases = [
+  "5bergmann",
+  "5 bergmann",
+  "5 mm bergmann no. 2-mod. 96",
+  "5 mm bergmann no.2 pistole",
+  "5 mm bergmann no.2 selbstlade pistole",
+  "5 mm no.2 taschen pistole bergmann",
+]
 
 origin = "DE"
 origin_sources = []

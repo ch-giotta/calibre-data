@@ -4,7 +4,7 @@ name = "6.53 Lazzeroni Scramjet"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6.53 scramjet", "6.53mm scramjet", "lazzeroni scramjet"]
+aliases = ["6.53 scramjet", "6.53mm scramjet", "lazzeroni scramjet", "257 scramjet"]
 
 origin = "US"
 origin_sources = []

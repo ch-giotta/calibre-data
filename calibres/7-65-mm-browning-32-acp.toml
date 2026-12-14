@@ -2,7 +2,25 @@ name = "7.65 mm Browning (.32 ACP)"
 guns = ["handgun"]
 kind = "semi-rimmed"
 profile = "round"
-aliases = ["7.65browning", "32acp", "32auto", "7,65"]
+aliases = [
+  "7.65browning",
+  "32acp",
+  "32auto",
+  "7,65",
+  "7.65 mm acp",
+  "7.65 mm for semi-auto pistol",
+  "7.8x17.5 browning",
+  "7.65 mm browning m. 1897",
+  "7.65 (32) automatic",
+  "7.65 mm browning m. 1900",
+  "32 asp",
+  "7.65 mm pist. cartridge no. 19",
+  "7.65 mm pist. cartridge 260(h)",
+  "32 automatic",
+  "7.65 mm for pistols browning, mauser, beretta",
+  "32 auto colt",
+  "32-7.62 mm auto",
+]
 display_aliases = [".32 ACP", ".32 Auto"]
 
 # The 7.65 mm Browning was issued by France from 1915 (710,000 Ruby pistols), Russia 1916, Finland 1919, Italy

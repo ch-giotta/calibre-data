@@ -1,0 +1,56 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The 5.6x50 mm R Magnum case necked up to 6 mm, for the Ferlach gunsmith Herbert Scheiring (atlas
+# p. 128).
+name = "6x50 mm R Scheiring"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 128.
+profile = "spitzer"
+aliases = ["6x50 r scheiring"]
+
+origin = "AT"
+origin_sources = [
+  "book:krcma p. 128",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page7.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 10.9
+base = 9.59
+shoulder = 9.0
+shoulder_at = 40.26
+neck_at = 42.87
+neck_base = 6.78
+# Half the cone angle alpha on the C.I.P. sheet (46°04'44").
+shoulder_angle = 23.0
+neck = 6.75
+case_length = 50.0
+overall_length = 69.0
+bullet = 6.17
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page7.pdf",
+  "book:krcma p. 128",
+]
+
+[introduced]
+# The C.I.P. sheet is dated 29 September 1987; the atlas (p. 128) has it made in 1990 for Herbert
+# Scheiring. The earlier year is kept.
+year = 1987
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page7.pdf"]
+
+[primer]
+# Not checked; probably small rifle, as the 5.6x50 mm R Magnum it is made from.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page7.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

@@ -6,7 +6,24 @@ name = "7.5 mm Swiss Ordnance 1882"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["7.5ord", "7.5revolver", "revolver82", "7.5nagant", "7.5norwegiannagant"]
+aliases = [
+  "7.5ord",
+  "7.5revolver",
+  "revolver82",
+  "7.5nagant",
+  "7.5norwegiannagant",
+  "7.5 mm ordnance suisse",
+  "7.5 mm swiss revolver",
+  "7.5 mm swiss m.82",
+  "7.5 mm swiss schmidt m. 1882",
+  "7.5 mm (.295) nagant (swiss m.)",
+  "7.5 mm nagant swiss",
+  "7.5 mm swiss infantry m. 1882",
+  "7.72x22.80 swiss ordnance",
+  "7.5 mm swiss ordnance special",
+  "7.72x22.80 cal. 7.5 mm swiss",
+  "7.5 mm swiss army",
+]
 
 origin = "CH"
 # Wikipedia's infobox names Belgium: not listed.
@@ -27,6 +44,7 @@ bullet = 8.0
 sources = [
   "https://en.wikipedia.org/wiki/7.5mm_1882_Ordnance",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page8.pdf",
+  "book:krcma p. 164",
 ]
 
 [introduced]

@@ -5,7 +5,7 @@ name = ".46 Extra Long Rimfire"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["46 extra long rf", "46 extra long rimfire"]
+aliases = ["46 extra long rf", "46 extra long rimfire", "46-57-305 e.l.", "46-40-300 ballard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/46-extra-long-rf/"]

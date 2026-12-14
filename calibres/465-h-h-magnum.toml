@@ -3,7 +3,7 @@ name = ".465 H&H Magnum"
 guns = ["rifle"]
 kind = "belted"
 profile = "round"
-aliases = ["465hh", "465h&h"]
+aliases = ["465hh", "465h&h", "465 holland & holland belted magnum"]
 
 origin = "GB"
 origin_sources = [
@@ -32,6 +32,7 @@ bullet = 11.9
 sources = [
   "https://en.wikipedia.org/wiki/.465_H%26H_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page38.pdf",
+  "book:krcma p. 468",
 ]
 
 [introduced]

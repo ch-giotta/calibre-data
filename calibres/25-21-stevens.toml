@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/25-21-86-stevens/).
 profile = "flat"
-aliases = ["25-21", "25-21 stevens"]
+aliases = ["25-21", "25-21 stevens", "25-21-86 stevens"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/25-21-86-stevens/"]
@@ -22,7 +22,7 @@ bullet = 6.53
 # flat: the drawing gives the flat tip as Ø 4,00 (whole millimetres).
 flat = 4.0
 cite.flat = ["https://municion.org/producto/25-21-86-stevens/"]
-sources = ["book:cotw-18 p. 249"]
+sources = ["book:cotw-18 p. 249", "book:krcma p. 312"]
 
 [introduced]
 # COTW: developed about 1897.

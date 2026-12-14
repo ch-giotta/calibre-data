@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/113-x-51-r-dutch-beaumont-mle-1871-78/).
 profile = "flat"
-aliases = ["11x52r", "11x52r beaumont"]
+aliases = ["11x52r", "11x52r beaumont", "11x52 r beaumont holland", "11x52 beaumont m71/78 holland"]
 
 origin = "NL"
 origin_sources = []
@@ -38,6 +38,7 @@ sources = [
   "book:cotw-18 p. 574",
   "https://municion.org/producto/113-x-51-r-dutch-beaumont-mle-1871-78/",
   "book:donnelly p. 554",
+  "book:krcma p. 262",
 ]
 
 [introduced]

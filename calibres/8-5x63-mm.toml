@@ -1,0 +1,59 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# W. Reb's rimless version of the 8.5x63 mm R, for bolt-action rifles (atlas p. 209).
+name = "8.5x63 mm"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 209.
+profile = "spitzer"
+aliases = ["8.5x63"]
+
+origin = "DE"
+origin_sources = [
+  "book:krcma p. 209",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/8-5-x-63-210205-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.01
+base = 11.89
+shoulder = 11.47
+shoulder_at = 53.42
+neck_at = 54.69
+neck_base = 9.33
+# Half the cone angle alpha on the C.I.P. sheet (80°13'47").
+shoulder_angle = 40.1
+neck = 9.32
+case_length = 63.0
+overall_length = 84.0
+bullet = 8.59
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/8-5-x-63-210205-en.pdf",
+  "book:krcma p. 209",
+]
+
+[introduced]
+# The atlas: designed at the end of the 1980s; 1987 is kept for the end of the 1980s. The C.I.P.
+# sheets are dated 1992.
+year = 1987
+sources = ["book:krcma p. 209"]
+
+[primer]
+# Not checked.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.24
+ramp_top = 3.2
+groove_diameter = 10.4
+ramp_angle = 37.8
+groove_width = 1.0
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/8-5-x-63-210205-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

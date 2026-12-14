@@ -4,7 +4,15 @@ name = "7.63 mm Mannlicher"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["7.63mannlicher", "7.65 mannlicher", "7.63 mannlicher"]
+aliases = [
+  "7.63mannlicher",
+  "7.65 mannlicher",
+  "7.63 mannlicher",
+  "7.65 mm mannlicher m. 1901",
+  "7.65 mm mannlicher m. 1904-1905",
+  "7.65 mm mannlicher m. 1915",
+  "7.8x21 mannlicher",
+]
 
 origin = "AH"
 origin_sources = ["https://municion.org/producto/763-mm-mannlicher/"]

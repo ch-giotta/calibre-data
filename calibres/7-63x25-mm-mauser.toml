@@ -5,7 +5,18 @@ name = "7.63x25 mm Mauser"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["7.63mauser", "30mauser"]
+aliases = [
+  "7.63mauser",
+  "30mauser",
+  "7.63 (30) for mauser pistol",
+  "7.63x24.6",
+  "7.63 mm for mauser pistol",
+  "30 automatic pistol",
+  "7.63 mm for mauser m.1896",
+  "30 automatic (mauser & borchardt)",
+  "7.63 mm for semi-auto mauser pistol",
+  "30 (7.63) mauser",
+]
 
 origin = "DE"
 origin_sources = [
@@ -31,6 +42,7 @@ bullet = 7.86
 sources = [
   "https://en.wikipedia.org/wiki/7.63×25mm_Mauser",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page11.pdf",
+  "book:krcma p. 176",
 ]
 
 [introduced]

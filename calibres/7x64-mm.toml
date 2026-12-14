@@ -2,7 +2,7 @@ name = "7x64 mm"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7x64"]
+aliases = ["7x64", "7.2x64", "7x64 brenneke", "276 brenneke"]
 
 origin = "DE"
 origin_sources = [
@@ -27,6 +27,7 @@ bullet = 7.24
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page34.pdf",
   "book:cotw-18 p. 651",
+  "book:krcma p. 161",
 ]
 
 [introduced]

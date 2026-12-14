@@ -4,7 +4,14 @@ name = "7.65 mm Roth-Sauer"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["7.65 roth-sauer", "7.65rothsauer", "7.65 roth sauer"]
+aliases = [
+  "7.65 roth-sauer",
+  "7.65rothsauer",
+  "7.65 roth sauer",
+  "7.8x12.8 roth-sauer",
+  "7.8 mm roth-sauer",
+  "8 mm alfa",
+]
 
 origin = "AH"
 origin_sources = ["book:ammo-encyclopedia-2 p. 652"]

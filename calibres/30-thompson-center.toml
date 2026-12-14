@@ -3,7 +3,7 @@ name = ".30 Thompson/Center"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["30tc"]
+aliases = ["30tc", "30 t/c"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 7.82
 sources = [
   "https://en.wikipedia.org/wiki/.30_Thompson_Center",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page109.pdf",
+  "book:krcma p. 331",
 ]
 
 [introduced]

@@ -8,7 +8,13 @@ kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/40-70-330-sharps-necked-2-1-4-case/).
 profile = "flat"
 # The 40-70 Remington (COTW 18 p. 223) is Remington's version of this round.
-aliases = ["40-70 sharps necked", "40-70 remington", "40-2 1/4 sharps"]
+aliases = [
+  "40-70 sharps necked",
+  "40-70 remington",
+  "40-2 1/4 sharps",
+  "40-70 sharps 2 1/4 (necked)",
+  "40-70-330 remington reloadable",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/40-70-330-sharps-necked-2-1-4-case/"]
@@ -35,6 +41,7 @@ bullet = 10.24
 flat = 5.0
 sources = [
   "book:cotw-18 p. 251",
+  "book:krcma p. 405",
   "https://municion.org/producto/40-70-330-sharps-necked-2-1-4-case/",
 ]
 

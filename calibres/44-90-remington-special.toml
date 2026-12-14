@@ -7,7 +7,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["44-90 remington special", "44-90 remington necked"]
+aliases = ["44-90 remington special", "44-90 remington necked", "44-90-520 remington"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 455"]

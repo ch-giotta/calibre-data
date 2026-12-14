@@ -4,7 +4,18 @@ name = ".30-40 Krag"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["30-40", "30-40krag", "30army"]
+aliases = [
+  "30-40",
+  "30-40krag",
+  "30army",
+  "30 u.s. government",
+  "30 krag-jorgensen",
+  "7.62 mm krag-jorgensen",
+  "30 u.s. army",
+  "7.62x59r",
+  "30 u.s. govt",
+  "7.8x58.5 krag-jorgensen",
+]
 
 origin = "US"
 origin_sources = [
@@ -15,7 +26,7 @@ origin_sources = [
 
 [mm]
 rim = 13.8
-base = 11.6
+base = 11.71
 shoulder = 10.7
 shoulder_at = 43.82
 neck_at = 46.45
@@ -30,6 +41,7 @@ bullet = 7.8
 sources = [
   "https://en.wikipedia.org/wiki/.30-40_Krag",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page71.pdf",
+  "book:krcma p. 336",
 ]
 
 [introduced]

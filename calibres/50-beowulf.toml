@@ -3,7 +3,7 @@ name = ".50 Beowulf"
 guns = ["rifle"]
 kind = "rimless"
 profile = "flat"
-aliases = ["50beowulf"]
+aliases = ["50beowulf", "12.7x42 mm rb"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.50_Beowulf"]

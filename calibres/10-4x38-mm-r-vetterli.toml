@@ -7,7 +7,22 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimfire"
 profile = "round"
-aliases = ["vetterli", "10.4", "10.4vetterli", "10.4x38"]
+aliases = [
+  "vetterli",
+  "10.4",
+  "10.4vetterli",
+  "10.4x38",
+  "10.4x38 r swiss vetterli",
+  "10.5 mm swiss",
+  "41 swiss rifle",
+  "41 vetterli",
+  "41 swiss milbank-amsler",
+  "41-60-312",
+  "swiss vetterli mod. 69/81",
+  "patrone mod. 1871 vetterli",
+  "patrone mod. 1878 vetterli",
+  "neue patrone mod. 1890 vetterli",
+]
 
 origin = "CH"
 origin_sources = ["https://en.wikipedia.org/wiki/.41_Swiss"]

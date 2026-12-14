@@ -4,7 +4,7 @@ name = ".45 Blaser"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["45blaser", "45 blaser"]
+aliases = ["45blaser", "45 blaser", "11.7x55"]
 
 origin = "DE"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 11.64
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/45-blaser-220214-en.pdf",
   "book:cotw-18 p. 652",
+  "book:krcma p. 441",
 ]
 
 [introduced]

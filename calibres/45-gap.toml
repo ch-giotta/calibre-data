@@ -2,7 +2,7 @@ name = ".45 GAP"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["45gap"]
+aliases = ["45gap", "45 glock"]
 
 # Ernest Durham at CCI/Speer (Lewiston, Idaho) designed and loaded it 2002/03 at Glock's request; the Glock 37 followed. Wikipedia: Austria and US; municion.org: Austria 2002: AT
 origin = "US"
@@ -19,6 +19,7 @@ bullet = 11.5
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page80.pdf",
   "book:cotw-18 p. 529",
+  "book:krcma p. 436",
 ]
 
 [introduced]

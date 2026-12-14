@@ -4,7 +4,7 @@ name = "6.5x58 mm R Krag-Jørgensen"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["6.5x58r krag"]
+aliases = ["6.5x58r krag", "6.5x58 r krag-jörgensen", "6.5 mm krag-jörgensen", "6.5 mm danish"]
 
 origin = "DK"
 origin_sources = ["https://municion.org/producto/65-x-58-r-krag-jorgensen-m-1928-33/"]
@@ -27,6 +27,7 @@ overall_length = 82.55
 bullet = 6.71
 sources = [
   "book:cotw-18 p. 651",
+  "book:krcma p. 142",
   "https://municion.org/producto/65-x-58-r-krag-jorgensen-m-1928-33/",
 ]
 

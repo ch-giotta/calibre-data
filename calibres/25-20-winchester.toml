@@ -4,7 +4,16 @@ guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
 # The 25-20 Marlin (COTW 18 p. 187) was this round loaded for the Marlin 1894, with another bullet nose.
-aliases = ["25-20", "25wcf", "25-20 marlin"]
+aliases = [
+  "25-20",
+  "25wcf",
+  "25-20 marlin",
+  "25-20-85 winchester",
+  "25-20 winchester center fire",
+  "25-20 w.c.f",
+  "25/32-20 w.c.f",
+  "6.5x33r",
+]
 
 origin = "US"
 origin_sources = [
@@ -32,6 +41,7 @@ cite.flat = ["https://municion.org/producto/25-20-winchester-cf/"]
 sources = [
   "https://en.wikipedia.org/wiki/.25-20_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page60.pdf",
+  "book:krcma p. 311",
 ]
 
 [introduced]

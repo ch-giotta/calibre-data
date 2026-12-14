@@ -4,7 +4,7 @@ name = ".256 Newton"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["256 newton"]
+aliases = ["256 newton", "6.5 mm newton"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/256-newton/"]

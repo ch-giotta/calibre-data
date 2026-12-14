@@ -3,7 +3,7 @@ name = "10.75x65 mm R Collath"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["10.75x65r", "10.75x65r collath"]
+aliases = ["10.75x65r", "10.75x65r collath", "g 65/10.75"]
 
 origin = "DE"
 origin_sources = []

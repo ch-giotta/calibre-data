@@ -6,7 +6,7 @@ name = ".50-95 WCF"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["50-95", "50-95express"]
+aliases = ["50-95", "50-95express", "50-95 winchester"]
 
 origin = "US"
 origin_sources = [
@@ -33,7 +33,10 @@ bullet = 13.03
 # flat: the drawing gives the flat tip as Ø 7,00 (whole millimetres).
 flat = 7.0
 cite.flat = ["https://municion.org/producto/50-95-300-winchester/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page122.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page122.pdf",
+  "book:krcma p. 479",
+]
 
 [introduced]
 # Year of production on the product page.

@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# G. J. Wasser's round for metallic silhouette shooting with the Contender pistol and other handguns
+# (atlas pp. 157–158).
+name = "7x49 mm GJW"
+guns = ["handgun"]
+kind = "rimless"
+# Nose: atlas photo, p. 157.
+profile = "round"
+aliases = ["7 mm gjw"]
+
+# The C.I.P. sheet names DE. The atlas names its designer, the Swiss G. J. Wasser: CH.
+origin = "DE"
+origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page5.pdf"]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 9.6
+base = 9.54
+shoulder = 9.3
+shoulder_at = 42.32
+neck_at = 43.23
+neck_base = 7.77
+# Half the cone angle alpha on the C.I.P. sheet (80°06'18").
+shoulder_angle = 40.1
+neck = 7.77
+case_length = 49.0
+overall_length = 73.5
+bullet = 7.25
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page5.pdf",
+  "book:krcma p. 157",
+]
+
+[introduced]
+# C.I.P. dates its sheet 19 February 1991; the atlas (p. 158) has it designed at the end of the
+# 1980s and made in series from 1992. The earlier year is kept.
+year = 1991
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page5.pdf"]
+
+[primer]
+# Not checked.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.14
+ramp_top = 3.1
+groove_diameter = 8.44
+ramp_angle = 25.4
+groove_width = 0.8
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page5.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

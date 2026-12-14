@@ -22,8 +22,8 @@ neck_base = 7.75
 shoulder_angle = 48.1
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page14.pdf"]
 neck = 7.7
-case_length = 65.0
-overall_length = 83.0
+case_length = 64.74
+overall_length = 83.69
 bullet = 7.0
 # nose: read to scale off the specimen drawing 07-065-BFC-030:
 # the curve starts 13.2 mm behind the tip, of the 15.38 mm out of its case (TL 79.96, CL 64.58).
@@ -32,6 +32,7 @@ cite.nose = ["https://municion.org/producto/270-weatherby-magnum-belted/"]
 sources = [
   "https://en.wikipedia.org/wiki/.270_Weatherby_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page14.pdf",
+  "book:krcma p. 321",
 ]
 
 [introduced]

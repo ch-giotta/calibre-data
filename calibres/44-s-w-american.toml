@@ -4,7 +4,24 @@ name = ".44 S&W American"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["44 s&w american", "44 american", "44 smith & wesson american"]
+aliases = [
+  "44 s&w american",
+  "44 american",
+  "44 smith & wesson american",
+  "44 smith & wesson army revolver",
+  "44 no.3 american",
+  "44-25-225 s&w army revolver",
+  "44 am.-23-220",
+  "44 s&w (american model)",
+  "44-25-225 usa",
+  "44 s&w no.3 american",
+  "10.6x22.4-american 44",
+  "44 s&w revolver (american)",
+  "11.2x23 r",
+  "11x23 r",
+  "s&w cal. 44 americanisch",
+  "s.&w. 44-100",
+]
 
 origin = "US"
 origin_sources = [

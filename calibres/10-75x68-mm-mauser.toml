@@ -3,7 +3,14 @@ name = "10.75x68 mm Mauser"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["10.75x68"]
+aliases = [
+  "10.75x68",
+  "10.75 mm mauser",
+  "cartridge 10.5x68",
+  "10.75 (10.5 mm) mauser",
+  "m68/10.75 mm",
+  "423 mauser",
+]
 
 origin = "DE"
 origin_sources = [
@@ -31,12 +38,14 @@ bullet = 10.78
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page74.pdf",
   "book:cotw-18 p. 652",
+  "book:krcma p. 255",
 ]
 
 [introduced]
-# COTW: the early 1920s; the decade's first year is kept.
-year = 1920
-sources = ["book:cotw-18 p. 647"]
+# The atlas: designed around 1909 and first listed in the Alfa catalogue of 1911 (COTW: the early 1920s); the
+# catalogue year is kept.
+year = 1911
+sources = ["book:krcma p. 255", "book:cotw-18 p. 647"]
 
 [primer]
 # The table gives a .217 in. Berdan primer, within 0.2 mm of the large Boxer size.

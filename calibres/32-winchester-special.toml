@@ -3,7 +3,7 @@ name = ".32 Winchester Special"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["32winspecial", "32ws"]
+aliases = ["32winspecial", "32ws", "32 special", "7.65x52r", "32 spl"]
 
 origin = "US"
 origin_sources = [
@@ -32,6 +32,7 @@ cite.flat = ["https://municion.org/producto/32-winchester-cf-special/"]
 sources = [
   "https://en.wikipedia.org/wiki/.32_Winchester_Special",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page80.pdf",
+  "book:krcma p. 357",
 ]
 
 [introduced]

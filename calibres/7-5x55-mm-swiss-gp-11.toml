@@ -6,7 +6,20 @@ name = "7.5x55 mm Swiss (GP 11)"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["gp11", "gp 11", "7.5x55", "7.5", "7.5mm", "7.5swiss", "k31"]
+aliases = [
+  "gp11",
+  "gp 11",
+  "7.5x55",
+  "7.5",
+  "7.5mm",
+  "7.5swiss",
+  "k31",
+  "7.5x55 suisse",
+  "7.5 mm gp 11",
+  "7.5 schmidt-rubin m. 1911",
+  "7.5x55 gp 31",
+  "7.5x55 gp 11",
+]
 display_aliases = ["GP 11", "7.5 mm Swiss"]
 
 origin = "CH"
@@ -26,14 +39,15 @@ neck_base = 8.68
 # C.I.P. 7,5 x 55 Suisse
 shoulder_angle = 30.5
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page46.pdf"]
-neck = 8.5
+neck = 8.58
 case_length = 55.6
-overall_length = 77.5
+overall_length = 77.7
 bullet = 7.77
 sources = [
   "book:cotw-18 p. 573",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page46.pdf",
   "book:hornady-10 p. 469",
+  "book:krcma p. 167",
 ]
 
 [introduced]

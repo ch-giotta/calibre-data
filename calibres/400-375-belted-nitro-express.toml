@@ -4,7 +4,12 @@ name = ".400/375 Belted Nitro Express"
 guns = ["rifle"]
 kind = "belted"
 profile = "round"
-aliases = ["400/375", "400/375 h&h"]
+aliases = [
+  "400/375",
+  "400/375 h&h",
+  "400-375 holland & holland",
+  "400-375 belted holland & holland",
+]
 display_aliases = [".400/375 H&H"]
 
 origin = "GB"

@@ -3,7 +3,15 @@ name = "10 mm Auto"
 guns = ["handgun", "rifle"]
 kind = "rimless"
 profile = "flat"
-aliases = ["10mm", "10auto"]
+aliases = [
+  "10mm",
+  "10auto",
+  "10 mm automatic",
+  "10 mm bren ten",
+  "10x25.2",
+  "10 mm norma",
+  "10 mm fbi",
+]
 
 # Cooper, Dornaus & Dixon 1983; first loaded by Norma; FBI 1989-97, Denmark's Sirius patrol (Glock 20): SE
 origin = "US"
@@ -17,7 +25,10 @@ neck = 10.74
 case_length = 25.2
 overall_length = 32.0
 bullet = 10.17
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=36"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=36",
+  "book:krcma p. 241",
+]
 
 [introduced]
 year = 1983

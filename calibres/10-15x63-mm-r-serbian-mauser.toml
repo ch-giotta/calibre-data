@@ -6,7 +6,16 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["10.15x63r", "serbian mauser"]
+aliases = [
+  "10.15x63r",
+  "serbian mauser",
+  "10.2x62.4r",
+  "10.15 mm mauser-milovanovič",
+  "10.2x62.8r",
+  "10.15 mm mauser-koka",
+  "10.3x62.4r",
+  "10.15 mm serbian mauser",
+]
 
 origin = "RS"
 origin_sources = [
@@ -29,7 +38,11 @@ neck = 11.0
 case_length = 62.48
 overall_length = 79.5
 bullet = 10.44
-sources = ["book:cotw-18 p. 574", "https://municion.org/producto/1015-x-625-r-serbian-mauser-koka-m-1878-80/"]
+sources = [
+  "book:cotw-18 p. 574",
+  "book:krcma p. 245",
+  "https://municion.org/producto/1015-x-625-r-serbian-mauser-koka-m-1878-80/",
+]
 
 [introduced]
 year = 1878

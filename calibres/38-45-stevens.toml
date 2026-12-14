@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["38-45 stevens"]
+aliases = ["38-45 stevens", "38-45-210 stevens", "38-45 stevens everlasting"]
 
 origin = "US"
 origin_sources = []

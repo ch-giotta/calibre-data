@@ -3,7 +3,7 @@ name = "6.5x68 mm"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6.5x68"]
+aliases = ["6.5x68", "6.5x68 mauser", "6.5x68 schüller", "6.5x68 rws rimless"]
 
 origin = "DE"
 origin_sources = [
@@ -28,6 +28,7 @@ bullet = 6.7
 sources = [
   "https://en.wikipedia.org/wiki/6.5×68mm",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page30.pdf",
+  "book:krcma p. 144",
 ]
 
 [introduced]

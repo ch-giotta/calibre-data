@@ -3,7 +3,20 @@ name = "6.5x27 mm R"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["6.5x27r", "6.5r ronezewsky", "ronezewsky"]
+aliases = [
+  "6.5x27r",
+  "6.5r ronezewsky",
+  "ronezewsky",
+  "6.5x27 r p tesching",
+  "6.5 mm ronezewsky",
+  "6.5 ronezevsky pistol",
+  "6.5 mm for one shot rifle",
+  "6.5x27 r ronezevsky",
+  "6.5x27 r ronezewsky",
+  "6.5x27 p",
+  "6.5x27 r target pistol",
+  "6.6x27.2 r",
+]
 
 origin = "DE"
 origin_sources = []

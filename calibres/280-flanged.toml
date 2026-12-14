@@ -4,7 +4,7 @@ name = ".280 Flanged"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["280 flanged", "280 lancaster"]
+aliases = ["280 flanged", "280 lancaster", "280 ross flanged"]
 display_aliases = [".280 Lancaster", ".280 Flanged Nitro Express"]
 
 origin = "GB"
@@ -28,7 +28,10 @@ neck = 8.13
 case_length = 66.32
 overall_length = 87.88
 bullet = 7.29
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page63.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page63.pdf",
+  "book:krcma p. 326",
+]
 
 [introduced]
 # COTW: shortly after the .280 Ross of 1906; that year is kept.

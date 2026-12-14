@@ -8,7 +8,21 @@ kind = "semi-rimmed"
 profile = "round"
 # Today: pointed, since the Type 38 round of 1907 (https://en.wikipedia.org/wiki/6.5×50mmSR_Arisaka).
 profile_today = "spitzer"
-aliases = ["6.5arisaka", "6.5x50"]
+aliases = [
+  "6.5arisaka",
+  "6.5x50",
+  "6.5x51 r (arisaka)",
+  "6.5x50 japanese",
+  "meiji 30",
+  "6.5x50 arisaka",
+  "meiji 38",
+  "6.5x50.5",
+  "6.5x51 r murata",
+  "6.5x51 sr",
+  "6.5 mm mod. 30",
+  "256 ball mk ii",
+  "6.5 mm mod. 38",
+]
 
 origin = "JP"
 origin_sources = [
@@ -34,6 +48,7 @@ bullet = 6.63
 sources = [
   "https://en.wikipedia.org/wiki/6.5×50mmSR_Arisaka",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page13.pdf",
+  "book:krcma p. 138",
 ]
 
 [introduced]

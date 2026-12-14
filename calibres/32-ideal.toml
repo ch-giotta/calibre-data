@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/32-ideal/).
 profile = "flat"
-aliases = ["32 ideal", "32-25-100"]
+aliases = ["32 ideal", "32-25-100", "32-25-150"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 408"]
@@ -22,7 +22,7 @@ bullet = 8.2
 # flat: the drawing gives the flat tip as Ø 4,00 (whole millimetres).
 flat = 4.0
 cite.flat = ["https://municion.org/producto/32-ideal/"]
-sources = ["book:cotw-18 p. 250"]
+sources = ["book:cotw-18 p. 250", "book:krcma p. 357"]
 
 [introduced]
 year = 1903

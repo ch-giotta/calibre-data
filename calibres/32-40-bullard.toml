@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "flat"
-aliases = ["32-40 bullard"]
+aliases = ["32-40 bullard", "32-40-150 bullard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/32-40-150-bullard/"]
@@ -31,7 +31,11 @@ overall_length = 57.4
 bullet = 8.0
 # flat: the drawing gives the flat tip as Ø 5,00 (whole millimetres).
 flat = 5.0
-sources = ["book:cotw-18 p. 250", "https://municion.org/producto/32-40-150-bullard/"]
+sources = [
+  "book:cotw-18 p. 250",
+  "book:krcma p. 359",
+  "https://municion.org/producto/32-40-150-bullard/",
+]
 
 [introduced]
 # COTW: Bullard rifles were made from 1882 or 1883, and all their rounds were out by 1887;

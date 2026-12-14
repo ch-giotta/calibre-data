@@ -4,7 +4,7 @@ name = "6.17 Lazzeroni Flash"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6.17 flash", "6.17mm flash", "lazzeroni flash"]
+aliases = ["6.17 flash", "6.17mm flash", "lazzeroni flash", "243 flash"]
 
 origin = "US"
 origin_sources = []
@@ -25,7 +25,7 @@ overall_length = 90.17
 bullet = 6.17
 # shoulder_at estimated: a neck one calibre long and the shoulder at COTW's 30 degrees.
 unsourced = ["shoulder_at"]
-sources = ["book:cotw-18 p. 451"]
+sources = ["book:cotw-18 p. 451", "book:krcma p. 131"]
 
 [introduced]
 year = 1996

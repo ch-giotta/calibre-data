@@ -1,0 +1,65 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# A British revolver round of 1873 that spread more in small rifles than in revolvers (atlas
+# p. 361). Against the .320 Revolver's sheet (C.I.P. 320 Short): case 20.50 against 16.60 mm,
+# bullet 7.70 against 8.00 mm.
+name = ".320 Long"
+# Guns: book:krcma p. 361 (made for revolvers, then spread more in small rifles).
+guns = ["handgun", "rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 360.
+profile = "round"
+aliases = [
+  "320 long revolver",
+  "320 long revolver c.f.",
+  "320 long c.f.",
+  "320 long rifle",
+  "320 rook",
+  "320 rook rifle",
+  "320-8-80 long",
+  "7x19 320 lang",
+  "7.55x20.0 320 lang",
+  "8x19.5 englisch kal. 320",
+  "revolver kal. 320 lg",
+]
+
+origin = "GB"
+origin_sources = [
+  "book:krcma p. 361",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page47.pdf",
+]
+# The atlas (p. 361): production ended before the Second World War.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 9.65
+base = 8.05
+neck = 8.0
+case_length = 20.5
+overall_length = 30.0
+bullet = 7.7
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page47.pdf",
+  "book:krcma p. 360",
+]
+
+[introduced]
+year = 1873
+sources = ["book:krcma p. 361"]
+
+[primer]
+# Not checked.
+size = "small-pistol"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.32
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page47.pdf"]
+
+[bullet]
+# The atlas names round-nosed lead bullets first, then jacketed and hollow-point ones.
+type = "lead"
+sources = ["book:krcma p. 361"]

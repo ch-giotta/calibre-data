@@ -3,7 +3,7 @@ name = "7x75 mm R Vom Hofe Super Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["7x75r", "7x75r se"]
+aliases = ["7x75r", "7x75r se", "7x75 r super express vom hofe", "7x75 r vom hofe rimmed"]
 
 origin = "DE"
 origin_sources = [
@@ -26,7 +26,10 @@ neck = 7.95
 case_length = 75.0
 overall_length = 97.0
 bullet = 7.24
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page27.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page27.pdf",
+  "book:krcma p. 163",
+]
 
 [introduced]
 year = 1939

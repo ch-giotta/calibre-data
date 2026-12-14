@@ -4,7 +4,7 @@ name = "7.82 Lazzeroni Warbird"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.82 warbird", "7.82mm warbird", "lazzeroni warbird"]
+aliases = ["7.82 warbird", "7.82mm warbird", "lazzeroni warbird", "7.82 (308) lazzeroni warbird"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/782-mm-lazzeroni-warbird/"]
@@ -28,6 +28,7 @@ bullet = 7.84
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page51.pdf",
   "book:cotw-18 p. 452",
+  "book:krcma p. 182",
 ]
 
 [introduced]

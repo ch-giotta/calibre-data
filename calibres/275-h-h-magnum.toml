@@ -4,7 +4,15 @@ name = ".275 H&H Magnum"
 guns = ["rifle"]
 kind = "belted"
 profile = "spitzer"
-aliases = ["275hh", "275 h&h", "275 belted magnum", "275 belt. n.e."]
+aliases = [
+  "275hh",
+  "275 h&h",
+  "275 belted magnum",
+  "275 belt. n.e.",
+  "275 belted nitro express",
+  "275 holland & holland magnum",
+  "275 belted rimless nitro magnum",
+]
 display_aliases = [".275 Belted Magnum"]
 
 origin = "GB"
@@ -30,6 +38,7 @@ bullet = 7.29
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page15.pdf",
   "book:cotw-18 p. 608",
+  "book:krcma p. 323",
 ]
 
 [introduced]

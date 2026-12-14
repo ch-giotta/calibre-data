@@ -3,7 +3,7 @@ name = ".300 Lapua Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["300lapua", "300lm"]
+aliases = ["300lapua", "300lm", "7.62x70"]
 
 origin = "FI"
 origin_sources = [
@@ -24,12 +24,13 @@ neck_base = 8.78
 shoulder_angle = 25
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page116.pdf"]
 neck = 8.73
-case_length = 69.73
+case_length = 69.2
 overall_length = 94.5
 bullet = 7.82
 sources = [
   "https://en.wikipedia.org/wiki/.300_Lapua_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page116.pdf",
+  "book:krcma p. 342",
 ]
 
 [introduced]

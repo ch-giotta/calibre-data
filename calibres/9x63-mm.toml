@@ -4,7 +4,14 @@ name = "9x63 mm"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["9x63"]
+aliases = [
+  "9x63",
+  "9x63 mauser",
+  "9x63 hessmer",
+  "9.03x62.8 hessmer",
+  "9x63 flostedt",
+  "9x63 utendoerffer",
+]
 
 origin = "DE"
 origin_sources = []

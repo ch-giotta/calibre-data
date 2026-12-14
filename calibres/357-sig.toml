@@ -32,6 +32,7 @@ cite.flat = ["https://municion.org/producto/357-sig/"]
 sources = [
   "book:cotw-18 p. 528",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page53.pdf",
+  "book:krcma p. 377",
 ]
 
 [introduced]

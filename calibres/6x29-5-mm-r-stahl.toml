@@ -3,7 +3,7 @@ name = "6x29.5 mm R Stahl"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["6x29.5r"]
+aliases = ["6x29.5r", "6x29.5 r z tesching", "6x29.5 z", "6x29 r stahl", "6x29.5d"]
 
 origin = "DE"
 origin_sources = []

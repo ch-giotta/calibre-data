@@ -2,7 +2,18 @@ name = ".32 S&W Long"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["32s&w", "32swl", "32long", "32coltnewpolice"]
+aliases = [
+  "32s&w",
+  "32swl",
+  "32long",
+  "32coltnewpolice",
+  "32 s&w long (c.n.p.)",
+  "32 colt police positive",
+  "32 long s&w",
+  "32 s&w long revolver",
+  "32 police",
+  "smith & wesson kal. 32 lang",
+]
 
 origin = "US"
 origin_sources = [
@@ -19,7 +30,10 @@ neck = 8.56
 case_length = 23.37
 overall_length = 32.51
 bullet = 8.0
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/32s-w-long-190829-en.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/32s-w-long-190829-en.pdf",
+  "book:krcma p. 355",
+]
 
 [introduced]
 year = 1896

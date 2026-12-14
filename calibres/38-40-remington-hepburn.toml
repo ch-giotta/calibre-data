@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/38-40-remington-hepburn/).
 profile = "flat"
-aliases = ["38-40 remington-hepburn", "38-40 remington"]
+aliases = ["38-40 remington-hepburn", "38-40 remington", "38-40-245 remington"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 424"]
@@ -24,7 +24,7 @@ bullet = 9.45
 # flat: the drawing gives the flat tip as Ø 4,00 (whole millimetres).
 flat = 4.0
 cite.flat = ["https://municion.org/producto/38-40-remington-hepburn/"]
-sources = ["book:cotw-18 p. 250"]
+sources = ["book:cotw-18 p. 250", "book:krcma p. 396"]
 
 [introduced]
 # COTW: appeared about 1875.

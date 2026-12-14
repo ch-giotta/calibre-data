@@ -4,7 +4,7 @@ name = "5 mm Remington Rimfire Magnum"
 guns = ["rifle", "handgun"]
 kind = "rimfire"
 profile = "spitzer"
-aliases = ["5mmrmr", "5rmr"]
+aliases = ["5mmrmr", "5rmr", "5 mm remington magnum rimfire"]
 
 origin = "US"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 5.2
 sources = [
   "https://en.wikipedia.org/wiki/5mm_Remington_Rimfire_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page3.pdf",
+  "book:krcma p. 61",
 ]
 
 [introduced]

@@ -3,7 +3,7 @@ name = ".458 SOCOM"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["458socom"]
+aliases = ["458socom", "458 warrior carbine"]
 
 origin = "US"
 origin_sources = [

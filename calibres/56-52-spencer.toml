@@ -5,7 +5,7 @@ name = ".56-52 Spencer"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["56-52", "56-52 spencer"]
+aliases = ["56-52", "56-52 spencer", "56-52 spencer rifle", "no. 56-calibre 52/100"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/56-52-spencer-rimfire-longest-case/"]

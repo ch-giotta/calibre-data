@@ -30,6 +30,7 @@ bullet = 8.6
 sources = [
   "https://en.wikipedia.org/wiki/.338_Winchester_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page22.pdf",
+  "book:krcma p. 365",
 ]
 
 [introduced]

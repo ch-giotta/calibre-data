@@ -3,7 +3,7 @@ name = ".375 Remington Ultra Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["375rum"]
+aliases = ["375rum", "375 ultra mag"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 9.5
 sources = [
   "https://en.wikipedia.org/wiki/.375_Remington_Ultra_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page142.pdf",
+  "book:krcma p. 386",
 ]
 
 [introduced]

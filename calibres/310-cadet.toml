@@ -3,7 +3,7 @@ name = ".310 Cadet"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["310cadet", "310greener"]
+aliases = ["310cadet", "310greener", "310 cadet rifle"]
 
 origin = "GB"
 origin_sources = [

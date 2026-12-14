@@ -6,7 +6,7 @@ kind = "rimmed"
 profile = "round"
 # Today: pointed, Hornady's spire-point load (COTW 18 pp. 226-227).
 profile_today = "spitzer"
-aliases = ["405win"]
+aliases = ["405win", "405 w.c.f", "10x65.5r", "405 win. c.f.m. 1895", "400-57-300"]
 
 origin = "US"
 origin_sources = [
@@ -25,7 +25,10 @@ neck = 11.07
 case_length = 65.61
 overall_length = 80.65
 bullet = 10.45
-sources = ["https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=160"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=160",
+  "book:krcma p. 414",
+]
 
 [introduced]
 year = 1904

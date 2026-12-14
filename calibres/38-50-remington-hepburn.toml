@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/38-50-255-remington-hepburn-2-1-4-case/).
 profile = "flat"
-aliases = ["38-50 remington-hepburn", "38-50 remington"]
+aliases = ["38-50 remington-hepburn", "38-50 remington", "38-50-265 remington"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 426"]

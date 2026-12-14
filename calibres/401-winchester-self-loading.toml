@@ -3,7 +3,7 @@ name = ".401 Winchester Self-Loading"
 guns = ["rifle"]
 kind = "semi-rimmed"
 profile = "round"
-aliases = ["401wsl", "401 win. sl"]
+aliases = ["401wsl", "401 win. sl", "401 winchester sl", "10x38", "10.3x38", "10 mm francouzský"]
 
 origin = "US"
 origin_sources = [
@@ -25,6 +25,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page105.pdf",
   "book:cotw-18 p. 251",
   "book:donnelly p. 516",
+  "book:krcma p. 413",
 ]
 
 [introduced]

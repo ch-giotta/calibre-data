@@ -6,7 +6,7 @@ kind = "rimfire"
 # Nose: flat, as in Winchester's first load; Remington's round-nosed version was the .22 Remington
 # Special (COTW 18 p. 660).
 profile = "flat"
-aliases = ["22wrf", "22remspecial", "22remingtonspecial"]
+aliases = ["22wrf", "22remspecial", "22remingtonspecial", "22-7-40 winchester", "22 win rf"]
 
 origin = "US"
 origin_sources = [
@@ -22,7 +22,10 @@ neck = 6.18
 case_length = 24.51
 overall_length = 29.97
 bullet = 5.8
-sources = ["https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=24"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=24",
+  "book:krcma p. 82",
+]
 
 [introduced]
 year = 1890

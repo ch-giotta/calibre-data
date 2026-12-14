@@ -3,7 +3,7 @@ name = ".300 Remington SAUM"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["300saum"]
+aliases = ["300saum", "300 remington short action ultra magnum", "300 rsaum"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 7.82
 sources = [
   "https://en.wikipedia.org/wiki/.300_Remington_Short_Action_Ultra_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page118.pdf",
+  "book:krcma p. 340",
 ]
 
 [introduced]

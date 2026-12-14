@@ -3,7 +3,16 @@ name = ".44 Magnum"
 guns = ["handgun", "rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["44mag", "44magnum", "44remmag", "44remingtonmagnum", "44 rem mag", "44 rem magnum"]
+aliases = [
+  "44mag",
+  "44magnum",
+  "44remmag",
+  "44remingtonmagnum",
+  "44 rem mag",
+  "44 rem magnum",
+  "44 smith & wesson magnum",
+  "44 s&w magnum",
+]
 
 origin = "US"
 origin_sources = [
@@ -21,7 +30,10 @@ neck = 11.58
 case_length = 32.64
 overall_length = 40.89
 bullet = 10.9
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=55"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=55",
+  "book:krcma p. 429",
+]
 
 [introduced]
 year = 1956

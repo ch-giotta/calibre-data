@@ -6,7 +6,13 @@ guns = ["rifle", "handgun"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["297/230 long"]
+aliases = [
+  "297/230 long",
+  "5.6x20 morris",
+  "230-297/230 morris long",
+  "5.6x20 revolver",
+  "5.7 mm long morris",
+]
 
 origin = "GB"
 origin_sources = [

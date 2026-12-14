@@ -4,7 +4,7 @@ name = ".44 Bull Dog"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["44 bull dog", "44 bulldog"]
+aliases = ["44 bull dog", "44 bulldog", "44 bull dog revolver"]
 
 origin = "GB"
 origin_sources = []

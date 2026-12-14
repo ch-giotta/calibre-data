@@ -1,0 +1,61 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# David Tubb's improved 6 mm International (.250 Savage case) for the AR-10 magazine (COTW 18
+# pp. 98–99); Norma took it into production (atlas p. 123).
+name = "6 XC"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 123.
+profile = "spitzer"
+aliases = ["6xc tubb", "6 mm xc", "6 mm xc norma"]
+
+# Wikipedia: United States, Tubb's development. The C.I.P. sheet names SE, for Norma, which makes
+# the cases.
+origin = "US"
+origin_sources = ["https://en.wikipedia.org/wiki/6_mm_XC"]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 11.95
+base = 11.92
+shoulder = 11.53
+shoulder_at = 36.85
+neck_at = 40.81
+neck_base = 6.96
+# Half the cone angle alpha on the C.I.P. sheet (60°).
+shoulder_angle = 30
+neck = 6.96
+case_length = 48.3
+overall_length = 70.0
+bullet = 6.18
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page17.pdf",
+  "book:krcma p. 123",
+]
+
+[introduced]
+# Norma's loaded ammunition, the earliest year found: COTW 18 pp. 98–99 also names Tubb's own loads
+# and Norma's cases, and the atlas Norma's production, all without a year.
+year = 2007
+sources = ["https://bulletin.accurateshooter.com/?p=439"]
+
+[primer]
+size = "large-rifle"
+sources = [
+  "book:cotw-18 p. 175",
+  "https://en.wikipedia.org/wiki/6_mm_XC",
+]
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.35
+ramp_top = 3.86
+groove_diameter = 10.3
+ramp_angle = 36.0
+groove_width = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page17.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

@@ -8,7 +8,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/25-20-single-shot/).
 profile = "flat"
-aliases = ["25-20 single shot", "25-20ss"]
+aliases = ["25-20 single shot", "25-20ss", "6.5x41", "25-21-86 ss"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 384"]

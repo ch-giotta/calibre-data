@@ -5,7 +5,7 @@ guns = ["handgun"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/414-elgin-gates-super-magnum/).
 profile = "flat"
-aliases = ["414 supermag", "414 super mag"]
+aliases = ["414 supermag", "414 super mag", "414 gates", "414 super magnum", "414 ihmsa"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/414-elgin-gates-super-magnum/"]

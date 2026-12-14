@@ -5,7 +5,17 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/815-x-46-r-frohn/).
 profile = "flat"
-aliases = ["8.15x46r"]
+aliases = [
+  "8.15x46r",
+  "8.15x46 r frohn",
+  "8.15x46 r normal",
+  "hirtenberger 581 h",
+  "8.15x46.5 r normal",
+  "8.1/46",
+  "8.15 mm frohn",
+  "8.2x46 r normal",
+  "8.2x46.5 r normal",
+]
 
 origin = "DE"
 origin_sources = [
@@ -31,7 +41,10 @@ bullet = 8.38
 # flat: the drawing gives the flat tip as Ø 6,00 (whole millimetres).
 flat = 6.0
 cite.flat = ["https://municion.org/producto/815-x-46-r-frohn/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page44.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page44.pdf",
+  "book:krcma p. 207",
+]
 
 [introduced]
 year = 1890

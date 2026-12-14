@@ -4,7 +4,7 @@ name = ".32 Short Rimfire"
 guns = ["handgun", "rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["32shortrf", "32rfshort"]
+aliases = ["32shortrf", "32rfshort", "32-100"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/32-short-rf/"]

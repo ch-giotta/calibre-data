@@ -4,7 +4,7 @@ name = ".32 Short Colt"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["32 short colt", "32shortcolt", "32 colt short"]
+aliases = ["32 short colt", "32shortcolt", "32 colt short", "32 s.c.f", "32 short c.f"]
 
 origin = "US"
 origin_sources = [
@@ -21,7 +21,10 @@ neck = 8.08
 case_length = 16.51
 overall_length = 25.78
 bullet = 7.98
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page43.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page43.pdf",
+  "book:krcma p. 353",
+]
 
 [introduced]
 # COTW: the Short and Long Colt came with Colt's New Line revolvers in 1875 (Wikipedia gives 1873 for the

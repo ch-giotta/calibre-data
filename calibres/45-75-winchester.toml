@@ -5,7 +5,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "flat"
-aliases = ["45-75"]
+aliases = ["45-75", "45-75-350 winchester", "45 canadian police"]
 
 origin = "US"
 origin_sources = [
@@ -17,9 +17,9 @@ obsolete = true
 rare = true
 
 [mm]
-rim = 15.81
+rim = 15.98
 base = 14.24
-shoulder = 13.87
+shoulder = 14.0
 shoulder_at = 26
 neck_at = 33.7
 neck_base = 12.42
@@ -27,15 +27,16 @@ neck_base = 12.42
 shoulder_angle = 5.9
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page113.pdf"]
 neck = 12.2
-case_length = 47.86
-overall_length = 56.52
-bullet = 11.39
+case_length = 47.1
+overall_length = 57.28
+bullet = 11.66
 # flat: the drawing gives the flat tip as Ø 7,00 (whole millimetres).
 flat = 7.0
 cite.flat = ["https://municion.org/producto/45-75-winchester-centennial/"]
 sources = [
   "https://en.wikipedia.org/wiki/.45-75_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page113.pdf",
+  "book:krcma p. 443",
 ]
 
 [introduced]

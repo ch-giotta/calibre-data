@@ -5,7 +5,17 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/95-x-60-r-turkish-mauser-m-1887/).
 profile = "flat"
-aliases = ["9.5x60r", "9.5 turkish"]
+aliases = [
+  "9.5x60r",
+  "9.5 turkish",
+  "9.5x60 r mauser turkish",
+  "9.7x60 r",
+  "9 mm m.1887",
+  "9.75x60 r",
+  "9 mm mauser turkish",
+  "9.75x60.35 r",
+  "9 mm turkish peabody",
+]
 
 origin = "OE"
 origin_sources = ["https://municion.org/producto/95-x-60-r-turkish-mauser-m-1887/"]

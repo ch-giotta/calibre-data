@@ -2,7 +2,7 @@ name = ".416 Rigby"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["416rigby"]
+aliases = ["416rigby", "10.5x74"]
 
 origin = "GB"
 origin_sources = [
@@ -29,6 +29,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page146.pdf",
   "book:cotw-18 p. 608",
   "book:donnelly p. 546",
+  "book:krcma p. 420",
 ]
 
 [introduced]

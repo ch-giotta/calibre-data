@@ -24,7 +24,10 @@ cite.mouth = ["measured:ravench 2026-11-20"]
 crimp_length = 4.3
 cite.crimp_length = ["measured:ravench 2026-11-20"]
 length = 11.0
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-vi/tabvical-en-page15.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-vi/tabvical-en-page15.pdf",
+  "book:krcma p. 65",
+]
 
 [introduced]
 unknown = "a family of power-tool loads with no single launch"

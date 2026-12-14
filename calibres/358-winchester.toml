@@ -3,7 +3,7 @@ name = ".358 Winchester"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["358win"]
+aliases = ["358win", "8.8 winchester", "8.8x51", "9x51"]
 
 origin = "US"
 origin_sources = [
@@ -29,6 +29,7 @@ bullet = 9.1
 sources = [
   "https://en.wikipedia.org/wiki/.358_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page139.pdf",
+  "book:krcma p. 378",
 ]
 
 [introduced]

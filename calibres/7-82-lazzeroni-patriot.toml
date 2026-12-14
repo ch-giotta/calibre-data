@@ -4,7 +4,13 @@ name = "7.82 Lazzeroni Patriot"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.82 patriot", "7.82mm patriot", "lazzeroni patriot"]
+aliases = [
+  "7.82 patriot",
+  "7.82mm patriot",
+  "lazzeroni patriot",
+  "308 patriot",
+  "7.82 (308) lazzeroni patriot",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/782-mm-lazzeroni-patriot/"]
@@ -24,7 +30,11 @@ overall_length = 71.12
 bullet = 7.82
 # shoulder_at from the drawing 08-052-BGC-009: SL 39.20 on a case of CL 51.56, taken from the
 # mouth (case_length - (CL - SL)).
-sources = ["book:cotw-18 p. 452", "https://municion.org/producto/782-mm-lazzeroni-patriot/"]
+sources = [
+  "book:cotw-18 p. 452",
+  "book:krcma p. 182",
+  "https://municion.org/producto/782-mm-lazzeroni-patriot/",
+]
 
 [introduced]
 year = 1997

@@ -23,7 +23,10 @@ case_length = 47.0
 overall_length = 66.0
 bullet = 6.18
 # C.I.P. 6 x 47 SM, sheet of 2002-01-22 (revised 2002-05-15), copy at tiropratico.com.
-sources = ["https://www.tiropratico.com/CIP/Commission%20Internationale%20Permanente/6x47.pdf"]
+sources = [
+  "https://www.tiropratico.com/CIP/Commission%20Internationale%20Permanente/6x47.pdf",
+  "book:krcma p. 128",
+]
 
 [introduced]
 # The C.I.P. sheet's date; no earlier year found. The forum only confirms it came before the

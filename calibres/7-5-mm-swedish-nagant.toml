@@ -4,7 +4,18 @@ name = "7.5 mm Swedish Nagant"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["7.5 swedish nagant", "7.5mm swedish nagant revolver", "7.5swedishnagant"]
+aliases = [
+  "7.5 swedish nagant",
+  "7.5mm swedish nagant revolver",
+  "7.5swedishnagant",
+  "7.5 mm swedish nagant m.87",
+  "7.55 mm luxemburgeois revolver",
+  "7.5 mm swedish nagant (.295)",
+  "7.55x22.80 lux.off. revolver",
+  "7.5 mm revolver cartridge 252",
+  "7.5 mm swedish c.f.",
+  "8 mm luxemburgeois (off. rev.)",
+]
 
 origin = "SE"
 origin_sources = ["https://municion.org/producto/75-mm-swedish-nagant-m-1887/"]

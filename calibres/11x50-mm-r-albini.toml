@@ -6,7 +6,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11x50r", "11x50r albini", "albini"]
+aliases = [
+  "11x50r",
+  "11x50r albini",
+  "albini",
+  "11x50 r albini braendlin belgian",
+  "11 mm albini",
+  "11x50 r albini belgian",
+  "11 mm tersen",
+]
 display_aliases = ["11x50 mm R Belgian Albini M67/72"]
 
 origin = "BE"

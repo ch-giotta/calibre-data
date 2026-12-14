@@ -5,7 +5,7 @@ guns = ["handgun"]
 kind = "rimless"
 # Nose: flat, as in Guncrafter's two factory loads, a hollow point and a flat point (COTW 18 p. 442).
 profile = "flat"
-aliases = ["50 gi", "50gi"]
+aliases = ["50 gi", "50gi", "50 guncrafter industries"]
 
 origin = "US"
 origin_sources = ["https://naboje.org/node/5388"]

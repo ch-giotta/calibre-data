@@ -4,7 +4,7 @@ name = "9.53 Lazzeroni Hellcat"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["9.53 hellcat", "9.53mm hellcat", "lazzeroni hellcat"]
+aliases = ["9.53 hellcat", "9.53mm hellcat", "lazzeroni hellcat", "375 hellcat"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/953-mm-lazzeroni-hellcat/"]

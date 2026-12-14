@@ -6,7 +6,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11.4x50r comblain"]
+aliases = [
+  "11.4x50r comblain",
+  "11x53 r comblain brazilian",
+  "11 mm comblain brazilian",
+  "11.4x50 r comblain brazilian",
+  "11 mm comblain m. 1874",
+  "11.4x53r",
+  "446 comblain brazilian",
+]
 display_aliases = ["11.4x50 mm R Comblain M74"]
 
 origin = "BR"

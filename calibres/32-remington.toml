@@ -3,7 +3,7 @@ name = ".32 Remington"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["32rem"]
+aliases = ["32rem", "32 remington rimless", "7.65x52", "32 rimless", "32 remington auto"]
 
 origin = "US"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 8.15
 sources = [
   "book:cotw-18 p. 250",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page127.pdf",
+  "book:krcma p. 357",
 ]
 
 [introduced]

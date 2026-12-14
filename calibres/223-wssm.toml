@@ -3,7 +3,7 @@ name = ".223 WSSM"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["223wssm"]
+aliases = ["223wssm", "223 winchester super short magnum"]
 
 origin = "US"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 5.7
 sources = [
   "https://en.wikipedia.org/wiki/.223_Winchester_Super_Short_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page87.pdf",
+  "book:krcma p. 304",
 ]
 
 [introduced]

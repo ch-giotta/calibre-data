@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Andreas Atzl's round on a lengthened .222 Remington case, necked up (atlas p. 129).
+name = "6x51 mm ATZL"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 129.
+profile = "spitzer"
+aliases = ["6x50 atzl", "6x51 atzl"]
+
+origin = "AT"
+origin_sources = [
+  "book:krcma p. 129",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page10.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 9.6
+base = 9.56
+shoulder = 9.0
+shoulder_at = 40.27
+neck_at = 43.03
+neck_base = 6.65
+# Half the cone angle alpha on the C.I.P. sheet (46°07'17").
+shoulder_angle = 23.1
+neck = 6.65
+case_length = 51.0
+overall_length = 68.0
+bullet = 6.17
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page10.pdf",
+  "book:krcma p. 129",
+]
+
+[introduced]
+# The atlas: C.I.P. took it up in 1997; Hirtenberger made it first, Horneber today.
+year = 1997
+sources = ["book:krcma p. 129"]
+
+[primer]
+# Not checked: the .222 Remington case it is made from takes small rifle primers.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.14
+ramp_top = 3.1
+groove_diameter = 8.44
+ramp_angle = 25.8
+groove_width = 0.8
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page10.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

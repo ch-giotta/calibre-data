@@ -29,6 +29,7 @@ bullet = 8.6
 sources = [
   "https://en.wikipedia.org/wiki/.338_Norma_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page133.pdf",
+  "book:krcma p. 365",
 ]
 
 [introduced]

@@ -3,7 +3,22 @@ name = "7.62x25 mm Tokarev"
 guns = ["handgun", "rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["tokarev", "7.62tok", "7.62x25"]
+aliases = [
+  "tokarev",
+  "7.62tok",
+  "7.62x25",
+  "7.62 mm p (tokarev)",
+  "7.62 mm tokarev m. 34/38",
+  "7.62 mm russian tokarev a.p",
+  "7.62 mm russian auto pistol",
+  "7.62 mm tokarev m. 30",
+  "7.62 mm mod. 30",
+  "7.62 mm tokarev m. 40",
+  "7.62 mm tokarev m.p",
+  "7.62 mm m. 52",
+  "7.62 mm pist. cart. 2601 (r)",
+  "7.62x24.6",
+]
 
 origin = "SU"
 origin_sources = [
@@ -25,7 +40,10 @@ case_length = 25.0
 overall_length = 35.2
 bullet = 7.9
 # Maximum cartridge of the C.I.P. sheet.
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page9.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page9.pdf",
+  "book:krcma p. 170",
+]
 
 [introduced]
 year = 1930

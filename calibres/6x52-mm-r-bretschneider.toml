@@ -1,0 +1,53 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Bernd Bretschneider's roe-deer round, loaded to a low pressure for double rifles (atlas p. 129).
+name = "6x52 mm R Bretschneider"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 129.
+profile = "spitzer"
+aliases = ["6x52 r bretschneider"]
+
+origin = "DE"
+origin_sources = [
+  "book:krcma p. 129",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page9.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.5
+base = 10.62
+shoulder = 9.2
+shoulder_at = 35.04
+neck_at = 40.73
+neck_base = 6.78
+# Half the cone angle alpha on the C.I.P. sheet (24°00'38").
+shoulder_angle = 12.0
+neck = 6.78
+case_length = 52.0
+overall_length = 68.5
+bullet = 6.17
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page9.pdf",
+  "book:krcma p. 129",
+]
+
+[introduced]
+year = 1997
+sources = ["book:krcma p. 129"]
+
+[primer]
+# Not checked; the head is the size of the .22 Savage Hi-Power's, which takes a large rifle primer.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.6
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page9.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

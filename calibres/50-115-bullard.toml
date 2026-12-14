@@ -5,7 +5,7 @@ name = ".50-115 Bullard"
 guns = ["rifle"]
 kind = "semi-rimmed"
 profile = "flat"
-aliases = ["50-115 bullard"]
+aliases = ["50-115 bullard", "50-115-300 bullard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/50-115-300-bullard/"]

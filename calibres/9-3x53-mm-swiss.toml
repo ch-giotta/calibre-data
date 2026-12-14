@@ -4,7 +4,14 @@ name = "9.3x53 mm Swiss"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["9.3x53", "9.3x53 swiss"]
+aliases = [
+  "9.3x53",
+  "9.3x53 swiss",
+  "9.3x53 swiss m 25",
+  "cartr. no. 160",
+  "9.3x53-mod. 25",
+  "9.3 rubin-schmidt",
+]
 
 origin = "CH"
 origin_sources = ["https://naboje.org/node/9860"]
@@ -26,7 +33,11 @@ case_length = 53.59
 overall_length = 71.12
 bullet = 9.27
 # The table gives both twins in one row; its rim thickness is left out, as it does not say whose it is.
-sources = ["book:cotw-18 p. 652", "https://municion.org/producto/93-x-53-swiss-m89-n/"]
+sources = [
+  "book:cotw-18 p. 652",
+  "book:krcma p. 228",
+  "https://municion.org/producto/93-x-53-swiss-m89-n/",
+]
 
 [introduced]
 # COTW: the mid-1920s, possibly 1925.

@@ -4,7 +4,7 @@ name = "9.1x40 mm R"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["9.1x40r"]
+aliases = ["9.1x40r", "9.1x40 r express", "9.1x39.9r", "9.1 thin rim"]
 
 origin = "DE"
 origin_sources = []

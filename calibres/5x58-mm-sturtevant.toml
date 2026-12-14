@@ -5,7 +5,7 @@ name = "5x58 mm Sturtevant"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["5x58", "5x58 sturtevant"]
+aliases = ["5x58", "5x58 sturtevant", "5x57 sturtevant", "5 mm sturtevant"]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/5-x-58-sturtevant/"]

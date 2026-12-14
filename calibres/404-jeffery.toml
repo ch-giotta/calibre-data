@@ -3,7 +3,19 @@ name = ".404 Jeffery"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["404jeffery", "10.75x73", "404rimless", "404rne"]
+aliases = [
+  "404jeffery",
+  "10.75x73",
+  "404rimless",
+  "404rne",
+  "404 rimless nitro express",
+  "404 magnum",
+  "404 eley",
+  "404 riml. n.e. 2 7/8",
+  "404 jeffery nitro express",
+  "404x73",
+  "404 jeffery rimless",
+]
 
 origin = "GB"
 origin_sources = [
@@ -31,6 +43,7 @@ bullet = 10.72
 sources = [
   "https://en.wikipedia.org/wiki/.404_Jeffery",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page145.pdf",
+  "book:krcma p. 414",
 ]
 
 [introduced]

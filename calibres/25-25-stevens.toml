@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/25-25-86-stevens/).
 profile = "flat"
-aliases = ["25-25", "25-25 stevens"]
+aliases = ["25-25", "25-25 stevens", "25-25-96 stevens"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/25-25-86-stevens/"]

@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "flat"
-aliases = ["40-60 winchester", "40-60 wcf"]
+aliases = ["40-60 winchester", "40-60 wcf", "40-60-210 winchester"]
 
 origin = "US"
 origin_sources = [
@@ -32,7 +32,10 @@ bullet = 10.31
 # flat: the drawing gives the flat tip as Ø 5,00 (whole millimetres).
 flat = 5.0
 cite.flat = ["https://municion.org/producto/40-60-winchester-cf/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page101.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page101.pdf",
+  "book:krcma p. 404",
+]
 
 [introduced]
 year = 1876

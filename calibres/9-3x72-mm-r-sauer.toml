@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/93-x-72-r-sauer-sohn/).
 profile = "flat"
-aliases = ["9.3x72r sauer"]
+aliases = ["9.3x72r sauer", "9.3x72 r sauer & sohn"]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/93-x-72-r-sauer-sohn/"]
@@ -26,7 +26,11 @@ overall_length = 84.84
 bullet = 9.27
 # flat: the drawing gives the flat tip as Ø 6,00 (whole millimetres).
 flat = 6.0
-sources = ["book:cotw-18 p. 652", "https://municion.org/producto/93-x-72-r-sauer-sohn/"]
+sources = [
+  "book:cotw-18 p. 652",
+  "book:krcma p. 232",
+  "https://municion.org/producto/93-x-72-r-sauer-sohn/",
+]
 
 [introduced]
 # naboje.org: Germany, about 1890; COTW 18 p. 640 gives no year.

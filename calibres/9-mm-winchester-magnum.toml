@@ -4,7 +4,15 @@ name = "9 mm Winchester Magnum"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["9mm win mag", "9mm winchester magnum", "9 mm win mag", "9x29"]
+aliases = [
+  "9mm win mag",
+  "9mm winchester magnum",
+  "9 mm win mag",
+  "9x29",
+  "9 mm magnum",
+  "9x29.5",
+  "9 mm win super",
+]
 
 origin = "US"
 origin_sources = ["https://naboje.org/node/4996"]

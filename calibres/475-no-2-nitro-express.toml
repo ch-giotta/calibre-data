@@ -5,7 +5,15 @@ kind = "rimmed"
 profile = "round"
 # The C.I.P. sheet prints an inch mark in its title (3"1/2); the PDF's text holds two apostrophes, which is what a
 # copied title carries. Both find the calibre.
-aliases = ["475no2", "475ne", "475 no 2 n.e. 3''1/2", '475 no 2 n.e. 3"1/2']
+aliases = [
+  "475no2",
+  "475ne",
+  "475 no 2 n.e. 3''1/2",
+  '475 no 2 n.e. 3"1/2',
+  "475 no. 2 nitro express 3 1/2",
+  "500/475 nitro express 3 1/2",
+  "12x89",
+]
 
 origin = "GB"
 origin_sources = [

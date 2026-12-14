@@ -4,7 +4,13 @@ name = ".240 Magnum Flanged"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["240 flanged", "240 magnum flanged"]
+aliases = [
+  "240 flanged",
+  "240 magnum flanged",
+  "240 apex flanged n.e.",
+  "240 flanged magnum",
+  "240 h&h flanged",
+]
 display_aliases = [".240 Flanged Nitro Express", ".240 Super Express"]
 
 origin = "GB"
@@ -27,7 +33,10 @@ neck = 7.11
 case_length = 63.5
 overall_length = 82.55
 bullet = 6.22
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page59.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page59.pdf",
+  "book:krcma p. 308",
+]
 
 [introduced]
 # COTW: the early 1920s; the decade's first year is kept.

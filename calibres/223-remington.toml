@@ -2,7 +2,7 @@ name = ".223 Remington"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["223", "223rem"]
+aliases = ["223", "223rem", "222 remington special", "223 armalite"]
 
 origin = "US"
 origin_sources = [
@@ -40,6 +40,7 @@ sources = [
   "book:cotw-18 p. 175",
   "https://en.wikipedia.org/wiki/.223_Remington",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/223-rem-170406-en.pdf",
+  "book:krcma p. 304",
 ]
 
 [introduced]

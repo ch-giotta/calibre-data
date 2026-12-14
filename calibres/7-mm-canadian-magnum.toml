@@ -25,7 +25,11 @@ bullet = 7.21
 # shoulder_at from the drawing 07-072-BRC-011, carried from the mouth. The drawing is titled
 # «7 mm Imperial Magnum»: its page says the range was sold as NASS Magnum, then as Imperial Magnum and last as
 # Canadian Magnum. The specimen's case is within 0.25 mm of the book on every size.
-sources = ["book:cotw-18 p. 452", "https://municion.org/producto/7-mm-imperial-magnum/"]
+sources = [
+  "book:cotw-18 p. 452",
+  "book:krcma p. 153",
+  "https://municion.org/producto/7-mm-imperial-magnum/",
+]
 
 [introduced]
 # COTW: developed about 1989.

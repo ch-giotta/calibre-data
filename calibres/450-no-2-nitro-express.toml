@@ -4,7 +4,7 @@ name = ".450 No. 2 Nitro Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["450no2"]
+aliases = ["450no2", "450 no.2 nitro express 3 1/2 eley", "500/450 ne 3 1/2"]
 
 origin = "GB"
 origin_sources = [
@@ -26,7 +26,10 @@ neck = 12.24
 case_length = 88.9
 overall_length = 109.98
 bullet = 11.63
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page116.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page116.pdf",
+  "book:krcma p. 455",
+]
 
 [introduced]
 year = 1903

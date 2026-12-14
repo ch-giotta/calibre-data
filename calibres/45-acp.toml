@@ -4,7 +4,28 @@ name = ".45 ACP"
 guns = ["handgun", "rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["45acp", "45auto", "45", "11.43", "45acp+p", "45auto+p", "45automaticmatch", "45super"]
+aliases = [
+  "45acp",
+  "45auto",
+  "45",
+  "11.43",
+  "45acp+p",
+  "45auto+p",
+  "45automaticmatch",
+  "45super",
+  "45 ball m.1911",
+  "45 colt automatic, model 1911",
+  "45 ac governmental model",
+  "45 auto colt m.1911",
+  "45 m 1911",
+  "450 automatic",
+  "45 automatic colt, governmental model",
+  "45 automatic m 1911",
+  "autom. colt-pistol kal. 11.43",
+  "45 automatic pistol",
+  "colt autom. cal. 45",
+  "us caliber 45",
+]
 display_aliases = [".45 Auto", "11,43 mm"]
 
 origin = "US"
@@ -20,7 +41,10 @@ neck = 12.01
 case_length = 22.81
 overall_length = 32.39
 bullet = 11.48
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=57"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=57",
+  "book:krcma p. 437",
+]
 
 [introduced]
 # designed 1904, produced from 1905

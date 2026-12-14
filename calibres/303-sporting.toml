@@ -1,0 +1,54 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The .303 British shortened, for France, where military calibres may not be sold to civilians
+# (atlas p. 346).
+name = ".303 Sporting"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 346.
+profile = "spitzer"
+aliases = ["303 court", "303 nolasco", "303 short"]
+
+origin = "FR"
+origin_sources = [
+  "book:krcma p. 346",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page76.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 13.92
+base = 11.7
+shoulder = 10.19
+shoulder_at = 41.85
+neck_at = 44.39
+neck_base = 8.64
+# Half the cone angle alpha on the C.I.P. sheet (33°56'08").
+shoulder_angle = 17.0
+neck = 8.59
+case_length = 52.82
+overall_length = 74.49
+bullet = 7.92
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page76.pdf",
+  "book:krcma p. 346",
+]
+
+[introduced]
+unknown = "The atlas gives no year."
+sources = ["book:krcma p. 346"]
+
+[primer]
+# Not checked: the .303 British takes large rifle primers.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.63
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page76.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

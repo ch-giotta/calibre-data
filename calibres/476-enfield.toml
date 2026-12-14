@@ -3,7 +3,17 @@ name = ".476 Enfield"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["476enfield", "476eley"]
+aliases = [
+  "476enfield",
+  "476eley",
+  "476 enfield revolver mk iii",
+  "476 enfield mk iii",
+  "476 british",
+  "476 government",
+  "476 revolver",
+  "476-18-265 revolver",
+  "11.7x22.25-r. 476",
+]
 
 origin = "GB"
 origin_sources = [

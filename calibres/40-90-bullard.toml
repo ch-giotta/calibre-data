@@ -4,7 +4,7 @@ name = ".40-90 Bullard"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["40-90 bullard"]
+aliases = ["40-90 bullard", "40-90-300 bullard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/40-90-300-bullard/"]
@@ -27,7 +27,11 @@ overall_length = 64.77
 bullet = 10.49
 # flat: the drawing gives the flat tip as Ø 6,00 (whole millimetres).
 flat = 6.0
-sources = ["book:cotw-18 p. 251", "https://municion.org/producto/40-90-300-bullard/"]
+sources = [
+  "book:cotw-18 p. 251",
+  "book:krcma p. 407",
+  "https://municion.org/producto/40-90-300-bullard/",
+]
 
 [introduced]
 # COTW: the rifles were introduced in 1886-87.

@@ -25,7 +25,11 @@ neck = 11.58
 case_length = 67.06
 overall_length = 83.82
 bullet = 11.05
-sources = ["book:cotw-18 p. 608", "https://municion.org/producto/425-westley-richards-magnum/"]
+sources = [
+  "book:cotw-18 p. 608",
+  "book:krcma p. 424",
+  "https://municion.org/producto/425-westley-richards-magnum/",
+]
 
 [introduced]
 year = 1909

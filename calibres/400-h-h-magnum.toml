@@ -3,7 +3,7 @@ name = ".400 H&H Magnum"
 guns = ["rifle"]
 kind = "belted"
 profile = "round"
-aliases = ["400hh", "400h&h"]
+aliases = ["400hh", "400h&h", "400 holland & holland magnum"]
 
 origin = "GB"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 10.4
 sources = [
   "https://en.wikipedia.org/wiki/.400_H%26H_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page30.pdf",
+  "book:krcma p. 410",
 ]
 
 [introduced]

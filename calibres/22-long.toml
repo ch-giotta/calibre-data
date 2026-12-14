@@ -4,7 +4,7 @@ name = ".22 Long"
 guns = ["handgun", "rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["22long"]
+aliases = ["22long", "22-4-30 long rf"]
 
 origin = "US"
 origin_sources = [
@@ -24,7 +24,10 @@ neck = 5.74
 case_length = 15.57
 overall_length = 22.56
 bullet = 5.72
-sources = ["https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=20"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=20",
+  "book:krcma p. 79",
+]
 
 [introduced]
 year = 1871

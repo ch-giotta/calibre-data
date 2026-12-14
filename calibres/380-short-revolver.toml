@@ -4,7 +4,23 @@ name = ".380 Short Revolver"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["380 revolver", "380 short revolver", "380 rev", "380 webley revolver"]
+aliases = [
+  "380 revolver",
+  "380 short revolver",
+  "380 rev",
+  "380 webley revolver",
+  "380-10-124 revolver",
+  "8.85x18.40 kal. 380 revolver",
+  "380 bore revolver",
+  "8.9x17-380 kurz",
+  "380 c.f",
+  "9 mm x 17.5-380 kurz e",
+  "380 revolver c.f",
+  "9.5x17.5 no. 380 (9 mm)",
+  "380 short c.f. (long case)",
+  "9.5x18 mm-english kal. 380",
+  "380 (9 mm) revolver c.f",
+]
 
 origin = "GB"
 origin_sources = [
@@ -21,7 +37,10 @@ neck = 9.7
 case_length = 17.9
 overall_length = 28.0
 bullet = 9.15
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page65.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page65.pdf",
+  "book:krcma p. 399",
+]
 
 [introduced]
 # COTW: between 1868 and 1870; the earliest year is kept.

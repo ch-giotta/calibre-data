@@ -27,7 +27,10 @@ neck = 7.57
 case_length = 65.0
 overall_length = 85.0
 bullet = 6.7
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page17.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page17.pdf",
+  "book:krcma p. 144",
+]
 
 [introduced]
 # Lookalike variants (2026-11-08).

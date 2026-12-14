@@ -3,7 +3,7 @@ name = ".17 Hornet"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["17hornet"]
+aliases = ["17hornet", "17 ackley hornet"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ sources = [
   "https://municion.org/producto/17-hornet/",
   "book:hornady-10 p. 130",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/17-hornet-en.pdf",
+  "book:krcma p. 291",
 ]
 
 [introduced]

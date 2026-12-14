@@ -5,7 +5,14 @@ name = "7.65 mm Longue"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["7.65longue", "7.65mas", "30pedersen", "7.65 french long"]
+aliases = [
+  "7.65longue",
+  "7.65mas",
+  "30pedersen",
+  "7.65 french long",
+  "7.65 long french",
+  "7.65 mm long for semi-auto pistol",
+]
 
 # French service round 1935-60 (MAS 1935, MAS-38); the US .30 Pedersen of 1917/18 it derives from armed the Pedersen device, scrapped between the wars: US
 origin = "FR"
@@ -13,13 +20,17 @@ origin_sources = ["https://www.armedconflicts.com/7-65-Long-t19793"]
 obsolete = true
 
 [mm]
-rim = 8.5
-base = 8.53
-neck = 8.5
-case_length = 19.7
-overall_length = 30.24
-bullet = 7.85
-sources = ["https://en.wikipedia.org/wiki/7.65×20mm_Long"]
+rim = 8.55
+base = 8.55
+neck = 8.55
+case_length = 19.8
+overall_length = 30.5
+bullet = 7.88
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page13.pdf",
+  "https://en.wikipedia.org/wiki/7.65×20mm_Long",
+  "book:krcma p. 177",
+]
 
 [introduced]
 year = 1917

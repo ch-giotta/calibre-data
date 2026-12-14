@@ -4,7 +4,7 @@ name = "10.3x60 mm R"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["10.3x60r"]
+aliases = ["10.3x60r", "10.3 mm m swiss", "10.3x60 r swiss m. 30"]
 
 origin = "CH"
 origin_sources = [
@@ -25,7 +25,10 @@ neck = 11.26
 case_length = 60.8
 overall_length = 78.9
 bullet = 10.54
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page52.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page52.pdf",
+  "book:krcma p. 247",
+]
 
 [introduced]
 # Year of production on the product page.

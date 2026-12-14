@@ -1,0 +1,54 @@
+# Measurements from the C.I.P. sheet «30-357 AeT» (maximum cartridge); the atlas prints its rim,
+# base, mouth, case length and bullet.
+# Revolver round: the .357 Magnum case necked down to 7.85 mm (atlas p. 334).
+name = ".30-357 AeT"
+guns = ["handgun"]
+kind = "rimmed"
+# Nose: atlas photo, p. 334.
+profile = "spitzer"
+aliases = ["30-357 aet"]
+
+origin = "IT"
+origin_sources = [
+  "book:krcma p. 334",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page40.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 11.18
+base = 9.63
+shoulder = 9.58
+shoulder_at = 24.98
+neck_at = 26.9
+neck_base = 8.46
+# Half the cone angle alpha on the C.I.P. sheet (32°31'13").
+shoulder_angle = 16.3
+neck = 8.46
+case_length = 32.77
+overall_length = 47.8
+bullet = 7.85
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page40.pdf",
+  "book:krcma p. 334",
+]
+
+[introduced]
+year = 1999
+sources = ["book:krcma p. 334"]
+
+[primer]
+# Not checked: the .357 Magnum takes small pistol primers.
+size = "small-pistol"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet. Its extractor groove (E 2.74, E1 9.00, e 0.84, delta 40°) is left out on a
+# rimmed case.
+rim_thickness = 1.52
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page40.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

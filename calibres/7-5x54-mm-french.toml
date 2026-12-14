@@ -2,7 +2,16 @@ name = "7.5x54 mm French"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.5x54"]
+aliases = [
+  "7.5x54",
+  "7.5x54 mas",
+  "7.5 mm french",
+  "7.5x54 french m. 1929",
+  "7.5 mm lebel",
+  "7.5x54 french mas",
+  "7.5 mm mas",
+  "7.5 mm cartr. s 252",
+]
 
 origin = "FR"
 origin_sources = [
@@ -12,9 +21,9 @@ origin_sources = [
 ]
 
 [mm]
-rim = 12.25
+rim = 12.34
 base = 12.25
-shoulder = 11.2
+shoulder = 11.3
 shoulder_at = 42.79
 neck_at = 46.42
 neck_base = 8.66
@@ -29,6 +38,7 @@ sources = [
   "book:cotw-18 p. 573",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page45.pdf",
   "book:hornady-10 p. 448",
+  "book:krcma p. 166",
 ]
 
 [introduced]

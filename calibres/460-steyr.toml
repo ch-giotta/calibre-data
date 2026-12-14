@@ -4,7 +4,7 @@ name = ".460 Steyr"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["460steyr", "460 steyr"]
+aliases = ["460steyr", "460 steyr", "11.6x90", "11.64 steyr", "460 hsr"]
 
 origin = "AT"
 origin_sources = ["book:ammo-encyclopedia-2 p. 363"]
@@ -19,11 +19,16 @@ shoulder_at = 71.4
 shoulder_angle = 28.3
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf"]
 neck = 12.73
-case_length = 92.46
+case_length = 90.0
 overall_length = 121.92
 bullet = 11.63
-# shoulder_at from C.I.P. L1.
-sources = ["book:cotw-18 p. 652", "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf"]
+# shoulder_at and case_length from C.I.P. (L1, L3); overall_length is COTW's: the sheet's L6, a
+# maximum of 140.0, would draw 50 mm of bullet out of the case.
+sources = [
+  "book:cotw-18 p. 652",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page151.pdf",
+  "book:krcma p. 468",
+]
 
 [introduced]
 # COTW: around 2004.

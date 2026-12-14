@@ -5,7 +5,19 @@ name = "8 mm Roth-Steyr"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["rothsteyr", "8steyr"]
+aliases = [
+  "rothsteyr",
+  "8steyr",
+  "8 mm roth-steyr m. 1907",
+  "8 mm steyr army pistol m. 7",
+  "8 mm m.7 schf. r.p.",
+  "8x18.8 roth m. 7",
+  "8 mm repeating pistol m. 7",
+  "8.2 mm roth m. 7",
+  "8.2x18.8 roth",
+  "8 mm roth m. 7 steyr",
+  "8 mm roth-krnka",
+]
 
 origin = "AH"
 origin_sources = ["https://en.wikipedia.org/wiki/Roth–Steyr_M1907"]
@@ -20,7 +32,10 @@ neck = 8.8
 case_length = 18.65
 overall_length = 28.7
 bullet = 8.15
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page17.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page17.pdf",
+  "book:krcma p. 186",
+]
 
 [introduced]
 year = 1907

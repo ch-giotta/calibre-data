@@ -3,7 +3,15 @@ name = "7.92x107 mm DS"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.92x107", "7.92ds"]
+aliases = [
+  "7.92x107",
+  "7.92ds",
+  "8x107 maroszek",
+  "7.92 mm maroszek",
+  "8 mm maroszek",
+  "patrone 318 (pl)",
+  "cartuccia controcaro 35 (p)",
+]
 
 origin = "PL"
 origin_sources = ["https://en.wikipedia.org/wiki/7.92×107mm_DS"]

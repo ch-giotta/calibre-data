@@ -3,7 +3,7 @@ name = "9x57 mm Mauser"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["9x57"]
+aliases = ["9x57", "mod. 88/9 mm without rim", "57/9 mm", "m 88/9 b x 57", "9x57 b"]
 
 origin = "DE"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 9.08
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page67.pdf",
   "book:cotw-18 p. 652",
+  "book:krcma p. 223",
 ]
 
 [introduced]

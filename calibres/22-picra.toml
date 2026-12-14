@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Picek's round for sporting pistols: the .22 Hornet case with a straighter body and a shorter
+# shoulder and neck (atlas p. 297).
+name = ".22 PICRA"
+guns = ["handgun"]
+kind = "rimmed"
+# Nose: atlas photo, p. 297.
+profile = "spitzer"
+aliases = ["22 picra"]
+
+origin = "CZ"
+origin_sources = [
+  "book:krcma p. 297",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page35.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 8.89
+base = 7.59
+shoulder = 7.29
+shoulder_at = 30.09
+neck_at = 30.64
+neck_base = 6.19
+# Half the cone angle alpha on the C.I.P. sheet (90°).
+shoulder_angle = 45
+neck = 6.19
+case_length = 35.64
+overall_length = 48.0
+bullet = 5.7
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page35.pdf",
+  "book:krcma p. 297",
+]
+
+[introduced]
+# The atlas: Picek's wildcat of 1999; C.I.P. dates its sheet 15 March 1999.
+year = 1999
+sources = [
+  "book:krcma p. 297",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page35.pdf",
+]
+
+[primer]
+# Not checked: the .22 Hornet takes small rifle primers.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.65
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page35.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

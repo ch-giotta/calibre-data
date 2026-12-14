@@ -6,7 +6,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11.43x55r", "45 peabody", "450 turkish"]
+aliases = [
+  "11.43x55r",
+  "45 peabody",
+  "450 turkish",
+  "11.4x59 r peabody turkish",
+  "11.6 mm peabody-martini",
+  "450-85-480 turkish musket",
+  "11.43x59 r turkish peabody",
+]
 display_aliases = [".45 Peabody-Martini", ".450 Turkish Peabody-Martini"]
 
 origin = "OE"
@@ -28,7 +36,11 @@ neck = 12.04
 case_length = 58.42
 overall_length = 79.25
 bullet = 11.35
-sources = ["book:cotw-18 p. 574", "https://municion.org/producto/1143-x-59-r-turkish-martini-peabody-m-1874/"]
+sources = [
+  "book:cotw-18 p. 574",
+  "book:krcma p. 271",
+  "https://municion.org/producto/1143-x-59-r-turkish-martini-peabody-m-1874/",
+]
 
 [introduced]
 year = 1874

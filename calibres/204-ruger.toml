@@ -32,6 +32,7 @@ cite.nose = ["https://municion.org/producto/204-ruger/"]
 sources = [
   "book:cotw-18 p. 175",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page79.pdf",
+  "book:krcma p. 293",
 ]
 
 [introduced]

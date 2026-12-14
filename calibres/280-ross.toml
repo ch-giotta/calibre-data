@@ -4,7 +4,14 @@ name = ".280 Ross"
 guns = ["rifle"]
 kind = "semi-rimmed"
 profile = "spitzer"
-aliases = ["280ross", "280 ross", "280 rimless", "280 riml. n.e. ross"]
+aliases = [
+  "280ross",
+  "280 ross",
+  "280 rimless",
+  "280 riml. n.e. ross",
+  "280 rimless nitro express ross",
+  "280 rimless ross",
+]
 
 origin = "GB"
 origin_sources = [
@@ -32,6 +39,7 @@ bullet = 7.29
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page104.pdf",
   "book:cotw-18 p. 608",
+  "book:krcma p. 326",
 ]
 
 [introduced]

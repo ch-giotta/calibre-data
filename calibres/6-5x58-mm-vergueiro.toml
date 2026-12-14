@@ -4,7 +4,17 @@ guns = ["rifle"]
 kind = "rimless"
 # Nose: no source gives the first service bullet's nose (1904); left pointed.
 profile = "spitzer"
-aliases = ["6.5x58", "6.5vergueiro", "6.5portuguese"]
+aliases = [
+  "6.5x58",
+  "6.5vergueiro",
+  "6.5portuguese",
+  "6.5 mm portuguese vergueiro",
+  "6.5 mm mauser vergueiro",
+  "6.5x58 mauser (p)",
+  "6.5 mm portuguese mauser",
+  "6.5x58 mauser v.p.m. 1904",
+  "6.5 mm mauser portuguese",
+]
 # C.I.P. lists it as «6,5 x 58 Mauser», the German trade name; Cartridges of the World as the 6.5x58 mm Portuguese.
 display_aliases = ["6.5x58 mm Mauser"]
 
@@ -28,7 +38,10 @@ neck = 7.7
 case_length = 58.0
 overall_length = 82.5
 bullet = 6.7
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page25.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page25.pdf",
+  "book:krcma p. 142",
+]
 
 [introduced]
 year = 1904

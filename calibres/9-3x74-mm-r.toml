@@ -3,7 +3,13 @@ name = "9.3x74 mm R"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["9.3x74r"]
+aliases = [
+  "9.3x74r",
+  "express cartridge 9.3/74 with rim",
+  "9.3x74 r mauser magnum",
+  "9.3x74.7r",
+  "9.3x74.5 r",
+]
 
 origin = "DE"
 origin_sources = [
@@ -30,6 +36,7 @@ sources = [
   "book:hornady-10 p. 697",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page51.pdf",
   "book:cotw-18 p. 652",
+  "book:krcma p. 233",
 ]
 
 [introduced]

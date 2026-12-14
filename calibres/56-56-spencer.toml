@@ -4,7 +4,16 @@ name = ".56-56 Spencer"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["56-56", "spencer"]
+aliases = [
+  "56-56",
+  "spencer",
+  "56/56 spencer",
+  "eley's 56-56",
+  "54 joslyn",
+  "54 allen & brandt",
+  "56-45-350 spencer",
+  "56-45-530 spencer",
+]
 
 origin = "US"
 origin_sources = [

@@ -6,7 +6,17 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["10.75x58r", "43 berdan"]
+aliases = [
+  "10.75x58r",
+  "43 berdan",
+  "10.6x58 r russian berdan",
+  "10.8x57.5r",
+  "10.6 mm russian berdan",
+  "11x57.5r",
+  "10.66x57.5r",
+  "42 russian",
+  "4.2 linějka",
+]
 display_aliases = [".43 Russian Berdan"]
 
 origin = "RUE"

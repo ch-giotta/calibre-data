@@ -2,7 +2,7 @@ name = ".243 Winchester"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["243", "243win"]
+aliases = ["243", "243win", "6 mm/308 winchester", "6x52", "6 mm winchester", "6.2x52"]
 
 origin = "US"
 origin_sources = [
@@ -29,6 +29,7 @@ bullet = 6.2
 sources = [
   "book:cotw-18 p. 175",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page88.pdf",
+  "book:krcma p. 309",
 ]
 
 [introduced]

@@ -7,7 +7,22 @@ kind = "rimless"
 profile = "round"
 # Today: pointed, like the later service rounds (https://en.wikipedia.org/wiki/7.65×53mm_Mauser).
 profile_today = "spitzer"
-aliases = ["7.65x53", "7.65argentine", "7.65belgian"]
+aliases = [
+  "7.65x53",
+  "7.65argentine",
+  "7.65belgian",
+  "7.65x53 argentinean",
+  "7.65x53 mauser belgian",
+  "7.65 mm argentinean",
+  "7.65x53.5",
+  "7.65 mm mauser belgian",
+  "7.65 mm mauser m. 1889",
+  "7.65x54 mauser belgian",
+  "7.65 mm cartridge 260 b",
+  "7.65x54 turkish",
+  "7.8x53",
+  "7.65 mm turkish",
+]
 
 # Paul Mauser designed the 7.65x53 mm in 1889 for the Belgian trials; Belgium adopted it first (October 1889, FN
 # was founded to make the rifle), then the Ottoman Empire 1890, Argentina 1891, Peru, Spain 1893, Bolivia,
@@ -18,9 +33,9 @@ origin = "AR"
 origin_sources = []
 
 [mm]
-rim = 11.96
+rim = 12.05
 base = 12.01
-shoulder = 11.0
+shoulder = 10.9
 shoulder_at = 44.6
 neck_at = 47.2
 neck_base = 8.78
@@ -34,6 +49,7 @@ bullet = 7.92
 sources = [
   "https://en.wikipedia.org/wiki/7.65×53mm_Mauser",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page50.pdf",
+  "book:krcma p. 180",
 ]
 
 [introduced]

@@ -5,7 +5,7 @@ name = "6 mm Lee Navy"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["6mm lee navy", "236 navy", "6mm lee"]
+aliases = ["6mm lee navy", "236 navy", "6mm lee", "6 mm u.s. navy", "6x60", "236 lee navy"]
 
 origin = "US"
 origin_sources = [
@@ -29,7 +29,11 @@ neck = 7.06
 case_length = 59.69
 overall_length = 78.99
 bullet = 6.2
-sources = ["book:cotw-18 p. 249", "https://municion.org/producto/6-mm-us-lee-navy/"]
+sources = [
+  "book:cotw-18 p. 249",
+  "book:krcma p. 125",
+  "https://municion.org/producto/6-mm-us-lee-navy/",
+]
 
 [introduced]
 year = 1895

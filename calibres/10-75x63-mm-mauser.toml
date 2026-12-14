@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimless"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/1075-x-63-g-mauser/).
 profile = "flat"
-aliases = ["10.75x63"]
+aliases = ["10.75x63", "10.75x63 g mauser", "10.75x62.7 le personne"]
 
 origin = "DE"
 origin_sources = ["book:ammo-encyclopedia-2 p. 447"]

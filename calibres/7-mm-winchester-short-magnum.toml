@@ -3,7 +3,7 @@ name = "7 mm Winchester Short Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7mmwsm", "7wsm"]
+aliases = ["7mmwsm", "7wsm", "7 mm-300 winchester short magnum", "7 mm-300 wsm"]
 
 origin = "US"
 origin_sources = [
@@ -29,6 +29,7 @@ bullet = 7.2
 sources = [
   "https://en.wikipedia.org/wiki/7mm_Winchester_Short_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page43.pdf",
+  "book:krcma p. 151",
 ]
 
 [introduced]

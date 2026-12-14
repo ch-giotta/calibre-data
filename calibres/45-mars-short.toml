@@ -4,7 +4,7 @@ name = ".45 Mars Short"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["45 mars short"]
+aliases = ["45 mars short", "450 mars short", "450 mars (short case)"]
 
 origin = "GB"
 origin_sources = ["https://municion.org/producto/450-mars-short-case-early-type/"]

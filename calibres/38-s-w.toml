@@ -5,7 +5,22 @@ name = ".38 S&W"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["38s&w", "38sw", "380-200", "38coltnewpolice", "38cnp", "38superpolice"]
+aliases = [
+  "38s&w",
+  "38sw",
+  "380-200",
+  "38coltnewpolice",
+  "38cnp",
+  "38superpolice",
+  "38 colt n.p",
+  "38 colt police revolver",
+  "38-10-145 smith & wesson",
+  "38 s&w revolver",
+  "38 smith & wesson short",
+  "s&w kal. 38 kurz",
+  "38 short s&w",
+  "9.2x19.60-s&w",
+]
 
 origin = "US"
 origin_sources = [

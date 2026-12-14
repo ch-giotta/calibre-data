@@ -4,7 +4,7 @@ name = "8.59 Lazzeroni Galaxy"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["8.59 galaxy", "8.59mm galaxy", "lazzeroni galaxy"]
+aliases = ["8.59 galaxy", "8.59mm galaxy", "lazzeroni galaxy", "338 galaxy"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/859-mm-lazzeroni-galaxy/"]
@@ -26,7 +26,11 @@ overall_length = 71.12
 bullet = 8.59
 # shoulder_at from the drawing 09-051-BGC-003: SL 39.00 on a case of CL 51.50, taken from the
 # mouth (case_length - (CL - SL)).
-sources = ["book:cotw-18 p. 452", "https://municion.org/producto/859-mm-lazzeroni-galaxy/"]
+sources = [
+  "book:cotw-18 p. 452",
+  "book:krcma p. 210",
+  "https://municion.org/producto/859-mm-lazzeroni-galaxy/",
+]
 
 [introduced]
 year = 1997

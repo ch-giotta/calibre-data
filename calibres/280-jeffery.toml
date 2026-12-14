@@ -4,7 +4,13 @@ name = ".280 Jeffery"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["280 jeffery", "33/280 jeffery"]
+aliases = [
+  "280 jeffery",
+  "33/280 jeffery",
+  "280 rimless jeffery",
+  "280 jeffery rimless nitro express",
+  "333/280 jeffery",
+]
 display_aliases = [".33/280 Jeffery"]
 
 origin = "GB"

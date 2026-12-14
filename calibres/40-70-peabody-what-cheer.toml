@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["40-70 peabody", "40-70 what cheer"]
+aliases = ["40-70 peabody", "40-70 what cheer", "40-70-370 peabody"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 440"]

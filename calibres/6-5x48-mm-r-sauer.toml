@@ -4,7 +4,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/65-x-48-r-sauer-sohn/).
 profile = "flat"
-aliases = ["6.5x48r"]
+aliases = ["6.5x48r", "6.5x48 r ssc", "cartridge s and s 48/6.6 mm"]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/65-x-48-r-sauer-sohn/"]
@@ -21,7 +21,7 @@ bullet = 6.6
 # flat: the drawing gives the flat tip as Ø 3,00 (whole millimetres).
 flat = 3.0
 cite.flat = ["https://municion.org/producto/65-x-48-r-sauer-sohn/"]
-sources = ["book:cotw-18 p. 651"]
+sources = ["book:cotw-18 p. 651", "book:krcma p. 138"]
 
 [introduced]
 unknown = "A blackpowder round for Sauer guns; COTW 18 p. 617 gives no year."

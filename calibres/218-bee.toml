@@ -3,7 +3,7 @@ name = ".218 Bee"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["218bee"]
+aliases = ["218bee", "218 wcf bee", "5.6x34 r bee"]
 
 origin = "US"
 origin_sources = [
@@ -29,6 +29,7 @@ bullet = 5.7
 sources = [
   "https://en.wikipedia.org/wiki/.218_Bee",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page54.pdf",
+  "book:krcma p. 293",
 ]
 
 [introduced]

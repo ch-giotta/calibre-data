@@ -6,7 +6,14 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11.3x50r", "11.3x50r beaumont"]
+aliases = [
+  "11.3x50r",
+  "11.3x50r beaumont",
+  "11x50 r beaumont holland",
+  "11 mm beaumont",
+  "11x51 r beaumont m.71",
+  "11 mm holland",
+]
 
 origin = "NL"
 origin_sources = ["https://municion.org/producto/113-x-50-r-dutch-beaumont-m-1871/"]

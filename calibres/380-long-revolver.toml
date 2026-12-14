@@ -4,7 +4,20 @@ name = ".380 Long Revolver"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["380 long revolver", "380 long rev"]
+aliases = [
+  "380 long revolver",
+  "380 long rev",
+  "380-18-114 long",
+  "380-18-124 long",
+  "380 long revolver c.f.",
+  "380-12-124 long",
+  "380 long c.f",
+  "9x24-380 long",
+  "380 rook rifle",
+  "9.10x24-380 lang",
+  "9.25x24.5 kal.380 lg revolver",
+  "9.5x24.5-english kal. 380",
+]
 
 origin = "GB"
 origin_sources = [
@@ -20,7 +33,10 @@ neck = 9.7
 case_length = 24.3
 overall_length = 35.0
 bullet = 9.15
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page64.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page64.pdf",
+  "book:krcma p. 400",
+]
 
 [introduced]
 unknown = "The longer version of the .380 Revolver; COTW 18 p. 494 dates only the round as a whole (1868 to 1870)."

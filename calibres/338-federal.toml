@@ -23,12 +23,13 @@ neck_base = 9.4
 shoulder_angle = 20
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page131.pdf"]
 neck = 9.4
-case_length = 51.0
-overall_length = 70.0
+case_length = 51.18
+overall_length = 71.63
 bullet = 8.6
 sources = [
   "https://en.wikipedia.org/wiki/.338_Federal",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page131.pdf",
+  "book:krcma p. 364",
 ]
 
 [introduced]

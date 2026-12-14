@@ -4,7 +4,7 @@ name = ".221 Remington Fireball"
 guns = ["handgun", "rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["221fireball"]
+aliases = ["221fireball", "221 rem. fireball"]
 
 origin = "US"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 5.7
 sources = [
   "https://en.wikipedia.org/wiki/.221_Remington_Fireball",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page37.pdf",
+  "book:krcma p. 303",
 ]
 
 [introduced]

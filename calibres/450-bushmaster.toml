@@ -20,7 +20,10 @@ bullet = 11.49
 # the curve starts 12.6 mm behind the tip, of the 13.45 mm out of its case (TL 56.57, CL 43.12).
 nose = 12.6
 cite.nose = ["https://municion.org/producto/450-bushmaster/"]
-sources = ["https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=169"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=169",
+  "book:krcma p. 450",
+]
 
 [introduced]
 year = 2007

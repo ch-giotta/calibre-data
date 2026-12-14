@@ -6,7 +6,7 @@ name = "10.4 mm Swiss Ordnance 1878"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["10.4revolver", "revolver78"]
+aliases = ["10.4revolver", "revolver78", "10.4 mm swiss service revolver"]
 
 origin = "CH"
 origin_sources = ["https://www.armedconflicts.com/10-4-mm-Ordonnance-Suisse-t19811"]

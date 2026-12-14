@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "flat"
-aliases = ["45-60", "45-60 winchester", "45-60 wcf"]
+aliases = ["45-60", "45-60 winchester", "45-60 wcf", "45-60-300 winchester"]
 
 origin = "US"
 origin_sources = [
@@ -25,7 +25,10 @@ overall_length = 57.28
 bullet = 11.66
 # The sheet's cone of 1°56' from 12.41 to 12.29 mm, 33 mm up the case, is too slight for a shoulder:
 # drawn as a straight case, as COTW 18 p. 251 lists it.
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page110.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page110.pdf",
+  "book:krcma p. 442",
+]
 
 [introduced]
 year = 1879

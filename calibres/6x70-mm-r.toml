@@ -1,0 +1,54 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The 6.5x70 mm R necked down with a slight shoulder, for light single-shot rifles and barrel
+# inserts (atlas p. 130).
+name = "6x70 mm R"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 130.
+profile = "spitzer"
+aliases = ["6x70r"]
+
+origin = "DE"
+origin_sources = [
+  "book:krcma p. 130",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page11.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 10.7
+base = 9.0
+shoulder = 7.52
+shoulder_at = 60.0
+neck_at = 60.69
+neck_base = 7.01
+# Half the cone angle alpha on the C.I.P. sheet (40°33'54").
+shoulder_angle = 20.3
+neck = 7.01
+case_length = 70.0
+overall_length = 87.0
+bullet = 6.17
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page11.pdf",
+  "book:krcma p. 130",
+]
+
+[introduced]
+year = 1999
+sources = ["book:krcma p. 130"]
+
+[primer]
+# Not checked; a 9 mm base takes a small rifle primer.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.52
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page11.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

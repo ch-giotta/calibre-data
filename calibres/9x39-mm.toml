@@ -3,7 +3,7 @@ name = "9x39 mm"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["9x39", "sp-5", "sp-6"]
+aliases = ["9x39", "sp-5", "sp-6", "9x39 kalašnikov", "9x39 sp-5"]
 
 origin = "SU"
 origin_sources = ["https://municion.org/producto/9-x-39-russian/"]

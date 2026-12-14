@@ -3,7 +3,7 @@ name = ".17 Remington"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["17rem"]
+aliases = ["17rem", "17 ama", "17 usa", "17 t 216", "4.53x45.5"]
 
 origin = "US"
 origin_sources = [
@@ -28,6 +28,7 @@ bullet = 4.4
 sources = [
   "https://en.wikipedia.org/wiki/.17_Remington",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page77.pdf",
+  "book:krcma p. 292",
 ]
 
 [introduced]

@@ -1,0 +1,53 @@
+# Measurements from the C.I.P. sheet «6mm Flobert à balle» (maximum cartridge); the atlas prints its
+# rim, base, mouth, case length and bullet.
+# Flobert's original rimfire round of the mid-19th century, without powder: the priming drives the
+# bullet (atlas p. 63). C.I.P.'s «6mm Flobert à balle DC» (the 6 mm Bosquette) has the same maximum
+# cartridge (atlas p. 63).
+name = "6 mm Flobert à balle"
+# Guns: book:krcma p. 63 (short and long saloon guns).
+guns = ["handgun", "rifle"]
+kind = "rimfire"
+# Nose: atlas photo, p. 63, with a round ball and with a conical bullet. The ball came first, but the
+# sheet's length (12.70 mm) is the conical one's, which a ball would not fill: drawn round, as the
+# .22 BB Cap.
+profile = "round"
+aliases = ["6 mm flobert with bullet", "6 mm gaulois salon"]
+
+origin = "FR"
+origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page7.pdf"]
+# The atlas: still made, but only now and then.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 7.4
+base = 5.92
+neck = 5.9
+case_length = 7.9
+overall_length = 12.7
+bullet = 5.87
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page7.pdf",
+  "book:krcma p. 63",
+]
+
+[introduced]
+# The atlas: from the middle of the 19th century. Wikipedia's Flobert page dates his first rimfire
+# round, the 6 mm Flobert, to 1845; it counts the .22 BB Cap as that round, and this is C.I.P.'s
+# larger European size (bullet 5.87 against 5.7 mm).
+year = 1845
+sources = [
+  "https://en.wikipedia.org/wiki/Flobert",
+  "book:krcma p. 63",
+]
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page7.pdf"]
+
+[bullet]
+# Not checked: the atlas does not name the bullet's metal.
+type = "lead"
+sources = []

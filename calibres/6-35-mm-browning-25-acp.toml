@@ -2,7 +2,22 @@ name = "6.35 mm Browning (.25 ACP)"
 guns = ["handgun"]
 kind = "semi-rimmed"
 profile = "round"
-aliases = ["6.35", "25acp", "25auto", "6,35"]
+aliases = [
+  "6.35",
+  "25acp",
+  "25auto",
+  "6,35",
+  "6.35x15.8 browning pistol",
+  "6.35 mm browning beretta",
+  "6.35 mm semi-auto pistol",
+  "6.35x15.5",
+  "25 asp",
+  "25 automatic pistol",
+  "25 colt automatic",
+  "6.35 mm browning pistol",
+  "6.35 mm acp",
+  "25-6.35 mm auto",
+]
 
 # Browning (US) designed both pocket rounds, FN Herstal (BE) introduced them: the 7.65 mm with the FN M1900 in 1899
 # (Cartridges of the World), the 6.35 mm with the FN Vest Pocket of 1906; Colt followed in 1903 and 1908. Wikipedia
@@ -16,13 +31,17 @@ origin_sources = [
 worldwide = true
 
 [mm]
-rim = 7.6
-base = 7.1
+rim = 7.65
+base = 7.02
 neck = 7.0
-case_length = 15.6
-overall_length = 23.1
-bullet = 6.4
-sources = ["book:cotw-18 p. 527"]
+case_length = 15.55
+overall_length = 23.0
+bullet = 6.38
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page4.pdf",
+  "book:cotw-18 p. 527",
+  "book:krcma p. 132",
+]
 
 [introduced]
 year = 1905

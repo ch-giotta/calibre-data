@@ -3,7 +3,7 @@ name = ".35 Remington"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["35rem"]
+aliases = ["35rem", "35 remington auto", "8.5x48.5"]
 
 origin = "US"
 origin_sources = [
@@ -29,6 +29,7 @@ bullet = 9.1
 sources = [
   "https://en.wikipedia.org/wiki/.35_Remington",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page136.pdf",
+  "book:krcma p. 371",
 ]
 
 [introduced]

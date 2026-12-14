@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: round, as the specimen drawing shows it (https://municion.org/producto/93-x-65-r-collath-tesco/).
 profile = "round"
-aliases = ["9.3x65r", "9.3x65r collath"]
+aliases = ["9.3x65r", "9.3x65r collath", "9.3x65 r teschner collath", "9x65 teschner"]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/93-x-65-r-collath-tesco/"]

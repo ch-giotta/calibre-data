@@ -4,7 +4,7 @@ name = ".475 Nitro Express 3¼ inch"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["475 3 1/4", "475 nitro 3 1/4"]
+aliases = ["475 3 1/4", "475 nitro 3 1/4", "475 nitro express 3 1/4"]
 
 origin = "GB"
 origin_sources = []

@@ -4,7 +4,7 @@ name = "3 mm Kolibri"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["3kolibri", "3 kolibri"]
+aliases = ["3kolibri", "3 kolibri", "3 mm kolibri selbstladepistole", "3 mm auto pistol"]
 
 origin = "AH"
 origin_sources = ["book:ammo-encyclopedia-2 p. 644"]

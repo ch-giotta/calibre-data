@@ -4,7 +4,7 @@ name = ".333 Jeffery Rimless"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["333 jeffery", "333jeffery", "333 riml. n.e."]
+aliases = ["333 jeffery", "333jeffery", "333 riml. n.e.", "333 rimless nitro express"]
 
 origin = "GB"
 origin_sources = [
@@ -32,6 +32,7 @@ bullet = 8.46
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page129.pdf",
   "book:cotw-18 p. 608",
+  "book:krcma p. 362",
 ]
 
 [introduced]

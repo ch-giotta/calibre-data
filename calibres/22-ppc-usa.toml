@@ -1,0 +1,64 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Palmisano and Pindell's benchrest wildcat of 1974 on the 5.6x39 mm (.220 Russian) case (COTW 18
+# p. 89, atlas p. 298).
+name = ".22 PPC-USA"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 297.
+profile = "spitzer"
+aliases = ["22 ppc", "22 ppc usa"]
+
+# An American development, as the 6 mm PPC: US. The C.I.P. sheet names FI, for Sako, which made it
+# first.
+origin = "US"
+origin_sources = [
+  "book:cotw-18 p. 89",
+  "book:krcma p. 298",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 11.3
+base = 11.26
+shoulder = 10.95
+shoulder_at = 27.3
+neck_at = 31.28
+neck_base = 6.35
+# Half the cone angle alpha on the C.I.P. sheet (60°02'47").
+shoulder_angle = 30.0
+neck = 6.35
+case_length = 38.48
+overall_length = 55.7
+bullet = 5.7
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page81.pdf",
+  "book:krcma p. 297",
+]
+
+[introduced]
+# Sako's rifles and ammunition, late in 1987 (COTW 18 p. 89); the atlas's Czech text (p. 298) gives
+# the end of the 1980s, its English text the end of the 1970s.
+year = 1987
+sources = ["book:cotw-18 p. 89"]
+
+[primer]
+size = "small-rifle"
+sources = [
+  "book:cotw-18 p. 89",
+  "book:cotw-18 p. 175",
+]
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.5
+ramp_top = 3.5
+groove_diameter = 9.6
+ramp_angle = 42.7
+groove_width = 1.1
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page81.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

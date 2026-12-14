@@ -5,7 +5,12 @@ name = ".38 Extra Long Rimfire"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["38 extra long rf", "38 extra long rimfire"]
+aliases = [
+  "38 extra long rf",
+  "38 extra long rimfire",
+  "38 extra long nickeled case",
+  "38 extra long copper case",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/38-extra-long-rf/"]

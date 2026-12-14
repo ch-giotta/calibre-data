@@ -4,7 +4,7 @@ name = "5.8x42 mm"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["5.8x42", "dbp87", "dbp10"]
+aliases = ["5.8x42", "dbp87", "dbp10", "5.8x42 chinese", "6x42 chinese"]
 
 origin = "CN"
 origin_sources = ["https://en.wikipedia.org/wiki/5.8×42mm"]

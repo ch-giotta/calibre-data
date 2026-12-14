@@ -5,7 +5,7 @@ name = ".45 Auto Rim"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["45autorim", "45ar"]
+aliases = ["45autorim", "45ar", "45 automatic rim"]
 
 origin = "US"
 origin_sources = [
@@ -25,7 +25,10 @@ neck = 11.99
 case_length = 22.81
 overall_length = 32.39
 bullet = 11.48
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page77.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page77.pdf",
+  "book:krcma p. 437",
+]
 
 [introduced]
 year = 1920

@@ -4,7 +4,13 @@ name = "5 mm Clement"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["5clement", "5mm clement auto", "5 mm charola-anitua"]
+aliases = [
+  "5clement",
+  "5mm clement auto",
+  "5 mm charola-anitua",
+  "5 mm clement selbstlade pistole",
+  "5.2x17",
+]
 
 origin = "ES"
 origin_sources = ["https://municion.org/producto/5-mm-clement/"]

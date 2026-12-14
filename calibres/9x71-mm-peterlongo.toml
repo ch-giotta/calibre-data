@@ -4,7 +4,7 @@ name = "9x71 mm Peterlongo"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["9x71"]
+aliases = ["9x71", "mod. 88/9x71 mm"]
 
 origin = "AH"
 origin_sources = ["https://municion.org/producto/9-x-71-peterlongo/"]
@@ -25,7 +25,11 @@ neck = 9.8
 case_length = 71.12
 overall_length = 82.8
 bullet = 8.89
-sources = ["book:cotw-18 p. 652", "https://municion.org/producto/9-x-71-peterlongo/"]
+sources = [
+  "book:cotw-18 p. 652",
+  "book:krcma p. 225",
+  "https://municion.org/producto/9-x-71-peterlongo/",
+]
 
 [introduced]
 # COTW 18 p. 636 gives no year; municion.org dates it to 1907.

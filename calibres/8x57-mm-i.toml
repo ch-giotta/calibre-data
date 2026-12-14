@@ -4,7 +4,7 @@ name = "8x57 mm I"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["8x57i", "8x57j", "patrone88"]
+aliases = ["8x57i", "8x57j", "patrone88", "m 8/88", "cartridge 8/88", "cartridge mod. 88/8 rimless"]
 
 origin = "DE"
 origin_sources = [
@@ -28,7 +28,10 @@ neck = 8.99
 case_length = 57.0
 overall_length = 82.0
 bullet = 8.09
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page56.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page56.pdf",
+  "book:krcma p. 198",
+]
 
 [introduced]
 # Lookalike variants (2026-11-08).

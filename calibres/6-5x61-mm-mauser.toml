@@ -4,7 +4,7 @@ name = "6.5x61 mm Mauser"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6.5x61"]
+aliases = ["6.5x61", "6.5x61 swedish", "6.7x61"]
 
 origin = "DE"
 origin_sources = []
@@ -25,7 +25,11 @@ neck = 7.52
 case_length = 60.96
 overall_length = 90.17
 bullet = 6.71
-sources = ["book:cotw-18 p. 651", "https://municion.org/producto/65-x-61-mauser/"]
+sources = [
+  "book:cotw-18 p. 651",
+  "book:krcma p. 142",
+  "https://municion.org/producto/65-x-61-mauser/",
+]
 
 [introduced]
 year = 1930

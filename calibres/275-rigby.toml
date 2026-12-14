@@ -7,7 +7,14 @@ kind = "rimless"
 profile = "round"
 # Today: pointed, Hornady's 140-grain InterLock SP (https://www.hornady.com/ammunition/rifle/275-rigby-140-gr-interlock-sp).
 profile_today = "spitzer"
-aliases = ["275rigby", "275hvrigby", "275bore"]
+aliases = [
+  "275rigby",
+  "275hvrigby",
+  "275bore",
+  "275 high velocity rigby",
+  "275 rimless rigby",
+  "275 rigby mauser",
+]
 
 origin = "GB"
 origin_sources = [
@@ -31,7 +38,10 @@ neck = 8.23
 case_length = 56.9
 overall_length = 77.98
 bullet = 7.21
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page101.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page101.pdf",
+  "book:krcma p. 322",
+]
 
 [introduced]
 # Lookalike variants (2026-11-08).

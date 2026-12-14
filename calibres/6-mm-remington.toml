@@ -3,7 +3,7 @@ name = "6 mm Remington"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6mmrem", "244rem"]
+aliases = ["6mmrem", "244rem", "244 remington"]
 
 origin = "US"
 origin_sources = [
@@ -28,6 +28,7 @@ bullet = 6.18
 sources = [
   "https://en.wikipedia.org/wiki/6mm_Remington",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page16.pdf",
+  "book:krcma p. 309",
 ]
 
 [introduced]

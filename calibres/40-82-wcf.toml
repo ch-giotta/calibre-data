@@ -6,7 +6,7 @@ name = ".40-82 WCF"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["40-82"]
+aliases = ["40-82", "40-82 winchester", "40-82-260 winchester", "40-75-260 winchester"]
 
 origin = "US"
 origin_sources = [
@@ -33,7 +33,10 @@ bullet = 10.35
 # flat: the drawing gives the flat tip as Ø 5,00 (whole millimetres).
 flat = 5.0
 cite.flat = ["https://municion.org/producto/40-82-260-winchester-cf-marlin/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page102.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page102.pdf",
+  "book:krcma p. 407",
+]
 
 [introduced]
 # Year of production on the product page.

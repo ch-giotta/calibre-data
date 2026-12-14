@@ -5,7 +5,15 @@ name = "11 mm French Ordnance"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["11mmfrench", "11mm1873"]
+aliases = [
+  "11mmfrench",
+  "11mm1873",
+  "11 mm m.73",
+  "11 mm chamelot & delvigne revolver",
+  "11 mm french ordnance revolver m. 1873",
+  "11 mm french revolver model 1874",
+  "11 mm french revolver m. 1873/1890",
+]
 
 origin = "FR"
 origin_sources = ["https://www.armedconflicts.com/11-mm-francouzsky-sluzebni-t19822"]

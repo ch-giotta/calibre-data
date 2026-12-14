@@ -3,7 +3,7 @@ name = "4.6x30 mm"
 guns = ["handgun", "rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["4.6x30"]
+aliases = ["4.6x30", "4.6 german", "4.6x30 heckler & koch"]
 
 origin = "DE"
 origin_sources = [
@@ -29,6 +29,7 @@ bullet = 4.65
 sources = [
   "book:cotw-18 p. 175",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page1.pdf",
+  "book:krcma p. 107",
 ]
 
 [introduced]

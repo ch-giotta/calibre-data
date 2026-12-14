@@ -4,7 +4,7 @@ name = ".22 Extra Long"
 guns = ["rifle", "handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["22extralong", "22xl"]
+aliases = ["22extralong", "22xl", "22-6-40 extra long"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/22-extra-long-rf-us/"]

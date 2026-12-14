@@ -7,7 +7,13 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/44-evans-long/).
 profile = "flat"
-aliases = ["44 evans long", "44-40 straight", "44-40-300"]
+aliases = [
+  "44 evans long",
+  "44-40 straight",
+  "44-40-300",
+  "44 evans new model",
+  "44-42-280 evans long",
+]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 449"]

@@ -7,7 +7,12 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/40-50-265-sharps-straight-1-7-8/).
 profile = "flat"
-aliases = ["40-50 sharps straight", "40-1 7/8 sharps"]
+aliases = [
+  "40-50 sharps straight",
+  "40-1 7/8 sharps",
+  "40-50 sharps 1 7/8 (straight)",
+  "40-50-265 sharps 1.875",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/40-50-265-sharps-straight-1-7-8/"]

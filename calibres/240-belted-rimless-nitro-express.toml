@@ -1,0 +1,70 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Holland & Holland's belted version of the .240 Magnum Flanged, for magazine rifles (COTW 18
+# p. 577).
+name = ".240 Belted Rimless Nitro Express"
+guns = ["rifle"]
+kind = "belted"
+# Nose: atlas photo, p. 308.
+profile = "spitzer"
+aliases = ["240 apex", "240 magnum rimless", "240 belt. riml. n.e."]
+display_aliases = [".240 Apex"]
+
+origin = "GB"
+origin_sources = [
+  "book:krcma p. 308",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page9.pdf",
+]
+# As its flanged twin, which the atlas (p. 308) calls obsolete: long gone from makers' catalogues.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+# belt: R3 on the sheet, wider than the rim.
+rim = 11.89
+belt = 12.12
+base = 11.56
+shoulder = 10.29
+shoulder_at = 48.26
+neck_at = 53.34
+neck_base = 7.11
+# Half the cone angle alpha on the C.I.P. sheet (34°45'33").
+shoulder_angle = 17.4
+neck = 7.11
+case_length = 63.5
+overall_length = 82.55
+bullet = 6.22
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page9.pdf",
+  "book:krcma p. 308",
+]
+
+[introduced]
+# The atlas and COTW 18 p. 363 (around 1923); the flanged twin's file keeps COTW p. 577's «early
+# 1920s».
+year = 1923
+sources = [
+  "book:krcma p. 308",
+  "book:cotw-18 p. 363",
+]
+
+[primer]
+# Not checked; COTW 18's table has no row for it, and gives the flanged twin a .217 in. Berdan primer
+# (p. 608), within 0.2 mm of the large Boxer size.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.09
+ramp_top = 5.56
+groove_diameter = 10.46
+ramp_angle = 26.6
+groove_width = 0.81
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page9.pdf"]
+
+[bullet]
+# Holland & Holland's factory load: a 100-grain soft point.
+type = "softpoint"
+sources = ["book:cotw-18 p. 577"]

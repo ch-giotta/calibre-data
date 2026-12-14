@@ -3,7 +3,7 @@ name = ".300 Remington Ultra Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["300rum"]
+aliases = ["300rum", "300 ultra magnum", "7.62x72 mm"]
 
 origin = "US"
 # Wikipedia's infobox names Canada: not listed.
@@ -29,6 +29,7 @@ bullet = 7.8
 sources = [
   "https://en.wikipedia.org/wiki/.300_Remington_Ultra_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page119.pdf",
+  "book:krcma p. 343",
 ]
 
 [introduced]

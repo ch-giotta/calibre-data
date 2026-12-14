@@ -3,7 +3,7 @@ name = ".222 Remington Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["222remmag"]
+aliases = ["222remmag", "22 experimental", "5.6x47", "222 usa", "224 springfield"]
 
 origin = "US"
 origin_sources = [
@@ -31,6 +31,7 @@ bullet = 5.7
 sources = [
   "https://en.wikipedia.org/wiki/.222_Remington_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page85.pdf",
+  "book:krcma p. 303",
 ]
 
 [introduced]

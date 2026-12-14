@@ -2,7 +2,7 @@ name = ".500 S&W Magnum"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["500s&w"]
+aliases = ["500s&w", "500 smith & wesson magnum"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.500_S%26W_Magnum"]
@@ -15,7 +15,10 @@ neck = 13.46
 case_length = 41.28
 overall_length = 57.15
 bullet = 12.7
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=67"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=67",
+  "book:krcma p. 481",
+]
 
 [introduced]
 year = 2003

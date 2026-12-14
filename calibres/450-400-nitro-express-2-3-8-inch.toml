@@ -6,7 +6,14 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["450/400 2 3/8", "450/400 2.375"]
+aliases = [
+  "450/400 2 3/8",
+  "450/400 2.375",
+  "450/400 nitro for black powder (2 3/8)",
+  "450/400 black powder express (2 3/8)",
+  "450/400 express 2 3/8",
+  "450-80-230 express 2 3/8",
+]
 
 origin = "GB"
 origin_sources = ["https://municion.org/producto/450-400-express-2-3-8/"]

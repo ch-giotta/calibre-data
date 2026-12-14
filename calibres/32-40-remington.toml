@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/32-40-150-remington-hepburn/).
 profile = "flat"
-aliases = ["32-40 remington", "32-40-150 remington"]
+aliases = ["32-40 remington", "32-40-150 remington", "32-40-150 remington 2 1/8"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 413"]
@@ -28,7 +28,7 @@ flat = 4.0
 cite.flat = ["https://municion.org/producto/32-40-150-remington-hepburn/"]
 # shoulder_at estimated: a neck one calibre long and the shoulder at 32 degrees.
 unsourced = ["shoulder_at"]
-sources = ["book:cotw-18 p. 250"]
+sources = ["book:cotw-18 p. 250", "book:krcma p. 359"]
 
 [introduced]
 # COTW: introduced about 1871 to 1872, shortly after the rifle of 1870.

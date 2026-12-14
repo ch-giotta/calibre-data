@@ -3,7 +3,7 @@ name = "6.5 mm Grendel"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6.5grendel", "grendel"]
+aliases = ["6.5grendel", "grendel", "6.5x39 grendel"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/6.5mm_Grendel"]
@@ -24,6 +24,7 @@ bullet = 6.71
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-5-grendel.pdf",
   "https://en.wikipedia.org/wiki/6.5mm_Grendel",
+  "book:krcma p. 134",
 ]
 
 [introduced]

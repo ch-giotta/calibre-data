@@ -4,7 +4,7 @@ name = "9.3x70 mm R"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["9.3x70r"]
+aliases = ["9.3x70r", "9.3x70 r e express", "9.35x70r"]
 
 origin = "DE"
 origin_sources = ["https://naboje.org/node/11290"]

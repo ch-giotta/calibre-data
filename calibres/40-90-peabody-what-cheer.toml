@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["40-90 peabody", "40-90 what cheer"]
+aliases = ["40-90 peabody", "40-90 what cheer", "40-90-500 peabody"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 444"]
@@ -29,6 +29,7 @@ overall_length = 85.6
 bullet = 10.36
 sources = [
   "book:cotw-18 p. 251",
+  "book:krcma p. 407",
   "https://municion.org/producto/40-90-500-peabody-martini-what-cheer-n3/",
 ]
 

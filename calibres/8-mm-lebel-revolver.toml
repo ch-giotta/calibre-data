@@ -5,7 +5,15 @@ name = "8 mm Lebel revolver"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["8lebelrev", "8mm1892"]
+aliases = [
+  "8lebelrev",
+  "8mm1892",
+  "8 mm reglementaire m. 1892",
+  "7.7 mm clair",
+  "8 mm revolver m. 1892",
+  "8 mm french service for revolver",
+  "8.3x27.5 revolver lebel",
+]
 
 origin = "FR"
 origin_sources = [
@@ -24,7 +32,10 @@ neck = 8.9
 case_length = 27.4
 overall_length = 37.0
 bullet = 8.28
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page16.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page16.pdf",
+  "book:krcma p. 189",
+]
 
 [introduced]
 year = 1892

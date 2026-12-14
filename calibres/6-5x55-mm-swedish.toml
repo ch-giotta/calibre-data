@@ -5,7 +5,22 @@ kind = "rimless"
 profile = "round"
 # Today: pointed; the service round is a pointed boat-tail (COTW 18 p. 539).
 profile_today = "spitzer"
-aliases = ["6.5x55", "6.5x55se", "6,5x55"]
+aliases = [
+  "6.5x55",
+  "6.5x55se",
+  "6,5x55",
+  "6.5 mm swedish",
+  "6.5 mm patrone 152 (n)",
+  "6.5 krag norwegian m. 94",
+  "6.5 mm norwegian m. 1910",
+  "6.5 mm luxenbourgeois",
+  "6.5 mm mauser swedish m.96",
+  "6.5x55 mauser",
+  "mod 154 (n)",
+  "6.7x54.8 norwegian",
+  "256 krag jorgensen",
+  "6.5 mm krag jorgensen",
+]
 
 # joint Swedish-Norwegian commission 1891-94 under the union of the two kingdoms; issued by Norway and Sweden 1894, Luxembourg 1900, Denmark 1946; Sweden kept
 origin = "SE"
@@ -24,7 +39,7 @@ neck_base = 7.6
 # C.I.P. 6,5 x 55 SE.
 shoulder_angle = 25.3
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page23.pdf"]
-neck = 7.6
+neck = 7.52
 case_length = 55.0
 overall_length = 80.0
 bullet = 6.7
@@ -32,6 +47,7 @@ sources = [
   "book:cotw-18 p. 573",
   "book:donnelly p. 772",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page23.pdf",
+  "book:krcma p. 141",
 ]
 
 [introduced]

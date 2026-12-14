@@ -3,7 +3,13 @@ name = ".32 Long Colt"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["32longcolt"]
+aliases = [
+  "32longcolt",
+  "32 colt (inside lubricated)",
+  "32 long center fire (ins. lub.)",
+  "32 colt interior lubrication",
+  "32 colt long",
+]
 
 origin = "US"
 origin_sources = [
@@ -20,7 +26,10 @@ neck = 8.08
 case_length = 23.27
 overall_length = 30.89
 bullet = 7.97
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page42.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page42.pdf",
+  "book:krcma p. 355",
+]
 
 [introduced]
 year = 1873

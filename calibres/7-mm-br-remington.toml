@@ -1,0 +1,67 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Remington's BR case (.308 Winchester head, small rifle primer pocket) shortened and necked to 7
+# mm, first for the XP-100 silhouette pistol (COTW 18 p. 464).
+name = "7 mm BR Remington"
+# Guns: book:cotw-18 p. 464 (made for the XP-100 pistol, later a rifle round as well).
+guns = ["handgun", "rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 150.
+profile = "spitzer"
+aliases = [
+  "7 mm rem br",
+  "7 mm br rem",
+  "7 mm remington bench rest",
+  "7 mm bench rest remington",
+  "7br",
+]
+
+origin = "US"
+origin_sources = [
+  "book:krcma p. 150",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page37.pdf",
+]
+# Remington no longer catalogues it (COTW 18 p. 464); cases are still made for reloading.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.01
+base = 11.96
+shoulder = 11.68
+shoulder_at = 27.3
+neck_at = 30.61
+neck_base = 7.86
+# Half the cone angle alpha on the C.I.P. sheet (60°).
+shoulder_angle = 30
+neck = 7.84
+case_length = 38.61
+overall_length = 54.42
+bullet = 7.23
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page37.pdf",
+  "book:krcma p. 150",
+]
+
+[introduced]
+# A wildcat of 1979; Remington began making it in 1986 (atlas p. 150).
+year = 1986
+sources = ["book:krcma p. 150"]
+
+[primer]
+size = "small-rifle"
+sources = ["book:cotw-18 p. 464"]
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.37
+ramp_top = 3.85
+groove_diameter = 10.39
+ramp_angle = 36.0
+groove_width = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page37.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

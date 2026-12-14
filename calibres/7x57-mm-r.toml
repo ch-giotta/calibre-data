@@ -7,7 +7,7 @@ kind = "rimmed"
 profile = "round"
 # Today: pointed, RWS's cone-point load (https://rws-ammunition.com/en/products/centerfire-rifle-cartridges/rws-7x57-r-ks-10-5g).
 profile_today = "spitzer"
-aliases = ["7x57r"]
+aliases = ["7x57r", "7x57 r mauser"]
 
 origin = "DE"
 origin_sources = [
@@ -34,6 +34,7 @@ sources = [
   "book:donnelly p. 829",
   "book:cotw-18 p. 651",
   "book:janes-ammo-2002 p. 681",
+  "book:krcma p. 160",
 ]
 
 [introduced]

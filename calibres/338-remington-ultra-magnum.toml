@@ -3,7 +3,7 @@ name = ".338 Remington Ultra Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["338rum"]
+aliases = ["338rum", "338 ultra mag"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 8.6
 sources = [
   "https://en.wikipedia.org/wiki/.338_Remington_Ultra_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page134.pdf",
+  "book:krcma p. 367",
 ]
 
 [introduced]

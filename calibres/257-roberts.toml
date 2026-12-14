@@ -4,7 +4,7 @@ name = ".257 Roberts"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["257roberts", "257roberts+p"]
+aliases = ["257roberts", "257roberts+p", "257 remington roberts", "257 roberts remington"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 6.5
 sources = [
   "https://en.wikipedia.org/wiki/.257_Roberts",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page96.pdf",
+  "book:krcma p. 316",
 ]
 
 [introduced]

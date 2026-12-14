@@ -4,7 +4,17 @@ name = "7.92x33 mm Kurz"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.92kurz", "8mmkurz", "7.92x33"]
+aliases = [
+  "7.92kurz",
+  "8mmkurz",
+  "7.92x33",
+  "7.9x33 short",
+  "pp 43",
+  "8x33 short",
+  "pipa 43",
+  "pistol cartridge 43",
+  "mp 43",
+]
 
 origin = "DE"
 origin_sources = [
@@ -33,6 +43,7 @@ bullet = 8.22
 sources = [
   "https://en.wikipedia.org/wiki/7.92×33mm_Kurz",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page53.pdf",
+  "book:krcma p. 183",
 ]
 
 [introduced]

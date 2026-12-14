@@ -1,0 +1,51 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# A tapered straight case: the sheet gives no shoulder, only the body's 10.92 mm at 43.18 mm (H1 at
+# L2) running on as the neck.
+# Winchester's round for the Model 1894 (atlas p. 414).
+name = ".408 Winchester"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 414.
+profile = "flat"
+aliases = ["408 win"]
+
+origin = "US"
+origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page107.pdf"]
+# The atlas: it never caught on, perhaps because the .444 Marlin came.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.85
+base = 11.33
+neck = 10.92
+case_length = 51.56
+overall_length = 65.53
+bullet = 10.31
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page107.pdf",
+  "book:krcma p. 414",
+]
+
+[introduced]
+# The atlas: from the end of the 1950s or the beginning of the 1960s; 1957 is kept for the end of
+# the 1950s.
+year = 1957
+sources = ["book:krcma p. 414"]
+
+[primer]
+# Not checked.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet. Its extractor groove (E 2.36, E1 10.67, e 0.43, delta 45°) is left out on a
+# rimmed case: the rim stands 1.52 mm over the base, and C.I.P. lists it with the rimmed rounds.
+rim_thickness = 1.6
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page107.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

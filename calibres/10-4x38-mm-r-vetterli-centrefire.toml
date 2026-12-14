@@ -9,7 +9,16 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["vetterlicf", "10.4cf", "10.4x38cf", "41swisscf"]
+aliases = [
+  "vetterlicf",
+  "10.4cf",
+  "10.4x38cf",
+  "41swisscf",
+  "10.5x38 r mb vetterli cf",
+  "10.5x38 r vetterli cf",
+  "10.4x38 r m69/81 vetterli",
+  "10.5x38 r mb swiss vetterli",
+]
 
 origin = "CH"
 origin_sources = ["https://municion.org/producto/104-x-38-r-swiss-vetterli-cf-m-1869-81/"]

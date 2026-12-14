@@ -4,7 +4,7 @@ name = "8x59 mm Breda"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["8x59", "8x59 breda"]
+aliases = ["8x59", "8x59 breda", "8 mm fiat", "cartridge s 204 (i)", "8 mm mod. 35", "8 mm breda"]
 
 origin = "IT"
 origin_sources = [

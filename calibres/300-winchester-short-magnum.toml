@@ -29,6 +29,7 @@ bullet = 7.8
 sources = [
   "https://en.wikipedia.org/wiki/.300_Winchester_Short_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page122.pdf",
+  "book:krcma p. 340",
 ]
 
 [introduced]

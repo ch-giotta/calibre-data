@@ -27,6 +27,7 @@ overall_length = 118.0
 bullet = 10.6
 sources = [
   "https://en.wikipedia.org/wiki/.416_Barrett",
+  "book:krcma p. 422",
   "https://municion.org/producto/416-barrett-sniper/",
 ]
 

@@ -31,6 +31,7 @@ sources = [
   "book:donnelly p. 440",
   "book:cotw-18 p. 652",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page26.pdf",
+  "book:krcma p. 379",
 ]
 
 [introduced]

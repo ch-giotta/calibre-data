@@ -18,7 +18,19 @@ name = "7.5x54.5 mm Swiss (GP 90/23)"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["gp90/23", "gp 90/23", "gp1890/23", "gp 1890/23", "7.5 mm gp 90/23", "patrone 90/23", "scharfe patrone 90/23", "gewehrpatrone 90/23", "7.5x54.5"]
+aliases = [
+  "gp90/23",
+  "gp 90/23",
+  "gp1890/23",
+  "gp 1890/23",
+  "7.5 mm gp 90/23",
+  "patrone 90/23",
+  "scharfe patrone 90/23",
+  "gewehrpatrone 90/23",
+  "7.5x54.5",
+  "7.5x54 swiss m. 1923",
+  "7.5 mm 90/23",
+]
 display_aliases = ["GP 90/23"]
 
 origin = "CH"

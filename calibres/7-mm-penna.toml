@@ -1,0 +1,53 @@
+# Measurements from the C.I.P. sheet «7 Penna» (maximum cartridge); the atlas prints its rim, base,
+# mouth, case length and bullet.
+# L. Penna's round for a self-loading pistol (atlas p. 149).
+name = "7 mm Penna"
+guns = ["handgun"]
+kind = "rimless"
+# Nose: atlas photo, p. 149.
+profile = "round"
+aliases = ["7x23 penna", "7 penna"]
+
+origin = "IT"
+origin_sources = [
+  "book:krcma p. 149",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page6.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 7.95
+base = 7.95
+neck = 7.9
+case_length = 23.0
+overall_length = 34.5
+bullet = 7.04
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page6.pdf",
+  "book:krcma p. 149",
+]
+
+[introduced]
+year = 2004
+sources = ["book:krcma p. 149"]
+
+[primer]
+# Not checked.
+size = "small-pistol"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.2
+ramp_top = 2.92
+groove_diameter = 6.8
+ramp_angle = 45.0
+groove_width = 1.15
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page6.pdf"]
+
+[bullet]
+# The atlas names bullets of 3 and 4.5 g and pictures the 4.5 g brass one; filed as jacketed (not
+# lead, no separate jacket).
+type = "jacketed"
+sources = ["book:krcma p. 149"]

@@ -4,7 +4,7 @@ name = ".25-36 Marlin"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["25-36", "25-37"]
+aliases = ["25-36", "25-37", "25-35-117 marlin"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/25-36-marlin/"]
@@ -27,7 +27,11 @@ overall_length = 63.5
 bullet = 6.53
 # flat: the drawing gives the flat tip as Ø 4,00 (whole millimetres).
 flat = 4.0
-sources = ["book:cotw-18 p. 249", "https://municion.org/producto/25-36-marlin/"]
+sources = [
+  "book:cotw-18 p. 249",
+  "book:krcma p. 313",
+  "https://municion.org/producto/25-36-marlin/",
+]
 
 [introduced]
 year = 1895

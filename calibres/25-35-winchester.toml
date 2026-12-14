@@ -3,7 +3,7 @@ name = ".25-35 Winchester"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["25-35", "25-35wcf", "6.5x52r"]
+aliases = ["25-35", "25-35wcf", "6.5x52r", "25-35-117 winchester"]
 
 origin = "US"
 origin_sources = [

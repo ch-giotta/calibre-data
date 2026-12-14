@@ -4,7 +4,14 @@ name = ".45 HP"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["45 hp", "45 auto short", "45 automatic short", "45 acp short"]
+aliases = [
+  "45 hp",
+  "45 auto short",
+  "45 automatic short",
+  "45 acp short",
+  "45 hirtenberg",
+  "11.4x21.7 mm",
+]
 
 origin = "AT"
 origin_sources = [
@@ -20,7 +27,10 @@ neck = 12.01
 case_length = 21.8
 overall_length = 31.4
 bullet = 11.48
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page81.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page81.pdf",
+  "book:krcma p. 436",
+]
 
 [introduced]
 unknown = "Made for Italy and other countries that bar the military .45 ACP; COTW 18 p. 514 gives no year."

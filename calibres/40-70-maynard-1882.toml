@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/40-70-maynard-1882/).
 profile = "flat"
-aliases = ["40-70 maynard", "40-70 maynard 1882"]
+aliases = ["40-70 maynard", "40-70 maynard 1882", "40-70 maynard m.1882", "40-70-330 (340) maynard"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/40-70-maynard-1882/"]
@@ -24,7 +24,7 @@ bullet = 10.59
 # flat: the drawing gives the flat tip as Ø 4,00 (whole millimetres).
 flat = 4.0
 cite.flat = ["https://municion.org/producto/40-70-maynard-1882/"]
-sources = ["book:cotw-18 p. 251"]
+sources = ["book:cotw-18 p. 251", "book:krcma p. 406"]
 
 [introduced]
 # The year of the Maynard Model 1882 rifles it was made for.

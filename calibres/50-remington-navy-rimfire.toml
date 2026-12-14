@@ -6,7 +6,7 @@ name = ".50 Remington Navy Rimfire"
 guns = ["handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["50 remington navy rf", "50 remington navy rimfire"]
+aliases = ["50 remington navy rf", "50 remington navy rimfire", "50 remington pistol", "50 usa"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/50-remington-navy-m-1865-rf/"]

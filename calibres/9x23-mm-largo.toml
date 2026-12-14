@@ -5,7 +5,18 @@ name = "9x23 mm Largo"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["9largo", "bergmann-bayard", "9bayardlong", "9mmbayard"]
+aliases = [
+  "9largo",
+  "bergmann-bayard",
+  "9bayardlong",
+  "9mmbayard",
+  "9 mm bergmann-bayard",
+  "9 mm astra m.1921",
+  "9 mm bayard army pistol",
+  "9 mm bergmann 1910/1921",
+  "9 mm danish pistol cartridge",
+  "9 mm star semi-auto pistol",
+]
 
 # Bergmann and Schmeisser designed the 9x23 mm for the Bergmann-Bayard 1903 (Jane's Ammunition Handbook; the 1901
 # Bergmann Mars already shot it); Spain adopted it 1905 (pistols made by Pieper, Herstal), Denmark 1910. «Largo» is

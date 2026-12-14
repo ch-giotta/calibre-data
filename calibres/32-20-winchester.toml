@@ -7,7 +7,18 @@ guns = ["handgun", "rifle"]
 kind = "rimmed"
 profile = "flat"
 # The 32-20 Marlin (COTW 18 p. 200) was this round loaded for the Marlin 1894, with a lighter bullet.
-aliases = ["32-20", "32wcf", "32-20 marlin"]
+aliases = [
+  "32-20",
+  "32wcf",
+  "32-20 marlin",
+  "32 winchester c.f",
+  "32 marlin",
+  "32 c.l.m.r",
+  "32-20 hi power",
+  "32-20-100 marlin safety",
+  "8x33 winchester",
+  "32-20-100 winchester",
+]
 
 origin = "US"
 origin_sources = [
@@ -35,6 +46,7 @@ cite.flat = ["https://municion.org/producto/32-20-115-winchester-cf/"]
 sources = [
   "https://en.wikipedia.org/wiki/.32-20_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page81.pdf",
+  "book:krcma p. 358",
 ]
 
 [introduced]

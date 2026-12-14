@@ -3,7 +3,12 @@ name = ".318 Westley Richards"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["318wr", "318rne"]
+aliases = [
+  "318wr",
+  "318rne",
+  "318 rimless nitro express",
+  "318 westley richards accelerated express",
+]
 
 origin = "GB"
 origin_sources = [
@@ -15,9 +20,9 @@ origin_sources = [
 rare = true
 
 [mm]
-rim = 11.8
-base = 11.8
-shoulder = 11.1
+rim = 11.89
+base = 11.89
+shoulder = 11.23
 shoulder_at = 49.63
 neck_at = 51.87
 neck_base = 9.14
@@ -25,12 +30,13 @@ neck_base = 9.14
 shoulder_angle = 25
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page126.pdf"]
 neck = 9.1
-case_length = 60.1
-overall_length = 85.1
+case_length = 60.96
+overall_length = 89.66
 bullet = 8.4
 sources = [
   "https://en.wikipedia.org/wiki/.318_Westley_Richards",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page126.pdf",
+  "book:krcma p. 353",
 ]
 
 [introduced]

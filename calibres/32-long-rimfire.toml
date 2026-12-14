@@ -5,7 +5,13 @@ name = ".32 Long Rimfire"
 guns = ["handgun", "rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["32longrf", "32rflong"]
+aliases = [
+  "32longrf",
+  "32rflong",
+  "32 long for revolver",
+  "32 long for rifle",
+  "32-11-80 long rf",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/32-long-rf/"]

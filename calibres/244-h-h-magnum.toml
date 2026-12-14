@@ -3,7 +3,7 @@ name = ".244 H&H Magnum"
 guns = ["rifle"]
 kind = "belted"
 profile = "spitzer"
-aliases = ["244hh", "244h&h"]
+aliases = ["244hh", "244h&h", "244 holland & holland magnum", "244 belted rimless magnum"]
 
 origin = "GB"
 origin_sources = [
@@ -16,21 +16,22 @@ rare = true
 
 [mm]
 rim = 13.5
-base = 12.9
-shoulder = 11.3
+base = 13.03
+shoulder = 11.48
 shoulder_at = 59.18
 neck_at = 63.87
 neck_base = 7.11
 # C.I.P. 244 H&H Mag.
 shoulder_angle = 25
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page11.pdf"]
-neck = 6.7
-case_length = 71.0
-overall_length = 91.0
+neck = 7.11
+case_length = 70.87
+overall_length = 91.44
 bullet = 6.2
 sources = [
   "https://en.wikipedia.org/wiki/.244_H%26H_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page11.pdf",
+  "book:krcma p. 310",
 ]
 
 [introduced]

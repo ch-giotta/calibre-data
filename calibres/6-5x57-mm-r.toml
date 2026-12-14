@@ -6,7 +6,7 @@ kind = "rimmed"
 # Nose: pointed, unlike its rimless twin: no source gives the rimmed round's first nose, and the
 # dates found for it (ca. 1910) come after pointed bullets.
 profile = "spitzer"
-aliases = ["6.5x57r"]
+aliases = ["6.5x57r", "6.5x57 r mauser", "cartridge mod. 88/6.6 with rim"]
 
 origin = "DE"
 origin_sources = [
@@ -32,6 +32,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page15.pdf",
   "book:donnelly p. 774",
   "book:cotw-18 p. 651",
+  "book:krcma p. 141",
 ]
 
 [introduced]

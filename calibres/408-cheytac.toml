@@ -3,7 +3,7 @@ name = ".408 CheyTac"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["408cheytac", "408ct", "10.36x77"]
+aliases = ["408cheytac", "408ct", "10.36x77", "408 cheyenne-tactical"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 10.36
 sources = [
   "https://en.wikipedia.org/wiki/.408_Cheyenne_Tactical",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/408-chey-tac-en.pdf",
+  "book:krcma p. 414",
 ]
 
 [introduced]

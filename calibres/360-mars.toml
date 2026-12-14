@@ -4,7 +4,7 @@ name = ".360 Mars"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["360 mars", "9mm mars"]
+aliases = ["360 mars", "9mm mars", "360 mars automatic pistol"]
 
 origin = "GB"
 origin_sources = ["https://municion.org/producto/360-mars-gabbett-fairfax/"]

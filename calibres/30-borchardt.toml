@@ -4,7 +4,14 @@ name = ".30 Borchardt"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["30 borchardt", "7.65 borchardt", "7.65mm borchardt"]
+aliases = [
+  "30 borchardt",
+  "7.65 borchardt",
+  "7.65mm borchardt",
+  "7.65 mm borchardt m. 1893",
+  "7.65 mm borchardt m. 1894",
+  "7.8 mm borchardt semi-auto pistol",
+]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/765-mm-borchardt/"]

@@ -7,7 +7,14 @@ kind = "rimmed"
 profile = "flat"
 # Today: pointed, since the Balle D of 1898 (COTW 18 p. 553).
 profile_today = "spitzer"
-aliases = ["8lebel", "8x50rlebel"]
+aliases = [
+  "8lebel",
+  "8x50rlebel",
+  "8 mm mod. 1886",
+  "8 mm french",
+  "8 mm lebel (m/93 mod. 86)",
+  "cartridge s 304 (f)",
+]
 
 origin = "FR"
 origin_sources = [

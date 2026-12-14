@@ -5,7 +5,7 @@ guns = ["handgun"]
 kind = "rimless"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/451-detonics-magnum/).
 profile = "flat"
-aliases = ["451 detonics", "451 detonics magnum"]
+aliases = ["451 detonics", "451 detonics magnum", "451 magnum pistol", "11.4x24 mm"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/451-detonics-magnum/"]

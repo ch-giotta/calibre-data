@@ -3,7 +3,15 @@ name = ".22 Savage Hi-Power"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["22savage", "5.6x52r", "22hp"]
+aliases = [
+  "22savage",
+  "5.6x52r",
+  "22hp",
+  "22 high power",
+  "22 savage high-power",
+  "22 imp",
+  "22 savage hp",
+]
 
 origin = "US"
 origin_sources = [
@@ -31,6 +39,7 @@ bullet = 5.79
 sources = [
   "https://en.wikipedia.org/wiki/.22_Savage_Hi-Power",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page57.pdf",
+  "book:krcma p. 299",
 ]
 
 [introduced]

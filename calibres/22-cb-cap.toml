@@ -5,7 +5,7 @@ name = ".22 CB Cap"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["22 cb cap", "22cb", "cb cap"]
+aliases = ["22 cb cap", "22cb", "cb cap", "22 conical bullet cap", "22 extra short"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 721"]

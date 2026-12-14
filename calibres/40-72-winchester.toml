@@ -4,7 +4,7 @@ name = ".40-72 Winchester"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["40-72", "40-72 winchester"]
+aliases = ["40-72", "40-72 winchester", "40-72-330 winchester"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 442"]

@@ -3,7 +3,7 @@ name = ".35 S&W Auto"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["35s&w", "35auto"]
+aliases = ["35s&w", "35auto", "35 smith & wesson automatic"]
 
 origin = "US"
 origin_sources = [

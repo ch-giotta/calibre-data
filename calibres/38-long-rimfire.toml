@@ -5,7 +5,7 @@ name = ".38 Long Rimfire"
 guns = ["handgun", "rifle"]
 kind = "rimfire"
 profile = "round"
-aliases = ["38 long rf", "38 long rimfire"]
+aliases = ["38 long rf", "38 long rimfire", "eley's 380 long", "38-14-124 long", "38-18-130 long"]
 
 origin = "US"
 origin_sources = ["https://naboje.org/node/10530"]
@@ -22,9 +22,9 @@ bullet = 9.52
 sources = ["book:cotw-18 p. 670"]
 
 [introduced]
-# COTW: older than the end of the Civil War in 1865.
-year = 1865
-sources = ["book:cotw-18 p. 664"]
+# The atlas: made probably from 1860 (COTW: older than the end of the Civil War in 1865).
+year = 1860
+sources = ["book:krcma p. 89", "book:cotw-18 p. 664"]
 
 [case_head]
 # naboje.org drawing: rim thickness 1.30, rim 11.07, head 9.58, case 22.25.

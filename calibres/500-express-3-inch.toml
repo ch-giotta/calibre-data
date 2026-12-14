@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["500 express", "500 bpe"]
+aliases = ["500 express", "500 bpe", "500-136-340 boxer", "500 bpe 3", "500 boxer 3"]
 display_aliases = [".500 Express Nitro-for-Black"]
 
 origin = "GB"

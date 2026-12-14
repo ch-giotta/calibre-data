@@ -4,7 +4,15 @@ guns = ["rifle"]
 kind = "rimless"
 profile = "round"
 # COTW 18 p. 650 lists it as the 12.5x70 mm Schüler; its table row (p. 652) gives this case but for the length.
-aliases = ["500jeffery", "12.7x70", "12.5x70", "12.5x70 schuler"]
+aliases = [
+  "500jeffery",
+  "12.7x70",
+  "12.5x70",
+  "12.5x70 schuler",
+  "12.7x70 schüller",
+  "12.7x70/500 schüller",
+  "50 jeffery rimless",
+]
 
 # W. J. Jeffery, London, sold and named it and British hunters shot it (Kynoch); August Schüler, Suhl, made it first as the 12.7x70 Schüler in the 1920s: DE
 origin = "GB"
@@ -25,13 +33,14 @@ neck_base = 13.67
 # C.I.P. 500 Jeffery
 shoulder_angle = 12.6
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf"]
-neck = 13.7
-case_length = 70.0
-overall_length = 88.0
+neck = 13.61
+case_length = 69.85
+overall_length = 88.09
 bullet = 13.0
 sources = [
   "https://en.wikipedia.org/wiki/.500_Jeffery",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page153.pdf",
+  "book:krcma p. 483",
 ]
 
 [introduced]

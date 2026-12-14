@@ -4,7 +4,17 @@ guns = ["handgun", "rifle"]
 kind = "rimmed"
 # Nose: round, the 246-grain lead bullet of the first loads (COTW 18 pp. 504-505, photo and load table).
 profile = "round"
-aliases = ["44spl", "44special", "44s&wspecial", "44 s&w spl"]
+aliases = [
+  "44spl",
+  "44special",
+  "44s&wspecial",
+  "44 s&w spl",
+  "44 smith & wesson special",
+  "s&w cal. 44 special",
+  "44 new century model",
+  "44-27-245 special",
+  "11.9x29r",
+]
 
 origin = "US"
 origin_sources = [
@@ -23,6 +33,7 @@ bullet = 10.98
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page74.pdf",
   "book:cotw-18 p. 528",
+  "book:krcma p. 428",
 ]
 
 [introduced]

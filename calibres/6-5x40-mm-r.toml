@@ -4,7 +4,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/65-x-40-r-g-tesching/).
 profile = "flat"
-aliases = ["6.5x40r"]
+aliases = ["6.5x40r", "6.5x40 r g tesching", "6.5x40 r sauer", "6.5x40 g", "6.5x40 roth"]
 
 origin = "DE"
 origin_sources = []

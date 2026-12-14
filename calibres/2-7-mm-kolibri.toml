@@ -4,7 +4,14 @@ name = "2.7 mm Kolibri"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["2.7kolibri", "2.7 kolibri", "2.7mm kolibri auto"]
+aliases = [
+  "2.7kolibri",
+  "2.7 kolibri",
+  "2.7mm kolibri auto",
+  "2 mm kolibri",
+  "2.7 auto pistol",
+  "2.7 mm kolibri selbstladepistole",
+]
 
 origin = "AH"
 origin_sources = []
@@ -18,7 +25,7 @@ neck = 3.53
 case_length = 9.4
 overall_length = 10.92
 bullet = 2.72
-sources = ["book:cotw-18 p. 527"]
+sources = ["book:cotw-18 p. 527", "book:krcma p. 104"]
 
 [introduced]
 year = 1914

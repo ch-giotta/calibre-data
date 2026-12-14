@@ -4,7 +4,7 @@ name = "7 mm Nambu"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["7nambu", "7 nambu", "baby nambu"]
+aliases = ["7nambu", "7 nambu", "baby nambu", "7 mm nambu japanese", "7 mm nambu auto pistol"]
 
 origin = "JP"
 origin_sources = ["book:ammo-encyclopedia-2 p. 648"]
@@ -25,7 +25,7 @@ neck = 7.52
 case_length = 19.81
 overall_length = 26.92
 bullet = 7.11
-sources = ["book:cotw-18 p. 527", "https://municion.org/producto/7-mm-nambu/"]
+sources = ["book:cotw-18 p. 527", "book:krcma p. 149", "https://municion.org/producto/7-mm-nambu/"]
 
 [introduced]
 year = 1920

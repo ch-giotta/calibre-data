@@ -5,7 +5,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/32-35-maynard-1882/).
 profile = "flat"
-aliases = ["32-35", "32-35 stevens", "32-35 maynard"]
+aliases = ["32-35", "32-35 stevens", "32-35 maynard", "32-35-150 stevens everlasting"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/32-35-maynard-1882/"]

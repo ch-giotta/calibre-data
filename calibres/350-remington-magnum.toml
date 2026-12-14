@@ -30,6 +30,7 @@ bullet = 9.1
 sources = [
   "https://en.wikipedia.org/wiki/.350_Remington_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page25.pdf",
+  "book:krcma p. 374",
 ]
 
 [introduced]

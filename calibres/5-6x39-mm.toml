@@ -1,0 +1,67 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Soviet sporting round on the 7.62x39 mm case (atlas p. 114); the .22 PPC-USA and 6 mm PPC grew
+# from it (atlas pp. 114–115).
+name = "5.6x39 mm"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 114.
+profile = "round"
+aliases = [
+  "220 russian",
+  "5.6x39 russian",
+  "5.6x39 bljum",
+  "5.6 mm russian",
+  "5.6 mm hunting",
+  "5.6 mm sporting",
+  "5.6 mm vostok",
+]
+display_aliases = [".220 Russian"]
+
+# The C.I.P. sheet names RU, today's Russia; the atlas has it developed in the USSR.
+origin = "SU"
+origin_sources = ["book:krcma p. 114"]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 11.35
+base = 11.35
+shoulder = 10.2
+shoulder_at = 27.0
+neck_at = 32.2
+neck_base = 6.29
+# Half the cone angle alpha on the C.I.P. sheet (41°12'31").
+shoulder_angle = 20.6
+neck = 6.29
+case_length = 38.7
+overall_length = 48.7
+bullet = 5.67
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page3.pdf",
+  "book:krcma p. 114",
+]
+
+[introduced]
+# The atlas: developed in 1955; no year of a first factory load was found, so this one is kept.
+year = 1955
+sources = ["book:krcma p. 114"]
+
+[primer]
+# Not checked.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.5
+ramp_top = 3.2
+groove_diameter = 9.56
+ramp_angle = 52.0
+groove_width = 1.0
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page3.pdf"]
+
+[bullet]
+# The atlas names full metal jacket and soft point bullets for its sporting load.
+type = "jacketed"
+sources = ["book:krcma p. 114"]

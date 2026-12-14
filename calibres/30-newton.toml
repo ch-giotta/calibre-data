@@ -25,7 +25,7 @@ neck = 8.64
 case_length = 64.01
 overall_length = 85.09
 bullet = 7.82
-sources = ["book:cotw-18 p. 250", "https://municion.org/producto/30-newton/"]
+sources = ["book:cotw-18 p. 250", "book:krcma p. 333", "https://municion.org/producto/30-newton/"]
 
 [introduced]
 year = 1913

@@ -4,7 +4,7 @@ name = "7x61 mm Sharpe & Hart"
 guns = ["rifle"]
 kind = "belted"
 profile = "spitzer"
-aliases = ["7x61", "7x61sh", "7x61super"]
+aliases = ["7x61", "7x61sh", "7x61super", "7x61 sharp & hart super", "7x61 s&h", "7x61 super norma"]
 
 origin = "US"
 origin_sources = [
@@ -27,7 +27,10 @@ neck = 8.06
 case_length = 61.0
 overall_length = 83.0
 bullet = 7.2
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page2.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page2.pdf",
+  "book:krcma p. 161",
+]
 
 [introduced]
 # developed on a 1953 trip

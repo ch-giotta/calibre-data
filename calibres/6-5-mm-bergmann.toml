@@ -4,7 +4,15 @@ name = "6.5 mm Bergmann"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["6.5bergmann", "6.5 bergmann"]
+aliases = [
+  "6.5bergmann",
+  "6.5 bergmann",
+  "6.5 mm bergmann no. 3 mod. 1896",
+  "6.7x21.5 for bergmann",
+  "256 (6.5 mm) bergmann patent",
+  "6.5 mm bergmann no.3 auto pistol",
+  "6.5 mm no. 3 bergmann",
+]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/65-mm-bergmann-n3-1894-grooveless/"]

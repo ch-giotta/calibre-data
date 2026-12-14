@@ -3,7 +3,7 @@ name = "5.6x61 mm Vom Hofe Super Express"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["5.6x61", "5.6x61se"]
+aliases = ["5.6x61", "5.6x61se", "5.6x61 super express vom hofe", "5.6x61 se v.h.", "5.6 mm se v.h"]
 
 origin = "DE"
 origin_sources = [
@@ -26,7 +26,7 @@ neck = 6.68
 case_length = 61.0
 overall_length = 80.0
 bullet = 5.79
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page6.pdf"]
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page6.pdf", "book:krcma p. 117"]
 
 [introduced]
 year = 1937

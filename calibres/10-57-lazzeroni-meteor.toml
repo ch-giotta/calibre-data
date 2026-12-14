@@ -4,7 +4,7 @@ name = "10.57 Lazzeroni Meteor"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["10.57 meteor", "10.57mm meteor", "lazzeroni meteor"]
+aliases = ["10.57 meteor", "10.57mm meteor", "lazzeroni meteor", "416 meteor"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/1057-mm-lazzeroni-meteor/"]
@@ -26,7 +26,11 @@ overall_length = 91.95
 bullet = 10.57
 # shoulder_at from the drawing 11-071-BGC-020: SL 59.00 on a case of CL 70.91, taken from the
 # mouth (case_length - (CL - SL)).
-sources = ["book:cotw-18 p. 453", "https://municion.org/producto/1057-mm-lazzeroni-meteor/"]
+sources = [
+  "book:cotw-18 p. 453",
+  "book:krcma p. 251",
+  "https://municion.org/producto/1057-mm-lazzeroni-meteor/",
+]
 
 [introduced]
 year = 1997

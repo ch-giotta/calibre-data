@@ -1,0 +1,61 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Michael Uekötter's round on the .338 Lapua Magnum case, itself from the .416 Rigby (Wikipedia;
+# atlas p. 170).
+name = "7.62 mm UKM"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 170.
+profile = "spitzer"
+aliases = ["7.62 ukm", "ukm"]
+
+origin = "DE"
+origin_sources = [
+  "https://en.wikipedia.org/wiki/7.62mm_UKM",
+  "book:krcma p. 170",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page49.pdf",
+]
+# Never in regular production: a small batch for its C.I.P. registration (Wikipedia).
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 14.93
+base = 14.91
+shoulder = 14.08
+shoulder_at = 41.57
+neck_at = 48.96
+neck_base = 8.68
+# Half the cone angle alpha on the C.I.P. sheet (40°08'26").
+shoulder_angle = 20.1
+neck = 8.68
+case_length = 57.0
+overall_length = 79.0
+bullet = 7.85
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page49.pdf",
+  "book:krcma p. 170",
+]
+
+[introduced]
+# Wikipedia: designed in 2002, made in a small batch for C.I.P.
+year = 2002
+sources = ["https://en.wikipedia.org/wiki/7.62mm_UKM"]
+
+[primer]
+size = "large-rifle"
+sources = ["https://en.wikipedia.org/wiki/7.62mm_UKM"]
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.52
+ramp_top = 3.12
+groove_diameter = 13.24
+ramp_angle = 50.0
+groove_width = 0.9
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page49.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

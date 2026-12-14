@@ -3,7 +3,19 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: round, as the specimen drawing shows it (https://municion.org/producto/45-70-government/).
 profile = "round"
-aliases = ["45-70", "4570", "45-70 govt"]
+aliases = [
+  "45-70",
+  "4570",
+  "45-70 govt",
+  "45 springfield",
+  "45 trapdoor",
+  "45-70-405 winchester and marlin",
+  "45 us army m. 73",
+  "45 us government",
+  "45-70-500 springfield",
+  "45 us militärgewehr",
+  "45-70 usa",
+]
 
 origin = "US"
 origin_sources = [
@@ -19,7 +31,10 @@ neck = 12.19
 case_length = 53.47
 overall_length = 64.77
 bullet = 11.63
-sources = ["https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=168"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=168",
+  "book:krcma p. 443",
+]
 
 [introduced]
 year = 1873

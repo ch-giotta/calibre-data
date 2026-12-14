@@ -34,7 +34,11 @@ flat = 3.0
 # mouth (case_length - (CL - SL)). The specimen's cone, drawn between the book's diameters, leaves a neck 1.40 mm
 # shorter than the specimen's (NL 7.30), inside the 1.5 mm the rule allows. Donnelly starts the shoulder 1.2 mm
 # later (J 1.275 in.).
-sources = ["book:cotw-18 p. 250", "https://municion.org/producto/32-30-125-remington-hepburn/"]
+sources = [
+  "book:cotw-18 p. 250",
+  "book:krcma p. 358",
+  "https://municion.org/producto/32-30-125-remington-hepburn/",
+]
 
 [introduced]
 # COTW: first made in November 1884.

@@ -11,7 +11,7 @@ from cartridges import load, slug, DataError, sources  # noqa: E402
 LR = "calibres/22-lr.toml"
 LR_MM = ('sources = [\n  "https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=22",\n'
          '  "book:janes-ammo-2002 p. 681",\n  "book:cotw-18 p. 670",\n'
-         '  "book:tm-43-0001-27 p. 3-5",\n]')  # the sources of .22 LR's [mm]
+         '  "book:tm-43-0001-27 p. 3-5",\n  "book:krcma p. 80",\n]')  # the sources of .22 LR's [mm]
 WIN = "calibres/308-winchester.toml"
 KEY = {app: key for key, app in cartridges.CATEGORIES.items()}  # "Langwaffe": "rifle"
 LOOK = "lookalikes.toml"
@@ -260,7 +260,7 @@ class LoadTests(unittest.TestCase):
         self.assertGreater(sum(1 for n in names if sources(n, "mm")), len(names) / 2)
         self.assertEqual(sources(".350 Rigby Magnum", "mm"),  # the page of most values first
                          ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page138.pdf",
-                          "book:cotw-18 p. 608", "book:donnelly p. 429"])
+                          "book:cotw-18 p. 608", "book:donnelly p. 429", "book:krcma p. 374"])
 
     def test_the_template_is_the_308_winchester_file_with_explanations(self):
         with open(os.path.join(ROOT, "docs", "template.toml"), "rb") as f:
@@ -359,6 +359,7 @@ class CheckTests(unittest.TestCase):
             "25x205 mm SR", "25x218 mm SR", "28x199 mm SR", "37x101 mm SR", "37x223 mm SR", "37x232 mm SR",
             "37x252 mm SR", "40x53 mm SR", "45x386 mm SR", "57x348 mm SR"})
         with Copy() as c:
+            c.edit(WIN, "rim = 12.01", "rim = 11.9")  # no wider than its base
             c.edit(WIN, 'kind = "rimless"', 'kind = "semi-rimmed"')
             self.assertProblem(c, WIN, r"semi-rimmed case has a rim wider than its base", line=c.line_of(WIN, "rim ="))
             # and the other way round: a rim that wide is not a rimless case's
@@ -367,7 +368,7 @@ class CheckTests(unittest.TestCase):
             self.assertProblem(c, swift, r"rimless case has a rim at most 0\.3 mm wider than its base",
                                line=c.line_of(swift, "rim ="))
         with Copy() as c:  # exactly 0.3 mm is still rimless, whatever binary floats make of 4.1 + 0.3
-            c.edit(WIN, "rim = 11.9", "rim = 4.4")
+            c.edit(WIN, "rim = 12.01", "rim = 4.4")
             c.edit(WIN, "base = 11.9", "base = 4.1")
             self.assertFalse([p for p in c.problems() if "rimless case" in p[2]])
 
@@ -458,7 +459,7 @@ class CheckTests(unittest.TestCase):
             c.edit(short, "belt = 15.33", "belt = 14.78")                 # no wider than its body
             c.edit(wide, "belt = 15.33", "belt = 18.33")                  # a slip of the pen: a fifth wider than the body
             c.edit(win_mag, "rim = 13.51\n", "rim = 13.51\nbelt = 13.2\n")  # narrower than its rim
-            c.edit(WIN, "rim = 11.9\n", "rim = 11.9\nbelt = 12.5\n")       # a rimless case
+            c.edit(WIN, "rim = 12.01\n", "rim = 12.01\nbelt = 12.5\n")     # a rimless case
             c.edit(hh, "rim = 13.5\n", "rim = 13.5\nbelt = 13.56\n")       # stays valid: R3 on its sheet, 0.05 over R1
             c.edit(cannon, "rim = 33.38\n", "")                           # stays valid: a cannon round without its rim
             self.assertEqual(sorted((p[0], p[1], p[2].split(":")[0]) for p in c.problems()), sorted([
@@ -530,7 +531,8 @@ class CheckTests(unittest.TestCase):
 
     def test_aliases_that_are_not_a_list(self):
         with Copy() as c:
-            c.edit(LR, 'aliases = ["22lr", "22", "kk", "22l.r."]', "aliases = 5")
+            c.edit(LR, 'aliases = ["22lr", "22", "kk", "22l.r.", "22 lang für büchsen", "22-5-40 long rifle rf"]',
+                   "aliases = 5")
             self.assertOnlyProblems(c, LR, r"aliases must be a list")
 
     def test_an_alias_is_never_the_name_of_another_calibre(self):
@@ -555,7 +557,7 @@ class CheckTests(unittest.TestCase):
             self.assertEqual(load(c.dir)["SOURCES"][(".22 LR", "mm")], ["book:cotw-18 p. 670", "https://saami.org/"])
         self.assertEqual(sources(".22 LR", "mm"), [
             "https://saami.org/wp-content/uploads/2026/05/SAAMI-Z299.1-R2026-Rimfire-FINAL-Approved-2026-05-08.pdf#page=22",
-            "book:janes-ammo-2002 p. 681", "book:cotw-18 p. 670", "book:tm-43-0001-27 p. 3-5"])
+            "book:janes-ammo-2002 p. 681", "book:cotw-18 p. 670", "book:tm-43-0001-27 p. 3-5", "book:krcma p. 80"])
         self.assertEqual(cartridges.BOOKS["cotw-18"]["isbn"], "978-1-959265-46-7")
 
     def test_a_manual_numbered_by_chapter_has_pages_like_14_13(self):
@@ -771,7 +773,7 @@ class CheckTests(unittest.TestCase):
             c.write(rel, c.read(rel) + '\n[primer]\nsize = "large-rifle"\nsources = []\n')
             self.assertOnlyProblems(c, rel, r"a cannon round has no \[primer\]")
         with Copy() as c:
-            c.write(LOOK, c.read(LOOK) + '\n[[group]]\nname = "x"\ndiffer_by = ["bore"]\ncalibres = [".50 BMG", "20x138 mm B"]\n')
+            c.write(LOOK, c.read(LOOK) + '\n[[group]]\nname = "x"\ndiffer_by = ["bore"]\ncalibres = ["12.7x108 mm", "20x138 mm B"]\n')
             self.assertOnlyProblems(c, LOOK, r"'20x138 mm B' is a cannon calibre, which the apps do not show yet")
         with Copy() as c:  # a group of cannon rounds only is fine: it stays out of the apps' groups
             c.write(LOOK, c.read(LOOK) + '\n[[group]]\nname = "20 mm"\ndiffer_by = ["gun"]\n'
@@ -862,18 +864,21 @@ class CheckTests(unittest.TestCase):
 
     def test_shoulder_angle_in_mm(self):
         cite = 'cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf"]'
-        mm_sources = '"book:cotw-18 p. 176",\n  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf",'
+        mm_sources = ('"book:cotw-18 p. 176",\n  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf",\n'
+                      '  "book:krcma p. 350",')
         for old, new, problem in [
                 (cite, "", None),  # the [mm] sources then cover the angle
                 (cite + "\n", "", None),
                 (cite, 'cite.shoulder_angle = ["book:cotw-18 p. 176", '
-                       '"https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf"]', r"repeats the \[mm\] sources"),
+                       '"https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf", "book:krcma p. 350"]',
+                 r"repeats the \[mm\] sources"),
                 (cite, 'cite.neck_angle = ["https://example.org/a"]', r"cite.neck_angle names no measurement"),
                 (cite, 'cite.sources = ["https://example.org/a"]', r"cite.sources names no measurement"),
                 (cite, 'cite.shoulder_angle = []', r"\[mm\] cite.shoulder_angle needs at least one source"),
                 (cite, 'cite.shoulder_angle = ["book:cotw-18 p. 176", "book:cotw-18 p. 176"]', r"cite.shoulder_angle lists a source twice"),
-                (cite, 'cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf", '
-                       '"book:cotw-18 p. 176"]', r"repeats the \[mm\] sources"),  # in another order
+                (cite, 'cite.shoulder_angle = ["book:krcma p. 350", '
+                       '"https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page125.pdf", "book:cotw-18 p. 176"]',
+                 r"repeats the \[mm\] sources"),  # in another order
                 (cite, 'cite.neck = ["https://example.org/a"]', None),  # any measurement may name its own
                 (cite, 'unsourced = 5', r"\[mm\] unsourced lists the measurements"),  # reported, no crash
                 (cite, 'cite.shoulder_angle = ["example.org"]', r"is not a https:// web address"),
@@ -970,7 +975,7 @@ class CheckTests(unittest.TestCase):
 
     # Calibres whose [mm] shoulder is not the sheet's P2, so the shoulder drawn at the sheet's angle ends short of
     # the sheet's L2. Their shoulders come from other pages; fix them to P2 and empty this.
-    SHOULDER_NOT_P2 = {".22 Remington Jet", ".35 Remington", ".35 Winchester", ".400/350 Nitro Express", ".45-75 Winchester", "8x56 mm R Mannlicher", ".500/465 Nitro Express"}
+    SHOULDER_NOT_P2 = {".35 Remington"}
 
     def test_neck_start_agrees_with_the_shoulder_angle(self):
         # Where the angle and the measurements come from the same sheet, the shoulder run in from shoulder_at at that
@@ -1130,18 +1135,23 @@ class CheckTests(unittest.TestCase):
 
     def test_today_differs_from_the_original(self):
         gp11, makarov = "calibres/7-5x55-mm-swiss-gp-11.toml", "calibres/9x18-mm-makarov.toml"
+        GP1890 = "calibres/7-5x53-5-mm-swiss-patrone-modell-1890.toml"  # paper-patched: no jacket, then or now
         today = '\n\n[today]\n# A note.\n{}\nsources = ["https://example.org"]\n'
         with Copy() as c:
             c.edit(gp11, 'jacket = "copper"', 'jacket = "cupronickel"')
             c.edit(makarov, 'case = "steel"', 'case = "brass"')
             c.write(WIN, c.read(WIN) + today.format('case = "aluminium"'))
-            c.write(LR, c.read(LR) + today.format('jacket = "copper"'))
+            c.write(GP1890, c.read(GP1890) + today.format('jacket = "copper"'))
+            c.write(LR, c.read(LR) + today.format('jacket = "copper"'))  # a lead bullet may be jacketed today
+            c.write("calibres/50-rundkugel-490.toml", c.read("calibres/50-rundkugel-490.toml") + today.format('jacket = "copper"'))
             c.write("calibres/9x19-mm.toml", c.read("calibres/9x19-mm.toml") + today.format('jacket = "gold"'))
             c.write("calibres/45-acp.toml", c.read("calibres/45-acp.toml") + today.format(""))
             self.assertProblem(c, gp11, r"\[today\] jacket is the original one")
             self.assertProblem(c, makarov, r"\[today\] case is the original one")
             self.assertProblem(c, WIN, r"\[today\] case is one of the \[current_cases\] materials")
-            self.assertProblem(c, LR, r"only a bullet with a jacket .* has a \[today\] jacket")
+            self.assertProblem(c, GP1890, r"only a bullet with a jacket .* or a lead bullet has a \[today\] jacket")
+            self.assertFalse([p for p in c.problems() if p[0] == LR and "[today] jacket" in p[2]])
+            self.assertProblem(c, "calibres/50-rundkugel-490.toml", r"only a bullet with a jacket .* has a \[today\] jacket")  # a ball
             self.assertProblem(c, "calibres/9x19-mm.toml", r"\[today\] jacket 'gold' is not one of copper, cupronickel, steel")
             self.assertProblem(c, "calibres/45-acp.toml", r"\[today\] names the jacket or the case")
         with Copy() as c:  # no note above the key; no metal case

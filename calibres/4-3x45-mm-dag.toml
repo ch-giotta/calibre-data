@@ -4,7 +4,7 @@ name = "4.3x45 mm DAG"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["4.3x45", "4.3 dag"]
+aliases = ["4.3x45", "4.3 dag", "4.3x45 dnag"]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/43-x-45-german-xpl-dag/"]

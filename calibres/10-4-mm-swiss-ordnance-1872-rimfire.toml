@@ -6,7 +6,7 @@ guns = ["handgun"]
 black_powder = true
 kind = "rimfire"
 profile = "round"
-aliases = ["10.4rf", "revolver72", "10.4x18", "10.4mmrf"]
+aliases = ["10.4rf", "revolver72", "10.4x18", "10.4mmrf", "10.4 mm swiss revolver m. 1872"]
 
 origin = "CH"
 origin_sources = ["https://municion.org/producto/104-mm-swiss-rf-m-1872/"]

@@ -3,7 +3,7 @@ name = ".450 Adams"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["450adams", "450revolver"]
+aliases = ["450adams", "450revolver", "450 adams mk i", "450 adams revolver mk i"]
 
 origin = "GB"
 origin_sources = [

@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["297/250", "297/250 rook"]
+aliases = ["297/250", "297/250 rook", "297/250 rook rifle", "257-7-56 rook"]
 
 origin = "GB"
 origin_sources = []

@@ -28,6 +28,7 @@ bullet = 7.2
 sources = [
   "https://en.wikipedia.org/wiki/7mm_Weatherby_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page5.pdf",
+  "book:krcma p. 153",
 ]
 
 [introduced]

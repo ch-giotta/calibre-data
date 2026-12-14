@@ -4,7 +4,16 @@ name = ".44 Merwin & Hulbert"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["44 merwin & hulbert", "44 merwin hulbert", "44 m&h"]
+aliases = [
+  "44 merwin & hulbert",
+  "44 merwin hulbert",
+  "44 m&h",
+  "44 merwin-hulbert & co",
+  "42 merwin hulbert",
+  "44 m.h. & co.",
+  "44-23-352 merwin hulbert",
+  "42-23-352 merwin hulbert",
+]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 668"]

@@ -3,7 +3,7 @@ name = "8x56 mm Mannlicher-Schönauer"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["8x56ms", "8x56 mannlicher"]
+aliases = ["8x56ms", "8x56 mannlicher", "8.2x56 mannlicher schönauer", "8.2x56 m.-sch."]
 display_aliases = ["8x56 mm M.-Sch."]
 
 origin = "AH"
@@ -24,7 +24,10 @@ neck = 8.9
 case_length = 56.4
 overall_length = 77.8
 bullet = 8.25
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page55.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page55.pdf",
+  "book:krcma p. 197",
+]
 
 [introduced]
 year = 1908

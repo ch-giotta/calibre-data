@@ -3,7 +3,7 @@ name = ".338 Ruger Compact Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["338rcm"]
+aliases = ["338rcm", "338 rcm"]
 
 origin = "US"
 origin_sources = [

@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["9.5x47r"]
+aliases = ["9.5x47r", "9.6x47 r mb target", "9.6x47 r kessler-lindener"]
 
 origin = "DE"
 origin_sources = []

@@ -29,7 +29,10 @@ neck = 7.57
 case_length = 65.0
 overall_length = 85.0
 bullet = 6.7
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page29.pdf",
+  "book:krcma p. 143",
+]
 
 [introduced]
 # Year of production on the product page.

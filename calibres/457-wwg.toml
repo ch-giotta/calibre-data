@@ -5,7 +5,7 @@ name = ".457 WWG"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["457 wwg", "457 wild west guns"]
+aliases = ["457 wwg", "457 wild west guns", "457 magnum"]
 
 origin = "US"
 origin_sources = []

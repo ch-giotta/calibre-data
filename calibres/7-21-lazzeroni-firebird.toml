@@ -4,7 +4,7 @@ name = "7.21 Lazzeroni Firebird"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.21 firebird", "7.21mm firebird", "lazzeroni firebird"]
+aliases = ["7.21 firebird", "7.21mm firebird", "lazzeroni firebird", "284 firebird"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/721-mm-lazzeroni-firebird/"]
@@ -28,6 +28,7 @@ bullet = 7.24
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page44.pdf",
   "book:cotw-18 p. 452",
+  "book:krcma p. 163",
 ]
 
 [introduced]

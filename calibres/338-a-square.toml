@@ -33,6 +33,7 @@ nose = 15.7
 sources = [
   "book:cotw-18 p. 452",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page29.pdf",
+  "book:krcma p. 367",
   "https://municion.org/producto/338-a-square-belted/",
 ]
 

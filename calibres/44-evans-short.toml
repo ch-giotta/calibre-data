@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["44 evans short"]
+aliases = ["44 evans short", "44-28-220 evans short"]
 
 origin = "US"
 origin_sources = ["book:ammo-encyclopedia-2 p. 450"]

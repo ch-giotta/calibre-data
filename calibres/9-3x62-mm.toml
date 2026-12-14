@@ -2,7 +2,14 @@ name = "9.3x62 mm"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["9.3x62", "9,3x62"]
+aliases = [
+  "9.3x62",
+  "9,3x62",
+  "cal. 9.3/62 mm 474 c",
+  "9.3 mauser 366",
+  "9.3x62 mauser",
+  "express cartridge 9.3/62",
+]
 
 origin = "DE"
 origin_sources = [
@@ -31,6 +38,7 @@ sources = [
   "book:cotw-18 p. 176",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page69.pdf",
   "book:hornady-10 p. 700",
+  "book:krcma p. 230",
 ]
 
 [introduced]

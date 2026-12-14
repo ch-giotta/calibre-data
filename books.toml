@@ -206,3 +206,10 @@ publisher = "Armory Publications"
 place = "Tacoma, Washington"
 year = 1982
 isbn = "0-9604982-9-X"
+
+[krcma]
+title = "Atlas nábojů do ručních palných zbraní / Book of Small Arms Cartridges"
+authors = "Vít Krčma, Jindřich Hýkel, Pavel Neshyba"
+publisher = "Naše vojsko"
+year = 2016
+isbn = "978-80-206-1628-9"

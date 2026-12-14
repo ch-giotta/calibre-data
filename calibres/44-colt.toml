@@ -4,7 +4,15 @@ guns = ["handgun"]
 kind = "rimmed"
 # Nose: round, the heeled lead bullet (photos, COTW 18 p. 508).
 profile = "round"
-aliases = ["44colt"]
+aliases = [
+  "44colt",
+  "44 army pistol for colt breech loading revolver",
+  "44 colt army revolver",
+  "44 colt-old line revolver",
+  "44 colt & remington army revolver",
+  "44-30-225 colt & remington",
+  "44 colt old model",
+]
 
 origin = "US"
 origin_sources = [
@@ -24,7 +32,10 @@ neck = 11.55
 case_length = 27.94
 overall_length = 38.1
 bullet = 11.25
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page70.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page70.pdf",
+  "book:krcma p. 428",
+]
 
 [introduced]
 year = 1871

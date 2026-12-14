@@ -28,6 +28,7 @@ bullet = 4.4
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page27.pdf",
   "book:cotw-18 p. 670",
+  "book:krcma p. 76",
 ]
 
 [introduced]

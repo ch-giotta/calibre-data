@@ -3,7 +3,15 @@ name = ".500 Nitro Express"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["500ne"]
+aliases = [
+  "500ne",
+  "500 nitro express 3",
+  "british-500-3",
+  "12.7x76r",
+  "500 n.e. 3",
+  "76/12.9",
+  "500 nitro 3",
+]
 
 origin = "GB"
 origin_sources = [
@@ -22,7 +30,10 @@ neck = 13.51
 case_length = 76.2
 overall_length = 95.25
 bullet = 12.95
-sources = ["https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=174"]
+sources = [
+  "https://saami.org/wp-content/uploads/2026/10/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-10-21.pdf#page=174",
+  "book:krcma p. 484",
+]
 
 [introduced]
 year = 1890

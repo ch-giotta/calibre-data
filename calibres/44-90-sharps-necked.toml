@@ -7,7 +7,16 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/44-90-520-sharps-2-5-8/).
 profile = "flat"
-aliases = ["44-90 sharps", "44-100 sharps", "44-105 sharps", "44-2 5/8 sharps"]
+aliases = [
+  "44-90 sharps",
+  "44-100 sharps",
+  "44-105 sharps",
+  "44-2 5/8 sharps",
+  "44-90 sharps (necked)",
+  "44-90-2 5/8",
+  "44-100-550 sharps",
+  "44-105-520 sharps & remington",
+]
 
 origin = "US"
 origin_sources = []
@@ -28,7 +37,11 @@ overall_length = 83.82
 bullet = 11.33
 # flat: the drawing gives the flat tip as Ø 5,00 (whole millimetres).
 flat = 5.0
-sources = ["book:cotw-18 p. 251", "https://municion.org/producto/44-90-520-sharps-2-5-8/"]
+sources = [
+  "book:cotw-18 p. 251",
+  "book:krcma p. 433",
+  "https://municion.org/producto/44-90-520-sharps-2-5-8/",
+]
 
 [introduced]
 # COTW: advertised as early as June 1873.

@@ -4,7 +4,15 @@ name = "8x51 mm Mauser"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["8x51mauser", "8x51 mauser k"]
+aliases = [
+  "8x51mauser",
+  "8x51 mauser k",
+  "8x51 (mauser k)",
+  "8x51 short",
+  "cal. 8 mm short",
+  "8x51 m. 88/k2",
+  "8x51 k",
+]
 
 origin = "DE"
 origin_sources = [
@@ -27,7 +35,10 @@ neck = 8.97
 case_length = 50.7
 overall_length = 68.0
 bullet = 8.07
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page54.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page54.pdf",
+  "book:krcma p. 195",
+]
 
 [introduced]
 year = 1888

@@ -6,7 +6,13 @@ guns = ["handgun"]
 kind = "rimmed"
 # Nose: round, the lead bullet (photo, COTW 18 p. 521).
 profile = "round"
-aliases = ["45schofield", "45s&w"]
+aliases = [
+  "45schofield",
+  "45s&w",
+  "45 smith & wesson schofield",
+  "45 s&w army revolver",
+  "45-30-250 colt government",
+]
 
 origin = "US"
 origin_sources = [
@@ -23,7 +29,10 @@ neck = 12.19
 case_length = 27.69
 overall_length = 36.32
 bullet = 11.53
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page82.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page82.pdf",
+  "book:krcma p. 439",
+]
 
 [introduced]
 year = 1875

@@ -3,7 +3,7 @@ name = "7.62x45 mm vz. 52"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["7.62x45", "vz52"]
+aliases = ["7.62x45", "vz52", "7.62 mm vz. 52", "7.62 mm m.72", "7.62 mm czechoslovakian"]
 
 origin = "CS"
 origin_sources = [
@@ -30,6 +30,7 @@ bullet = 7.83
 sources = [
   "https://en.wikipedia.org/wiki/7.62×45mm",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page48.pdf",
+  "book:krcma p. 173",
 ]
 
 [introduced]

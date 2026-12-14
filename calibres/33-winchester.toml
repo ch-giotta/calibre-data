@@ -17,7 +17,7 @@ rare = true
 [mm]
 rim = 15.5
 base = 12.9
-shoulder = 11.3
+shoulder = 11.2
 shoulder_at = 40.96
 neck_at = 44.1
 neck_base = 9.37
@@ -25,7 +25,7 @@ neck_base = 9.37
 shoulder_angle = 16.2
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page83.pdf"]
 neck = 9.3
-case_length = 54.0
+case_length = 53.47
 overall_length = 71.0
 bullet = 8.6
 # flat: the drawing gives the flat tip as Ø 5,00 (whole millimetres).
@@ -34,6 +34,7 @@ cite.flat = ["https://municion.org/producto/33-winchester-cf/"]
 sources = [
   "https://en.wikipedia.org/wiki/.33_Winchester",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page83.pdf",
+  "book:krcma p. 362",
 ]
 
 [introduced]

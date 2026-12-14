@@ -4,7 +4,15 @@ name = "4.25 mm Liliput"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["4.25liliput", "4.25 erika", "4.25mm erika auto"]
+aliases = [
+  "4.25liliput",
+  "4.25 erika",
+  "4.25mm erika auto",
+  "4.25 mm liliput selbstladepistole",
+  "4.25 liliput auto pistol",
+  "4.25 mm erika selbstladepistole",
+  "4.25 menz liliput",
+]
 
 origin = "AH"
 origin_sources = ["book:ammo-encyclopedia-2 p. 646"]

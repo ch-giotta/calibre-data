@@ -4,7 +4,12 @@ name = "9.5x73 mm Miller-Greiss Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["9.5x73", "9.5x73 miller-greiss"]
+aliases = [
+  "9.5x73",
+  "9.5x73 miller-greiss",
+  "9.5x73 miller-greis magnum",
+  "375 miller-greis magnum",
+]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/95-x-73-miller-greiss-magnum/"]
@@ -23,7 +28,11 @@ neck = 10.21
 case_length = 72.64
 overall_length = 88.9
 bullet = 9.52
-sources = ["book:cotw-18 p. 652", "https://municion.org/producto/95-x-73-miller-greiss-magnum/"]
+sources = [
+  "book:cotw-18 p. 652",
+  "book:krcma p. 238",
+  "https://municion.org/producto/95-x-73-miller-greiss-magnum/",
+]
 
 [introduced]
 # COTW: between 1910 and the early 1920s; the earliest year is kept.

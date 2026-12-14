@@ -4,7 +4,7 @@ name = "8x51 mm R Mauser"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["8x51r", "8x51rj"]
+aliases = ["8x51r", "8x51rj", "8x51 r mod. 88 h2"]
 
 origin = "DE"
 origin_sources = ["https://municion.org/producto/8-x-51-r-mauser-m88h2/"]

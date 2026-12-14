@@ -32,6 +32,7 @@ bullet = 10.6
 sources = [
   "https://en.wikipedia.org/wiki/.416_Weatherby_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page33.pdf",
+  "book:krcma p. 420",
 ]
 
 [introduced]

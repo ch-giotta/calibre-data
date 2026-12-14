@@ -4,7 +4,14 @@ name = ".50 Remington Army"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["50 remington army", "50 rem army", "50 remington m71"]
+aliases = [
+  "50 remington army",
+  "50 rem army",
+  "50 remington m71",
+  "50 remington army pistol",
+  "50 remington pistol army m. 1871",
+  "50-25-300 remington army",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/50-remington-army-m-1871/"]

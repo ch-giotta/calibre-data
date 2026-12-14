@@ -4,7 +4,7 @@ name = ".275 No. 2 Magnum"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["275 no 2", "275 no. 2 magnum"]
+aliases = ["275 no 2", "275 no. 2 magnum", "275 rigby no. 2", "275 rigby magnum"]
 display_aliases = ["7 mm Rigby Magnum Flanged"]
 
 origin = "GB"
@@ -25,7 +25,7 @@ bullet = 7.29
 # these are COTW 5's 7mm Rigby Magnum row, whose neck it prints as 1315 (.315 in.).
 # shoulder_at estimated: a neck one calibre long and the shoulder at 32 degrees.
 unsourced = ["shoulder_at"]
-sources = ["book:cotw-5 p. 266"]
+sources = ["book:cotw-5 p. 266", "book:krcma p. 151"]
 
 [introduced]
 year = 1927

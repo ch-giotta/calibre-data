@@ -4,7 +4,14 @@ name = "8x63 mm Swedish"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["8x63", "8x63 swedish"]
+aliases = [
+  "8x63",
+  "8x63 swedish",
+  "8 mm bofors",
+  "8 mm sk ptr m/32",
+  "8x63 bofors",
+  "8x63 mauser swedish",
+]
 
 origin = "SE"
 origin_sources = [
@@ -28,7 +35,11 @@ neck = 9.04
 case_length = 62.99
 overall_length = 85.34
 bullet = 8.2
-sources = ["book:cotw-18 p. 573", "https://municion.org/producto/8-x-63-swedish-for-mg-m-1932/"]
+sources = [
+  "book:cotw-18 p. 573",
+  "book:krcma p. 203",
+  "https://municion.org/producto/8-x-63-swedish-for-mg-m-1932/",
+]
 
 [introduced]
 year = 1932

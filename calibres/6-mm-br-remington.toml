@@ -27,7 +27,10 @@ neck = 6.87
 case_length = 39.62
 overall_length = 55.88
 bullet = 6.18
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page13.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page13.pdf",
+  "book:krcma p. 122",
+]
 
 [introduced]
 # COTW: Mike Walker of Remington standardised it in 1978; .308x1½ in. cases necked to 6 mm go

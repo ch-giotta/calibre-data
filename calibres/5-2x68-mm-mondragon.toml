@@ -5,7 +5,7 @@ name = "5.2x68 mm Mondragón"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["5.2x68", "5.2 mondragon"]
+aliases = ["5.2x68", "5.2 mondragon", "5.2x68 mondragon", "5.2x68 swiss"]
 
 origin = "CH"
 origin_sources = ["https://naboje.org/node/10304"]

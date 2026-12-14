@@ -26,7 +26,7 @@ neck = 8.59
 case_length = 75.95
 overall_length = 95.25
 bullet = 7.82
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/300-pegasus-en.pdf"]
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/300-pegasus-en.pdf", "book:krcma p. 344"]
 
 [introduced]
 year = 1994

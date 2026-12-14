@@ -5,7 +5,28 @@ name = ".320 Revolver"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["320rev", "320revolver", "320short", "320 short", "320bulldog", "320 bulldog"]
+aliases = [
+  "320rev",
+  "320revolver",
+  "320short",
+  "320 short",
+  "320bulldog",
+  "320 bulldog",
+  "300-6-80 revolver",
+  "320 (7 mm) revolver c.f",
+  "320 short webley",
+  "7 mm (320) revolver c.f",
+  "32 webley",
+  "320 c.f. (revolver)",
+  "320 revolver c.f.",
+  "320 short c.f.",
+  "320 short revolver",
+  "7x16-320 kurz",
+  "7.5x16-320 kurz",
+  "8x16.5 mm englisch kal. 320",
+  "revolver cal. 320-7 mm",
+  "revolver kal. 320 kz",
+]
 display_aliases = [".320 Short"]
 
 origin = "GB"
@@ -25,7 +46,10 @@ neck = 8.12
 case_length = 16.6
 overall_length = 26.7
 bullet = 8.0
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page48.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page48.pdf",
+  "book:krcma p. 360",
+]
 
 [introduced]
 # Webley Bull Dog

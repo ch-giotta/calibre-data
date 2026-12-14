@@ -2,7 +2,7 @@ name = "6 mm BR Norma"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6br", "6mmbr"]
+aliases = ["6br", "6mmbr", "6 mm norma br", "6 mm norma bench rest"]
 
 # Norma's 1996 version is the one made (Norma, Lapua) and shot (300 m); Remington's factory 6mm BR of 1978 is its parent: US
 origin = "SE"
@@ -28,6 +28,7 @@ bullet = 6.2
 sources = [
   "book:cotw-18 p. 175",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page12.pdf",
+  "book:krcma p. 122",
 ]
 
 [introduced]

@@ -7,7 +7,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["58 berdan", "58 us musket", "58 u.s. musket berdan", "58 berdan musket"]
+aliases = [
+  "58 berdan",
+  "58 us musket",
+  "58 u.s. musket berdan",
+  "58 berdan musket",
+  "58 usa musket",
+  "58 u.s.musket (berdan)",
+  "58-80-530 berdan",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/58-berdan-musket/"]

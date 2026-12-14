@@ -5,7 +5,7 @@ name = ".450 Rigby"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["450rigby"]
+aliases = ["450rigby", "450 rigby rimless", "450 rigby magnum"]
 
 origin = "GB"
 origin_sources = [
@@ -28,7 +28,10 @@ neck = 12.38
 case_length = 73.5
 overall_length = 95.25
 bullet = 11.66
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page150.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page150.pdf",
+  "book:krcma p. 454",
+]
 
 [introduced]
 # named 1994, produced from 1995

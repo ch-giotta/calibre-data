@@ -25,13 +25,14 @@ neck_base = 9.41
 # C.I.P. 338-378 Weath. Mag.
 shoulder_angle = 48.5
 cite.shoulder_angle = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page23.pdf"]
-neck = 9.2
-case_length = 73.8
-overall_length = 93.0
+neck = 9.37
+case_length = 73.99
+overall_length = 95.58
 bullet = 8.6
 sources = [
   "https://en.wikipedia.org/wiki/.338-378_Weatherby_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page23.pdf",
+  "book:krcma p. 369",
 ]
 
 [introduced]

@@ -5,7 +5,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11gras", "gras"]
+aliases = [
+  "11gras",
+  "gras",
+  "11x59 r french gras",
+  "11.15x59r",
+  "11 mm gras-vickers",
+  "433 gras",
+  "11 mm mylonas",
+]
 
 origin = "FR"
 origin_sources = ["https://en.wikipedia.org/wiki/11×59mmR_Gras"]

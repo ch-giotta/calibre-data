@@ -3,7 +3,20 @@ name = "6.5x53 mm R Mannlicher"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["6.5x53r", "6.5dutch"]
+aliases = [
+  "6.5x53r",
+  "6.5dutch",
+  "6.5x54 r mannlicher dutch",
+  "6.5 mm mannlicher dutch",
+  "6.5 mm mannlicher portugal",
+  "6.5 mm mannlicher romanian",
+  "6.5 mm patr. nr. 1 (h)",
+  "mod. 93 dutch and romanian",
+  "6.5 mm cartridge 152 (h)",
+  "6.7x53 r",
+  "6.7x53.5 r",
+  "256 mannlicher",
+]
 
 origin = "AH"
 origin_sources = [

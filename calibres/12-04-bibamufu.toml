@@ -5,7 +5,13 @@ guns = ["rifle"]
 kind = "rimless"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/1204-mm-lazzeroni-bibamufu/).
 profile = "flat"
-aliases = ["12.04 bibamufu", "bibamufu", "lazzeroni bibamufu"]
+aliases = [
+  "12.04 bibamufu",
+  "bibamufu",
+  "lazzeroni bibamufu",
+  "12.04 lazzeroni bibamufu",
+  "475 lazzeroni bibamufu",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/1204-mm-lazzeroni-bibamufu/"]
@@ -31,7 +37,11 @@ bullet = 12.06
 flat = 5.0
 # shoulder_at from the drawing 12-071-BGC-030: SL 59.00 on a case of CL 71.12, taken from the
 # mouth (case_length - (CL - SL)).
-sources = ["book:cotw-18 p. 252", "https://municion.org/producto/1204-mm-lazzeroni-bibamufu/"]
+sources = [
+  "book:cotw-18 p. 252",
+  "book:krcma p. 279",
+  "https://municion.org/producto/1204-mm-lazzeroni-bibamufu/",
+]
 
 [introduced]
 year = 1999

@@ -6,7 +6,14 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11.7x51r", "45 danish"]
+aliases = [
+  "11.7x51r",
+  "45 danish",
+  "11.7x51 r remington danish",
+  "11.7 mm danish remington",
+  "11.8x49.4r",
+  "11.7 danish center fire",
+]
 display_aliases = [".45 Danish Remington"]
 
 origin = "DK"

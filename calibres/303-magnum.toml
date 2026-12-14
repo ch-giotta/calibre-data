@@ -4,7 +4,7 @@ name = ".303 Magnum"
 guns = ["rifle"]
 kind = "semi-rimmed"
 profile = "spitzer"
-aliases = ["303 magnum", "303mag"]
+aliases = ["303 magnum", "303mag", "303 magnum semi-rimmed"]
 
 origin = "GB"
 origin_sources = []

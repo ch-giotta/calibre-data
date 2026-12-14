@@ -3,7 +3,15 @@ name = "5.8x21 mm DAP92"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["5.8x21", "5.8x21 dap92", "dap92"]
+aliases = [
+  "5.8x21",
+  "5.8x21 dap92",
+  "dap92",
+  "5.8x21 chinese",
+  "5.7x21",
+  "5.85x21",
+  "5.8 mm dap 92",
+]
 
 origin = "CN"
 origin_sources = ["book:ammo-encyclopedia-2 p. 483"]

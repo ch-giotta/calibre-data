@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The rim is 0.22 mm narrower than the base on the sheet.
+name = "6.5x63 mm Messner Magnum"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 143.
+profile = "spitzer"
+aliases = ["6.5x63 messner", "6.5x63 messner mag"]
+
+origin = "FR"
+origin_sources = [
+  "book:krcma p. 143",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page26.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.63
+base = 12.85
+shoulder = 12.4
+shoulder_at = 51.55
+neck_at = 55.96
+neck_base = 7.52
+# Half the cone angle alpha on the C.I.P. sheet (57°54'38").
+shoulder_angle = 29.0
+neck = 7.52
+case_length = 63.0
+overall_length = 84.5
+bullet = 6.71
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page26.pdf",
+  "book:krcma p. 143",
+]
+
+[introduced]
+# The atlas: developed in France in the 1990s; the decade's first year is kept.
+year = 1990
+sources = ["book:krcma p. 143"]
+
+[primer]
+# Not checked.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.3
+ramp_top = 3.2
+groove_diameter = 11.2
+ramp_angle = 43.0
+groove_width = 1.0
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page26.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

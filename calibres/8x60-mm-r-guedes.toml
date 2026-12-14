@@ -6,7 +6,7 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["8x60r guedes", "8 mm guedes"]
+aliases = ["8x60r guedes", "8 mm guedes", "8x60 r guedes portugal", "7.9x59.7 r", "8.2x59.7r"]
 display_aliases = ["8 mm Guedes M85"]
 
 origin = "PT"
@@ -28,7 +28,11 @@ neck = 8.99
 case_length = 59.44
 overall_length = 82.55
 bullet = 8.28
-sources = ["book:cotw-18 p. 573", "https://municion.org/producto/8-x-60-r-portuguese-guedes-m-1885/"]
+sources = [
+  "book:cotw-18 p. 573",
+  "book:krcma p. 201",
+  "https://municion.org/producto/8-x-60-r-portuguese-guedes-m-1885/",
+]
 
 [introduced]
 year = 1885

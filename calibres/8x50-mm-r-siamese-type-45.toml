@@ -4,7 +4,14 @@ name = "8x50 mm R Siamese Type 45"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["8x50r siamese", "8x50r type 45"]
+aliases = [
+  "8x50r siamese",
+  "8x50r type 45",
+  "8 mm mod. 45",
+  "8 mm siamese",
+  "8.15x50.5r",
+  "8 mm mannlicher siamese",
+]
 
 origin = "TH"
 origin_sources = ["https://municion.org/producto/8-x-50-r-siamese-type-45/"]

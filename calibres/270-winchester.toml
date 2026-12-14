@@ -2,7 +2,7 @@ name = ".270 Winchester"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["270", "270win"]
+aliases = ["270", "270win", "6.9x64"]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +30,7 @@ sources = [
   "book:cotw-18 p. 175",
   "book:donnelly p. 261",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page99.pdf",
+  "book:krcma p. 321",
 ]
 
 [introduced]

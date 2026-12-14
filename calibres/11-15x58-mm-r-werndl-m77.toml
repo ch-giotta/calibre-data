@@ -6,7 +6,14 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["11.15x58r werndl", "werndl m77"]
+aliases = [
+  "11.15x58r werndl",
+  "werndl m77",
+  "11x58 r werndl",
+  "11 mm mannlicher",
+  "11 mm werndl",
+  "11 mm for rifle ball cartridge",
+]
 display_aliases = ["11.15x58 mm R Austrian Werndl"]
 
 origin = "AH"

@@ -3,7 +3,15 @@ name = "8x58 mm R Danish Krag"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "round"
-aliases = ["8x58r", "danishkrag"]
+aliases = [
+  "8x58r",
+  "danishkrag",
+  "8x58 r krag-jorgensen",
+  "8 mm krag-jorgensen",
+  "8 mm krag mod. 1908",
+  "8 mm remington norwegian",
+  "8 mm krag danish",
+]
 
 origin = "DK"
 origin_sources = [

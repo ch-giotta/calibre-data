@@ -5,7 +5,7 @@ name = ".44 Short Rimfire"
 guns = ["handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["44 short rf", "44 short rimfire"]
+aliases = ["44 short rf", "44 short rimfire", "44 pistol", "eley's 440", "44-15-200 short rf"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/44-short-rf-short-case/"]

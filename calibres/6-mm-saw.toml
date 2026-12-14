@@ -4,7 +4,7 @@ name = "6 mm SAW"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["6mm saw", "6x45 saw"]
+aliases = ["6mm saw", "6x45 saw", "6 mm squad automatic weapon", "6 mm usa"]
 
 origin = "US"
 origin_sources = ["https://naboje.org/node/10010"]

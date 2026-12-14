@@ -4,7 +4,17 @@ name = ".280 British"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["280british", "280 british", "7x43"]
+aliases = [
+  "280british",
+  "280 british",
+  "7x43",
+  "280 enfield",
+  "280 nato",
+  "7 mm fn court",
+  "280 short",
+  "280 british xpl",
+  "280 uk",
+]
 display_aliases = ["7x43 mm"]
 
 origin = "GB"

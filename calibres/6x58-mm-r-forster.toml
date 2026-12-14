@@ -4,7 +4,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: COTW 18 (p. 615) gives the bullet's weight, not its nose; left pointed.
 profile = "spitzer"
-aliases = ["6x58r"]
+aliases = ["6x58r", "6x58 r förster"]
 
 origin = "DE"
 origin_sources = []

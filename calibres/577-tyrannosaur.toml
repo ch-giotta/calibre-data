@@ -4,7 +4,7 @@ name = ".577 Tyrannosaur"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["577 tyrannosaur", "577 t-rex"]
+aliases = ["577 tyrannosaur", "577 t-rex", "577 tyrannosaurus"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/577-tyrannosaur/"]

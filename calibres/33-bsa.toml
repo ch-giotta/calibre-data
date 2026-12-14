@@ -4,7 +4,7 @@ name = ".33 BSA"
 guns = ["rifle"]
 kind = "belted"
 profile = "spitzer"
-aliases = ["33 bsa", "33bsa", "330 bsa"]
+aliases = ["33 bsa", "33bsa", "330 bsa", "33 belted rimless nitro express"]
 display_aliases = [".33 Belted Rimless"]
 
 origin = "GB"

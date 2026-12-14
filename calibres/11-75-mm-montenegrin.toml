@@ -4,7 +4,18 @@ name = "11.75 mm Montenegrin"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["11.75 montenegrin", "11mm austrian gasser", "11 mm gasser", "11.25x36", "11.25x36 montenegrin"]
+aliases = [
+  "11.75 montenegrin",
+  "11mm austrian gasser",
+  "11 mm gasser",
+  "11.25x36",
+  "11.25x36 montenegrin",
+  "11.5 mm gasser-montenegro",
+  "11 mm gasser montenegriner",
+  "11.5 mm serbian-montenegriner",
+  "11.75 mm montenegriner",
+  "11.5 montenegro-gasser",
+]
 
 origin = "AH"
 origin_sources = ["book:ammo-encyclopedia-2 p. 714"]

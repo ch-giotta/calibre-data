@@ -4,7 +4,7 @@ name = ".375 CheyTac"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["375cheytac", "375ct"]
+aliases = ["375cheytac", "375ct", "375 cheyenne tactical", "9.5x77"]
 
 origin = "US"
 origin_sources = [

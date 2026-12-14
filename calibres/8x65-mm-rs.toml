@@ -3,7 +3,7 @@ name = "8x65 mm RS"
 guns = ["rifle"]
 kind = "rimmed"
 profile = "spitzer"
-aliases = ["8x65rs"]
+aliases = ["8x65rs", "8x65 rs brenneke"]
 
 origin = "DE"
 origin_sources = [
@@ -27,7 +27,10 @@ neck = 8.96
 case_length = 65.0
 overall_length = 87.5
 bullet = 8.22
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page40.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page40.pdf",
+  "book:krcma p. 204",
+]
 
 [introduced]
 # Lookalike variants (2026-11-08).

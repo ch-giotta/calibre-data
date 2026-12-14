@@ -4,7 +4,7 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/65-x-58-r-sauer-sohn/).
 profile = "flat"
-aliases = ["6.5x58r sauer"]
+aliases = ["6.5x58r sauer", "6.5x58 r sauer & sohn", "6.5x58.5r", "6.6x58.5r"]
 
 origin = "DE"
 origin_sources = [
@@ -24,7 +24,10 @@ bullet = 6.64
 # flat: the drawing gives the flat tip as Ø 3,00 (whole millimetres).
 flat = 3.0
 cite.flat = ["https://municion.org/producto/65-x-58-r-sauer-sohn/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page16.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page16.pdf",
+  "book:krcma p. 142",
+]
 
 [introduced]
 unknown = "The longest of Sauer's rimmed 6.5 mm rounds; COTW 18 p. 618 gives no year."

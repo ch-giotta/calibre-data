@@ -4,7 +4,13 @@ name = ".300 H&H Magnum"
 guns = ["rifle"]
 kind = "belted"
 profile = "spitzer"
-aliases = ["300h&h", "300hh", "300 belted rimless magnum"]
+aliases = [
+  "300h&h",
+  "300hh",
+  "300 belted rimless magnum",
+  "300 holland & holland magnum",
+  "300 magnum",
+]
 
 origin = "GB"
 origin_sources = ["https://en.wikipedia.org/wiki/.300_H%26H_Magnum"]
@@ -26,6 +32,7 @@ bullet = 7.8
 sources = [
   "https://en.wikipedia.org/wiki/.300_H%26H_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page18.pdf",
+  "book:krcma p. 343",
 ]
 
 [introduced]

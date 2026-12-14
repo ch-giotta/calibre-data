@@ -3,7 +3,13 @@ name = ".375 H&H Magnum"
 guns = ["rifle"]
 kind = "belted"
 profile = "round"
-aliases = ["375h&h", "375hh", "375 h&h mag"]
+aliases = [
+  "375h&h",
+  "375hh",
+  "375 h&h mag",
+  "375 holland & holland magnum",
+  "375 belted rimless magnum nitro express",
+]
 
 origin = "GB"
 origin_sources = [
@@ -31,6 +37,7 @@ sources = [
   "book:cotw-18 p. 176",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/tabiiical-en-page27.pdf",
   "book:donnelly p. 453",
+  "book:krcma p. 386",
 ]
 
 [introduced]

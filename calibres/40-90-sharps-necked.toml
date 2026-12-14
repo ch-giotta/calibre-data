@@ -7,7 +7,13 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/40-90-370-sharps-necked-2-5-8-case/).
 profile = "flat"
-aliases = ["40-90 sharps necked", "40-100 sharps necked"]
+aliases = [
+  "40-90 sharps necked",
+  "40-100 sharps necked",
+  "40-90 sharps 2 5/8 necked",
+  "40-90-370 sharps 2.625",
+  "40-90-370 remington reloadable",
+]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/40-90-370-sharps-necked-2-5-8-case/"]
@@ -30,6 +36,7 @@ bullet = 10.24
 flat = 5.0
 sources = [
   "book:cotw-18 p. 251",
+  "book:krcma p. 407",
   "https://municion.org/producto/40-90-370-sharps-necked-2-5-8-case/",
 ]
 

@@ -3,7 +3,7 @@ name = "8x60 mm S"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["8x60s", "8x60"]
+aliases = ["8x60s", "8x60", "8x60 magnum", "8x60 s magnum bombe", "8x60 s bombe", "8x60 s mauser"]
 
 origin = "DE"
 origin_sources = [
@@ -32,6 +32,7 @@ cite.nose = ["https://municion.org/producto/8-x-60-s/"]
 sources = [
   "book:cotw-18 p. 652",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page60.pdf",
+  "book:krcma p. 202",
 ]
 
 [introduced]

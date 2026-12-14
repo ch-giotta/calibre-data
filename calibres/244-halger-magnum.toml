@@ -5,7 +5,7 @@ name = ".244 Halger Magnum"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["244halger", "244 halger"]
+aliases = ["244halger", "244 halger", "244 h.v.magnum"]
 
 origin = "DE"
 origin_sources = ["https://naboje.org/node/13767"]

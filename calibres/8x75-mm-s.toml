@@ -1,0 +1,59 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The rimless twin of the 8x75 mm RS, with the same shoulder and neck on the C.I.P. sheets.
+name = "8x75 mm S"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 206.
+profile = "round"
+aliases = ["8x75 s", "8x75 behr"]
+
+origin = "DE"
+origin_sources = [
+  "book:krcma p. 206",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page64.pdf",
+]
+# The atlas: obsolete before the Second World War.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 11.9
+base = 11.86
+shoulder = 10.4
+shoulder_at = 66.2
+neck_at = 69.06
+neck_base = 9.08
+# Half the cone angle alpha on the C.I.P. sheet (25°59'21").
+shoulder_angle = 13
+neck = 9.08
+case_length = 74.7
+overall_length = 96.0
+bullet = 8.22
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page64.pdf",
+  "book:krcma p. 206",
+]
+
+[introduced]
+unknown = "The atlas gives no year, only that it was obsolete before the Second World War; the rimmed 8x75 mm RS, a version of it (atlas p. 206), dates from about 1909."
+sources = ["book:krcma p. 206"]
+
+[primer]
+# Not checked.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.3
+ramp_top = 3.2
+groove_diameter = 10.3
+ramp_angle = 40.9
+groove_width = 1.0
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page64.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

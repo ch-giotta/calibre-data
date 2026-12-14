@@ -2,7 +2,23 @@ name = "8x57 mm IS"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["8x57", "8x57is", "8mmmauser", "7.92x57", "7.9x57", "8x57js"]
+aliases = [
+  "8x57",
+  "8x57is",
+  "8mmmauser",
+  "7.92x57",
+  "7.9x57",
+  "8x57js",
+  "7.92 mm mod. 38",
+  "7.9 mm cartridge ss 294",
+  "7.92 mm mod. 98",
+  "7.92 mm besa",
+  "7.92 mm mauser 98",
+  "8x57 s",
+  "7.92 mm mauser m.03/05",
+  "7.92 mm german",
+  "8.2x57",
+]
 display_aliases = ["8 mm Mauser"]
 
 origin = "DE"
@@ -29,6 +45,7 @@ sources = [
   "book:hornady-10 p. 631",
   "book:cotw-18 p. 176",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page57.pdf",
+  "book:krcma p. 199",
 ]
 
 [introduced]

@@ -5,7 +5,16 @@ name = ".32 S&W"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["32s&wshort", "32sws"]
+aliases = [
+  "32s&wshort",
+  "32sws",
+  "7.9x15.0-s&w32",
+  "8.15x15.30 smith & wesson",
+  "rev. smith & wesson kal. 32",
+  "32 s&w revolver",
+  "s&w cal. 32 short",
+  "32 smith & wesson short",
+]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.32_S%26W"]
@@ -18,7 +27,10 @@ neck = 8.61
 case_length = 15.37
 overall_length = 23.62
 bullet = 8.0
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=42"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=42",
+  "book:krcma p. 353",
+]
 
 [introduced]
 year = 1878

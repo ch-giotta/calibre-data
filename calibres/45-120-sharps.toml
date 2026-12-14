@@ -7,7 +7,14 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["45-120 sharps", "45-125 sharps", "45-3 1/4 sharps"]
+aliases = [
+  "45-120 sharps",
+  "45-125 sharps",
+  "45-3 1/4 sharps",
+  "45-120 sharps 3 1/4",
+  "45-120-550 sharps 3.25",
+  "45-125 sharps 3 1/4",
+]
 
 origin = "US"
 origin_sources = [

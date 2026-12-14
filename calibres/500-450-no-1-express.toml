@@ -6,7 +6,16 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["500/450 no 1", "500/450 no. 1 express"]
+aliases = [
+  "500/450 no 1",
+  "500/450 no. 1 express",
+  "500/450 no. 1 express 2 3/4",
+  "11.43 mm-450",
+  "500/450 express 2 3/4",
+  "11.6x70.5r",
+  "500/450 nitro for b.p",
+  "450-110-270 no. 1 express",
+]
 
 origin = "GB"
 origin_sources = ["book:ammo-encyclopedia-2 p. 466"]
@@ -29,7 +38,11 @@ overall_length = 85.85
 bullet = 11.63
 # shoulder_at from the drawing 11-070-BBC-020: SL 47.33 on a case of CL 69.88, taken from the
 # mouth (case_length - (CL - SL)).
-sources = ["book:cotw-18 p. 608", "https://municion.org/producto/500-450-westley-richards-n1-express/"]
+sources = [
+  "book:cotw-18 p. 608",
+  "book:krcma p. 457",
+  "https://municion.org/producto/500-450-westley-richards-n1-express/",
+]
 
 [introduced]
 unknown = "COTW 18 p. 597 dates the oldest .500/450 to 1871 but gives no year for this one."

@@ -4,7 +4,17 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["martini-henry", "577/450", "577/450 sld. mart. h."]
+aliases = [
+  "martini-henry",
+  "577/450",
+  "577/450 sld. mart. h.",
+  "577/450 solid martini-henry",
+  "577/450 martini-henry musket",
+  "450-85-480 martini-henry 2 1/3",
+  "11.4x59r",
+  "11.43x60r",
+  "11.43x61r",
+]
 
 origin = "GB"
 origin_sources = [

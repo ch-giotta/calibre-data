@@ -4,7 +4,7 @@ name = ".55 Boys"
 guns = ["rifle"]
 kind = "belted"
 profile = "spitzer"
-aliases = ["55boys", "13.9x99b", "boys"]
+aliases = ["55boys", "13.9x99b", "boys", "55 british"]
 
 origin = "GB"
 origin_sources = ["book:ammo-encyclopedia-2 p. 563"]

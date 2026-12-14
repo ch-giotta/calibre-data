@@ -7,7 +7,15 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/93-x-72-r/).
 profile = "flat"
-aliases = ["9.3x72r"]
+aliases = [
+  "9.3x72r",
+  "9.3x72 r/360",
+  "9.3/72 mm long",
+  "9.3/72 normal",
+  "9.3x72 r norm",
+  "360/9.3x72r",
+  "9.2x72 r",
+]
 
 origin = "DE"
 origin_sources = [
@@ -30,6 +38,7 @@ cite.flat = ["https://municion.org/producto/93-x-72-r/"]
 sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page50.pdf",
   "book:cotw-18 p. 652",
+  "book:krcma p. 232",
 ]
 
 [introduced]

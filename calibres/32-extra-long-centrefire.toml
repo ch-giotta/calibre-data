@@ -6,7 +6,13 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["32 extra long cf", "32 ballard extra long", "32 extra long centerfire"]
+aliases = [
+  "32 extra long cf",
+  "32 ballard extra long",
+  "32 extra long centerfire",
+  "32-20-115 extra long",
+  "32 extra long ballard",
+]
 
 origin = "US"
 origin_sources = []

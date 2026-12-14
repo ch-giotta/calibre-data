@@ -3,7 +3,7 @@ name = ".32 H&R Magnum"
 guns = ["handgun", "rifle"]
 kind = "rimmed"
 profile = "flat"
-aliases = []
+aliases = ["32 harrington & richardson magnum", "32 magnum", "8x27 hr"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.32_H%26R_Magnum"]
@@ -19,7 +19,10 @@ bullet = 8.0
 # flat: the drawing gives the flat tip as Ø 5,00 (whole millimetres).
 flat = 5.0
 cite.flat = ["https://municion.org/producto/32-harrington-richardson-magnum/"]
-sources = ["https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=41"]
+sources = [
+  "https://saami.org/wp-content/uploads/2025/05/SAAMI-Z299.3-2022-Centerfire-Pistol-Revolver-Approved-12-13-2022.pdf#page=41",
+  "book:krcma p. 356",
+]
 
 [introduced]
 year = 1984

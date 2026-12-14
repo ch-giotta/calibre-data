@@ -29,6 +29,7 @@ bullet = 7.0
 sources = [
   "https://en.wikipedia.org/wiki/.270_Winchester_Short_Magnum",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page100.pdf",
+  "book:krcma p. 320",
 ]
 
 [introduced]

@@ -3,7 +3,38 @@ name = ".44-40 WCF"
 guns = ["rifle", "handgun"]
 kind = "rimmed"
 profile = "flat"
-aliases = ["44-40", "4440", "44wcf"]
+aliases = [
+  "44-40",
+  "4440",
+  "44wcf",
+  "44-40 marlin",
+  "mle colt",
+  "44-40 winchester, marlin and colt",
+  "44 c.l.m.r.",
+  "44 colt l.m.r.",
+  "44-40 (44 winch.)",
+  "44-40-200",
+  "44 colt lightning magazine rifle",
+  "10.5 mm colt nord america",
+  "44 colt m.r.",
+  "10.5 mm winchester m.73 nord amerika",
+  "44 game getter",
+  "44 marble game getter",
+  "10.2x32 winchester colt",
+  "10.75x33.3 win. 44 mod. 1873",
+  "10.75x33.3 win. 44 w.c.f. mod. 1873 winchesterbüchse",
+  "10.75x33.5 usa winch. repet. büchse",
+  "10.75x33.5 (cal. no. 44) winchesterbüchse",
+  "44 winchester c.f. (game getter)",
+  "10.8x32 winchester für colt-rifle k. 44",
+  "44 winchester m.1873",
+  "44 winchester, marlin and remington",
+  "10.8x33.85",
+  "44-40 center fire",
+  "11x33 r",
+  "44-20-200 winchester",
+  "10.75x33 r",
+]
 
 origin = "US"
 origin_sources = [
@@ -30,6 +61,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page108.pdf",
   "book:cotw-18 p. 177",
   "book:donnelly p. 572",
+  "book:krcma p. 431",
 ]
 
 [introduced]

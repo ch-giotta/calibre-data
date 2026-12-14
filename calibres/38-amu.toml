@@ -24,7 +24,10 @@ bullet = 9.11
 # flat: the drawing gives the flat tip as Ø 8,00 (whole millimetres).
 flat = 8.0
 cite.flat = ["https://municion.org/producto/38-amu/"]
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page59.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page59.pdf",
+  "book:krcma p. 393",
+]
 
 [introduced]
 # COTW: the early 1960s; the decade's first year is kept.

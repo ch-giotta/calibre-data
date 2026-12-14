@@ -4,7 +4,18 @@ name = "6.5x52 mm Carcano"
 guns = ["rifle"]
 kind = "rimless"
 profile = "round"
-aliases = ["6.5carcano", "6.5x52"]
+aliases = [
+  "6.5carcano",
+  "6.5x52",
+  "6.5 mm parravicino-carcano",
+  "6.5 mm stato",
+  "6.5 mm italian service",
+  "6.5 mm terni",
+  "6.5 mm mannlicher carcano",
+  "6.5x52.5 m.c.m. 1910",
+  "6.5 mm modelo 91",
+  "6.5x52 mannlicher-carcano",
+]
 
 origin = "IT"
 origin_sources = [
@@ -29,6 +40,7 @@ bullet = 6.8
 sources = [
   "https://en.wikipedia.org/wiki/6.5×52mm_Carcano",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page20.pdf",
+  "book:krcma p. 138",
 ]
 
 [introduced]

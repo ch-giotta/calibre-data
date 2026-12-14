@@ -5,7 +5,15 @@ name = "5.45x18 mm"
 guns = ["handgun"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["5.45x18", "psm"]
+aliases = [
+  "5.45x18",
+  "psm",
+  "5.45x18 psm",
+  "5.45 mm pm z",
+  "5.45x17.8",
+  "5.45 mm sssr",
+  "5.45x18 soviet",
+]
 
 origin = "SU"
 origin_sources = [
@@ -31,6 +39,7 @@ bullet = 5.63
 sources = [
   "https://en.wikipedia.org/wiki/5.45×18mm",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page2.pdf",
+  "book:krcma p. 111",
 ]
 
 [introduced]

@@ -5,7 +5,7 @@ name = ".32 Extra Short Rimfire"
 guns = ["handgun"]
 kind = "rimfire"
 profile = "round"
-aliases = ["32 extra short", "32 protector rimfire", "32 protector rf"]
+aliases = ["32 extra short", "32 protector rimfire", "32 protector rf", "320 extra short"]
 
 origin = "US"
 origin_sources = ["https://municion.org/producto/32-extra-short-rf/"]
@@ -19,7 +19,7 @@ neck = 8.08
 case_length = 10.11
 overall_length = 16.38
 bullet = 8.03
-sources = ["book:cotw-18 p. 670"]
+sources = ["book:cotw-18 p. 670", "book:krcma p. 86"]
 
 [introduced]
 year = 1871

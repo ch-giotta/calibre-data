@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/40-90-ideal-everlasting-ballard-n5-3-1-16-case/).
 profile = "flat"
-aliases = ["40-90 ballard", "40-85 ballard", "40-85 ballard everlasting"]
+aliases = ["40-90 ballard", "40-85 ballard", "40-85 ballard everlasting", "40-90-370 ballard"]
 
 origin = "US"
 origin_sources = [

@@ -7,7 +7,7 @@ black_powder = true
 kind = "rimmed"
 # Nose: flat, as the specimen drawing shows it (https://municion.org/producto/1015-x-61-r-jarmann/).
 profile = "flat"
-aliases = ["10.15x61r", "jarmann"]
+aliases = ["10.15x61r", "jarmann", "10.2x61r", "cartridge 522 (n)", "10.3x61r", "10.15 mm jarmann"]
 
 origin = "NO"
 origin_sources = ["https://municion.org/producto/1015-x-61-r-jarmann/"]

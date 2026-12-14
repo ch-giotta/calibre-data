@@ -4,7 +4,18 @@ guns = ["rifle"]
 kind = "rimmed"
 # Nose: round, as the specimen drawing shows it (https://municion.org/producto/50-110-300-winchester-express/).
 profile = "round"
-aliases = ["50-110", "50-100", "50-105"]
+aliases = [
+  "50-110",
+  "50-100",
+  "50-105",
+  "50-110 winchester express",
+  "50-100 winchester",
+  "50-110-300 winchester",
+  "50-105 winchester",
+  "50-105-450 winchester",
+  "50-100-470(513) maynard",
+  "50-110-450 winchester",
+]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.50-110_Winchester"]

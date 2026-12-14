@@ -1,0 +1,56 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Purdey's round for its double rifles, from the .30-40 Krag (atlas p. 332).
+name = ".30 Flanged Nitro Express Purdey"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 332.
+profile = "round"
+aliases = ["30 flanged nitro purdey", "30 purdey", "30 fl. n.e. purdey"]
+
+origin = "GB"
+origin_sources = [
+  "book:krcma p. 332",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/30-fi-ne-purdey-en.pdf",
+]
+# The atlas: obsolete after the Second World War.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 13.84
+base = 11.73
+shoulder = 10.69
+shoulder_at = 43.03
+neck_at = 47.09
+neck_base = 8.59
+# Half the cone angle alpha on the C.I.P. sheet (29°00'01").
+shoulder_angle = 14.5
+neck = 8.51
+case_length = 58.78
+overall_length = 75.69
+bullet = 7.82
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/30-fi-ne-purdey-en.pdf",
+  "book:krcma p. 332",
+]
+
+[introduced]
+# The atlas: at the turn of the 19th and 20th centuries; 1900 is kept.
+year = 1900
+sources = ["book:krcma p. 332"]
+
+[primer]
+# Not checked; the case is the .30-40 Krag's, which takes a large rifle primer.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.63
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/30-fi-ne-purdey-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

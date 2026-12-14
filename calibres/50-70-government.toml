@@ -4,7 +4,15 @@ guns = ["rifle"]
 black_powder = true
 kind = "rimmed"
 profile = "round"
-aliases = ["50-70"]
+aliases = [
+  "50-70",
+  "50 government",
+  "50 govt",
+  "50-70 musket",
+  "50-70-450 springfield",
+  "50 trapdoor",
+  "12.7x45",
+]
 
 origin = "US"
 origin_sources = [

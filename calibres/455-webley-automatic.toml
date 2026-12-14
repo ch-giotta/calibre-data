@@ -4,7 +4,17 @@ name = ".455 Webley Automatic"
 guns = ["handgun"]
 kind = "semi-rimmed"
 profile = "round"
-aliases = ["455 webley auto", "455 webley automatic", "455 webley self-loading", "455 wsl"]
+aliases = [
+  "455 webley auto",
+  "455 webley automatic",
+  "455 webley self-loading",
+  "455 wsl",
+  "455 automatic mk i",
+  "455 webley auto mk i",
+  "455 automatic pistol",
+  "455 webley sl pistol",
+  "455 webley & scott",
+]
 
 origin = "GB"
 origin_sources = ["book:ammo-encyclopedia-2 p. 713"]

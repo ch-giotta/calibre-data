@@ -2,7 +2,15 @@ name = "5.56x45 mm NATO"
 guns = ["rifle"]
 kind = "rimless"
 profile = "spitzer"
-aliases = ["5.56", "556", "5.56x45", "5.56nato"]
+aliases = [
+  "5.56",
+  "556",
+  "5.56x45",
+  "5.56nato",
+  "5.56 mm patrone/stg 77",
+  "5.56 ball m 193",
+  "5.56 mm mle f1",
+]
 
 # the union that standardised it in 1980 (with the Belgian SS109 load); the case is the US .223/M193 of 1963: US, BE
 origin = "NATO"
@@ -34,6 +42,7 @@ sources = [
   "book:cotw-18 p. 573",
   "https://en.wikipedia.org/wiki/.223_Remington",
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/223-rem-170406-en.pdf",
+  "book:krcma p. 304",
 ]
 
 [introduced]

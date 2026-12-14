@@ -3,7 +3,16 @@ name = "7.65 mm Parabellum"
 guns = ["handgun"]
 kind = "rimless"
 profile = "round"
-aliases = ["7.65para", "30luger", "pistolenpatrone 7.65"]
+aliases = [
+  "7.65para",
+  "30luger",
+  "pistolenpatrone 7.65",
+  "7.65 mm luger-borchardt",
+  "7.65 mm luger swiss mod. 1900",
+  "7.65 mm borchardt auto 1910",
+  "7.65 mm parabellum-pistol",
+  "7.65 mm borchardt-luger m.1900",
+]
 display_aliases = [".30 Luger"]
 
 # Germany never issued the 7.65 mm Parabellum (its P04 and P08 are 9 mm); as a service round it was Swiss
@@ -30,6 +39,7 @@ sources = [
   "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page14.pdf",
   "book:cotw-18 p. 527",
   "book:donnelly p. 306",
+  "book:krcma p. 178",
 ]
 
 [introduced]

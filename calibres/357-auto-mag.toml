@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The .44 Auto Mag case necked down, for the Auto Mag pistol (COTW 18 p. 320).
+name = ".357 Auto Mag"
+guns = ["handgun"]
+kind = "rimless"
+# Nose: atlas photo, p. 377.
+profile = "flat"
+aliases = ["357 auto magnum", "357 amp", "357 a.m.p.", "357 auto mag pistol"]
+
+origin = "US"
+origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page49.pdf"]
+# COTW 18 p. 320 has the .44 Auto Mag reintroduced in 2018 and nothing on the .357.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.01
+base = 11.97
+shoulder = 11.71
+shoulder_at = 24.13
+neck_at = 26.83
+neck_base = 9.75
+# Half the cone angle alpha on the C.I.P. sheet (40°).
+shoulder_angle = 20
+neck = 9.75
+case_length = 33.0
+overall_length = 40.65
+bullet = 9.12
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page49.pdf",
+  "book:krcma p. 377",
+]
+
+[introduced]
+# COTW 18 p. 320: the .357 barrels for the Auto Mag pistol came in 1973. The atlas's dates (a
+# wildcat of 1975, Remington from 1983) are those of its next entry, the .357 Maximum: a known
+# error, not followed.
+year = 1973
+sources = ["book:cotw-18 p. 320"]
+
+[primer]
+size = "large-pistol"
+sources = ["book:cotw-18 p. 356"]
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.37
+ramp_top = 3.56
+groove_diameter = 10.4
+ramp_angle = 45.0
+groove_width = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page49.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

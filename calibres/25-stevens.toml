@@ -4,7 +4,7 @@ name = ".25 Stevens"
 guns = ["rifle"]
 kind = "rimfire"
 profile = "flat"
-aliases = ["25stevens"]
+aliases = ["25stevens", "25 stevens long", "25-11-65 stevens", "eley's 25-11-65"]
 
 origin = "US"
 origin_sources = ["https://en.wikipedia.org/wiki/.25_Stevens"]

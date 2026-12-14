@@ -5,7 +5,21 @@ name = ".44 S&W Russian"
 guns = ["handgun"]
 kind = "rimmed"
 profile = "round"
-aliases = ["44russian"]
+aliases = [
+  "44russian",
+  "44 smith & wesson russian",
+  "44-23-255 russian",
+  "44 no.3 russian",
+  "44 r-23-255",
+  "44 s&w revolver russian",
+  "10.9x23.7-s&w 44",
+  "11.0x24.35-s&w mod. russe",
+  "44 s&w russian model",
+  "11.05x24.80 smith & wesson",
+  "44 short s&w russian",
+  "kal. 44 russ. mod.",
+  "s&w cal. 44 russisch",
+]
 
 origin = "US"
 origin_sources = [
@@ -22,7 +36,10 @@ neck = 11.59
 case_length = 24.64
 overall_length = 36.32
 bullet = 10.98
-sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page73.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page73.pdf",
+  "book:krcma p. 427",
+]
 
 [introduced]
 year = 1870
