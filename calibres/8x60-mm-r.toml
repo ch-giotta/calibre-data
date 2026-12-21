@@ -1,0 +1,51 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The rimmed version of the 8x60 mm for break-action rifles, loaded to a lower pressure (atlas
+# p. 202). C.I.P. gives it an 8.09 mm bullet, against the 8x60 mm RS's 8.22.
+name = "8x60 mm R"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 202.
+profile = "round"
+aliases = ["8x60 r"]
+
+origin = "DE"
+origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page37.pdf"]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 13.4
+base = 12.03
+shoulder = 10.95
+shoulder_at = 48.22
+neck_at = 51.05
+neck_base = 8.99
+# Half the cone angle alpha on the C.I.P. sheet (38°12'02").
+shoulder_angle = 19.1
+neck = 8.99
+case_length = 60.0
+overall_length = 82.0
+bullet = 8.09
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page37.pdf",
+  "book:krcma p. 202",
+]
+
+[introduced]
+unknown = "The atlas: developed after the First World War; it gives no year."
+sources = ["book:krcma p. 202"]
+
+[primer]
+# Not checked: the 8x60 mm RS on the same case takes large rifle primers.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page37.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

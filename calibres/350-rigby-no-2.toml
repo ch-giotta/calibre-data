@@ -1,0 +1,60 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth and
+# case length, and a bullet of 9.04 mm.
+# Rigby's successor to the .400/350 Nitro Express: the same case with a lighter bullet, for
+# side-by-side rifles (COTW 18 p. 587; atlas p. 375).
+name = ".350 Rigby No. 2"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 375.
+profile = "spitzer"
+aliases = ["350 no. 2 rigby", "350 rigby n2", "350 no. 2"]
+
+origin = "GB"
+origin_sources = [
+  "book:krcma p. 375",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/350-rigby-n2-en.pdf",
+]
+# The atlas: quite obsolete today.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 13.46
+base = 11.96
+shoulder = 10.64
+shoulder_at = 53.34
+neck_at = 57.15
+neck_base = 9.73
+# Half the cone angle alpha on the C.I.P. sheet (13°37'13").
+shoulder_angle = 6.8
+neck = 9.7
+case_length = 69.88
+overall_length = 93.73
+bullet = 9.07
+cite.bullet = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/350-rigby-n2-en.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/350-rigby-n2-en.pdf",
+  "book:krcma p. 375",
+]
+
+[introduced]
+# COTW 18: both .350 Rigby rounds came out in 1908. The atlas has it developed around 1905.
+year = 1908
+sources = ["book:cotw-18 p. 587"]
+
+[primer]
+# Not checked: the .400/350 Nitro Express on the same case takes a large rifle primer (headstamp
+# photos).
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.27
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/350-rigby-n2-en.pdf"]
+
+[bullet]
+# COTW's factory load: a 225 grain soft point.
+type = "softpoint"
+sources = ["book:cotw-18 p. 588"]

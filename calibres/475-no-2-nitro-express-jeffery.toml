@@ -1,0 +1,56 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Jeffery's .475 No. 2 Nitro Express, with a wider neck and bullet, for double rifles. The atlas
+# (p. 473): loads of the two were once taken as interchangeable, but C.I.P. gives each its own
+# sheet. COTW 18 (p. 602) lists them together.
+name = ".475 No. 2 Nitro Express Jeffery"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 473.
+profile = "round"
+aliases = ["475 n°2 n.e. 3\"1/2 jeffery", "475 no. 2 jeffery", "475 jeffery", "500/475 jeffery"]
+
+origin = "GB"
+origin_sources = [
+  "book:krcma p. 473",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page121.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 17.14
+base = 14.73
+shoulder = 13.97
+shoulder_at = 69.21
+neck_at = 74.29
+neck_base = 13.05
+# Half the cone angle alpha on the C.I.P. sheet (10°20'53").
+shoulder_angle = 5.2
+neck = 13.05
+case_length = 88.9
+overall_length = 109.98
+bullet = 12.39
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page121.pdf",
+  "book:krcma p. 473",
+]
+
+[introduced]
+year = 1905
+sources = ["book:krcma p. 473"]
+
+[primer]
+# The table's row for both .475 No. 2 rounds gives a .254 in. Berdan primer.
+size = "berdan-nitro"
+sources = ["book:cotw-18 p. 609"]
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 2.03
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page121.pdf"]
+
+[bullet]
+# COTW's Jeffery factory load: a 500 grain soft point.
+type = "softpoint"
+sources = ["book:cotw-18 p. 602"]

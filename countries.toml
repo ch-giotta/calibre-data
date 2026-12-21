@@ -247,6 +247,14 @@ fr = "Empire ottoman"
 it = "Impero ottomano"
 es = "Imperio otomano"
 
+[TR]
+name = "Türkiye"
+de = "Türkei"
+fr = "Turquie"
+it = "Turchia"
+es = "Turquía"
+flag = "🇹🇷"
+
 [NATO]
 name = "NATO"
 de = "NATO"

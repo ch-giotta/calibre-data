@@ -1,0 +1,52 @@
+# Measurements from the C.I.P. sheet (maximum cartridge), with the 5.6x50 mm R Magnum's rim and
+# base.
+# The atlas has only a near-identical American wildcat, the «6,5 x 50 R Bellm» of the end of the
+# 1990s (p. 138), with the sheet's rim, base, mouth and bullet and a case 0.3 mm shorter; it also
+# has a «6 x 50 R Bellm» beside the 6x50 mm R Scheiring (p. 128).
+name = "6.5x50 mm R"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: the atlas's photo of the 6.5x50 R Bellm, p. 138, on the same case.
+profile = "spitzer"
+aliases = ["6.5x50r"]
+
+origin = "DE"
+origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page12.pdf"]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 10.9
+base = 9.59
+shoulder = 9.4
+shoulder_at = 41.97
+neck_at = 43.23
+neck_base = 7.28
+# Half the cone angle alpha on the C.I.P. sheet (80°08'44").
+shoulder_angle = 40.1
+neck = 7.27
+case_length = 49.5
+overall_length = 68.0
+bullet = 6.7
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page12.pdf",
+]
+
+[introduced]
+# The C.I.P. sheet's date, 27 February 1992; no earlier year was found.
+year = 1992
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page12.pdf"]
+
+[primer]
+# Not checked: the 5.6x50 mm R Magnum it is made from takes small rifle primers.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page12.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

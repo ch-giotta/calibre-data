@@ -1,0 +1,60 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# A pistol round for IPSC, made to reach the major power factor more easily, by the Austrian
+# gunmaker H. H. Grillmayer (atlas p. 219).
+name = "9x22 mm MJR"
+guns = ["handgun"]
+kind = "rimless"
+# Nose: atlas photo, p. 219.
+profile = "flat"
+aliases = ["9x22 mjr", "9x22 major", "9 mm major m auto", "9 mm grillmayer"]
+
+origin = "AT"
+origin_sources = [
+  "book:krcma p. 219",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page21.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 10.77
+base = 10.77
+shoulder = 10.74
+shoulder_at = 14.95
+neck_at = 16.81
+neck_base = 9.69
+# Half the cone angle alpha on the C.I.P. sheet (31°31'27").
+shoulder_angle = 15.8
+neck = 9.68
+case_length = 22.0
+overall_length = 29.0
+bullet = 9.03
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page21.pdf",
+  "book:krcma p. 219",
+]
+
+[introduced]
+# The atlas gives no year; the C.I.P. sheet is dated 13 December 1993.
+year = 1993
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page21.pdf"]
+
+[primer]
+# Not checked: no source names it; small pistol as on the 9x19 mm, though its 10.77 mm head is also
+# the 10 mm Auto's, which takes large pistol primers.
+size = "small-pistol"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.4
+ramp_top = 3.52
+groove_diameter = 8.81
+ramp_angle = 45
+groove_width = 1.14
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page21.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

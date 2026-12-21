@@ -1,0 +1,65 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim and case length,
+# and its own base and mouth, within 0.20 mm of these.
+# Robert Chatfield-Taylor's .458 Winchester Magnum necked down to .416 (atlas p. 419; COTW 18
+# p. 336).
+name = ".416 Taylor Magnum"
+guns = ["rifle"]
+kind = "belted"
+# Nose: atlas photo, p. 419.
+profile = "round"
+aliases = ["416 taylor", "416 taylor mag."]
+
+origin = "US"
+origin_sources = [
+  "book:krcma p. 419",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/416-taylor-mag-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+# The sheet's belt (R3) is as wide as the rim, 13.51 mm.
+rim = 13.51
+base = 13.01
+cite.base = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/416-taylor-mag-en.pdf"]
+shoulder = 12.47
+shoulder_at = 51.75
+neck_at = 52.92
+neck_base = 11.38
+# Half the cone angle alpha on the C.I.P. sheet (50°).
+shoulder_angle = 25.0
+neck = 11.35
+cite.neck = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/416-taylor-mag-en.pdf"]
+case_length = 63.5
+overall_length = 84.84
+bullet = 10.57
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/416-taylor-mag-en.pdf",
+  "book:krcma p. 419",
+]
+
+[introduced]
+unknown = "Developed in 1972 by Robert Chatfield-Taylor (atlas; COTW 18); the year it became a factory round was not found. C.I.P. dates its sheet 15 April 2008."
+sources = [
+  "book:krcma p. 419",
+  "book:cotw-18 p. 336",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/416-taylor-mag-en.pdf",
+]
+
+[primer]
+# Not checked: the .458 Winchester Magnum case takes large rifle primers.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.27
+ramp_top = 5.59
+groove_diameter = 12.07
+ramp_angle = 35
+groove_width = 0.94
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iii/416-taylor-mag-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

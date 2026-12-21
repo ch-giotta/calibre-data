@@ -1,0 +1,61 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas (p. 122) prints its own rim,
+# base, mouth, case length and bullet, within 0.06 mm of these.
+# The .22 Dasher necked up to 6 mm: a short BR case with an improved body and shoulder, for about
+# the ballistics of the .22-250 (atlas p. 122; COTW 18 p. 282).
+name = "6 mm Dasher"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 122.
+profile = "spitzer"
+aliases = ["6mm dasher"]
+
+origin = "US"
+origin_sources = [
+  "book:krcma p. 122",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-mm-dasher-230405-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.01
+base = 11.96
+shoulder = 11.65
+shoulder_at = 30.37
+neck_at = 33.2
+neck_base = 6.9
+# Half the cone angle alpha on the C.I.P. sheet (80°).
+shoulder_angle = 40.0
+neck = 6.88
+case_length = 39.24
+overall_length = 60.0
+bullet = 6.18
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-mm-dasher-230405-en.pdf",
+]
+
+[introduced]
+unknown = "A wildcat, announced early in 1998 by Al Ashton and Dan Dowling (COTW 18); the year it became a factory round was not found. C.I.P. dates its sheet 9 May 2023."
+sources = [
+  "book:cotw-18 p. 282",
+  "book:krcma p. 122",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-mm-dasher-230405-en.pdf",
+]
+
+[primer]
+# Not checked: the 6 mm BR Norma case it is made from takes small rifle primers.
+size = "small-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.37
+ramp_top = 3.85
+groove_diameter = 10.39
+ramp_angle = 36
+groove_width = 1.4
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/6-mm-dasher-230405-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

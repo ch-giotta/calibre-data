@@ -1,8 +1,10 @@
 # Measurements from the C.I.P. sheet «6mm Flobert à balle» (maximum cartridge); the atlas prints its
 # rim, base, mouth, case length and bullet.
 # Flobert's original rimfire round of the mid-19th century, without powder: the priming drives the
-# bullet (atlas p. 63). C.I.P.'s «6mm Flobert à balle DC» (the 6 mm Bosquette) has the same maximum
-# cartridge (atlas p. 63).
+# bullet (atlas p. 63). C.I.P.'s «6mm Flobert à balle DC» (the 6 mm Bosquette, with a brass
+# reinforcement over the lower three fifths of its copper case) has the same maximum cartridge on its
+# sheet (https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page8.pdf), so its names are aliases
+# here (atlas p. 63).
 name = "6 mm Flobert à balle"
 # Guns: book:krcma p. 63 (short and long saloon guns).
 guns = ["handgun", "rifle"]
@@ -11,7 +13,13 @@ kind = "rimfire"
 # sheet's length (12.70 mm) is the conical one's, which a ball would not fill: drawn round, as the
 # .22 BB Cap.
 profile = "round"
-aliases = ["6 mm flobert with bullet", "6 mm gaulois salon"]
+aliases = [
+  "6 mm flobert with bullet",
+  "6 mm gaulois salon",
+  "6 mm flobert à balle dc",
+  "6 mm flobert bullet double case",
+  "6 mm bosquette",
+]
 
 origin = "FR"
 origin_sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/tabvcal-en-page7.pdf"]

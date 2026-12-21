@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Czech round for silhouette and field-pistol shooting, on the 7.62x39 mm case (atlas p. 317).
+name = ".260 PICRA"
+guns = ["handgun"]
+kind = "rimless"
+# Nose: atlas photo, p. 317.
+profile = "spitzer"
+aliases = ["260 picra"]
+
+origin = "CZ"
+origin_sources = [
+  "book:krcma p. 317",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page38.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 11.35
+base = 11.25
+shoulder = 10.96
+shoulder_at = 31.0
+neck_at = 33.0
+neck_base = 7.5
+# Half the cone angle alpha on the C.I.P. sheet (81°43'09").
+shoulder_angle = 40.9
+neck = 7.5
+case_length = 38.5
+overall_length = 62.0
+bullet = 6.71
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page38.pdf",
+  "book:krcma p. 317",
+]
+
+[introduced]
+# The atlas has it developed in 1998; C.I.P. dates its sheet 15 March 1999.
+year = 1999
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page38.pdf"]
+
+[primer]
+# Not checked: the 7.62x39 mm case takes large rifle primers.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.5
+ramp_top = 3.2
+groove_diameter = 9.56
+ramp_angle = 50.4
+groove_width = 1.0
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page38.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

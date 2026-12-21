@@ -86,10 +86,11 @@ differ_by = ["rim", "length", "load"]
 calibres = [".45 ACP", ".45 Auto Rim", ".45 HP", ".450 SMC"]
 
 [[group]]
-# The 6x50 mm R Scheiring is the 5.6x50 mm R Magnum necked up (atlas p. 128).
+# The 6x50 mm R Scheiring is the 5.6x50 mm R Magnum necked up (atlas p. 128); the 6.5x50 mm R has its
+# rim and base on the C.I.P. sheets.
 name = "5.6x50 mm Magnum"
 differ_by = ["rim", "bore"]
-calibres = ["5.6x50 mm Magnum", "5.6x50 mm R Magnum", "6x50 mm R Scheiring"]
+calibres = ["5.6x50 mm Magnum", "5.6x50 mm R Magnum", "6x50 mm R Scheiring", "6.5x50 mm R"]
 
 [[group]]
 name = "5.6x57 mm"
@@ -107,14 +108,16 @@ differ_by = ["rim"]
 calibres = ["6.5x68 mm", "6.5x68 mm R"]
 
 [[group]]
+# C.I.P. gives the 8x60 mm R the 8.09 mm bullet of the old J bore, the others 8.22 mm.
 name = "8x60 mm S"
-differ_by = ["rim"]
-calibres = ["8x60 mm S", "8x60 mm RS"]
+differ_by = ["rim", "bore"]
+calibres = ["8x60 mm S", "8x60 mm RS", "8x60 mm R"]
 
 [[group]]
+# C.I.P. gives the 8x65 mm R the 8.09 mm bullet of the old J bore, the others 8.22 mm.
 name = "8x64 mm S"
-differ_by = ["rim", "length"]
-calibres = ["8x64 mm S", "8x65 mm RS"]
+differ_by = ["rim", "length", "bore"]
+calibres = ["8x64 mm S", "8x65 mm RS", "8x65 mm R"]
 
 [[group]]
 name = "9x57 mm"
@@ -148,6 +151,32 @@ calibres = ["8.5x63 mm R", "8.5x63 mm"]
 name = ".240 Magnum"
 differ_by = ["rim"]
 calibres = [".240 Magnum Flanged", ".240 Belted Rimless Nitro Express"]
+
+[[group]]
+# Holland & Holland's belted and flanged 7 mm magnums, both of 1911 (COTW 18 p. 581).
+name = ".275 H&H Magnum"
+differ_by = ["rim", "bore"]
+calibres = [".275 H&H Magnum", "7 mm Magnum Flanged H&H"]
+
+[[group]]
+# Holland & Holland's belted and flanged .300 magnums, both of 1925 (COTW 18 p. 583); on the C.I.P.
+# sheets the flanged case is 2.3 mm longer.
+name = ".300 H&H Magnum"
+differ_by = ["rim", "length"]
+calibres = [".300 H&H Magnum", ".30 Super Flanged H&H"]
+
+[[group]]
+# C.I.P. gives Jeffery's version a wider neck and bullet (13.05 and 12.39 mm against 12.88 and
+# 12.27); the atlas (p. 473) says loads of the two were once taken as interchangeable.
+name = ".475 No. 2 Nitro Express"
+differ_by = ["bore"]
+calibres = [".475 No. 2 Nitro Express", ".475 No. 2 Nitro Express Jeffery"]
+
+[[group]]
+# The atlas (p. 197): the M89 is the Guedes case with a neck 4 mm shorter; both rounds are as long.
+name = "8x60 mm R Guedes"
+differ_by = ["bore", "length"]
+calibres = ["8x60 mm R Guedes", "8x56 mm R Kropatschek"]
 
 [[group]]
 # The .303 British case shortened, for France (atlas p. 346).
@@ -333,10 +362,11 @@ differ_by = ["length"]
 calibres = [".300 Rook", ".300 Sherwood"]
 
 [[group]]
-# COTW 18 p. 587: the .400/350 is the .400 Purdey case necked down.
+# COTW 18 p. 587: the .400/350 is the .400 Purdey case necked down, and the .350 Rigby No. 2 the
+# .400/350 case with a lighter bullet at a somewhat higher velocity.
 name = ".400 Purdey"
-differ_by = ["bore", "length"]
-calibres = [".400 Purdey", ".400/350 Nitro Express"]
+differ_by = ["bore", "length", "load"]
+calibres = [".400 Purdey", ".400/350 Nitro Express", ".350 Rigby No. 2"]
 
 [[group]]
 name = ".577/500 Nitro Express"
@@ -436,10 +466,11 @@ differ_by = ["rim"]
 calibres = [".30-40 Krag", ".30 USA Rimless"]
 
 [[group]]
-# COTW 18 p. 197: the .30-06 is the .30-03 with a shorter neck.
+# COTW 18 p. 197: the .30-06 is the .30-03 with a shorter neck. The atlas (p. 336): the .30-06
+# Court Cartry is the .30-06 shortened (case 60.80 mm on its C.I.P. sheet).
 name = ".30-03 Springfield"
 differ_by = ["length"]
-calibres = [".30-03 Springfield", ".30-06 Springfield"]
+calibres = [".30-03 Springfield", ".30-06 Springfield", ".30-06 Court Cartry"]
 
 [[group]]
 # COTW 18 p. 209: the .35 Newton is the .30 Newton necked up.
@@ -571,10 +602,11 @@ differ_by = ["length"]
 calibres = [".300 AAC Blackout", "7.62x40 mm WT", ".300 HAM'R"]
 
 [[group]]
-# COTW 18 p. 656: the .22 LR case with a .21 bullet.
+# COTW 18 p. 656: the .22 LR case with a .21 bullet. The .22 Extra LR has a case 2.2 mm longer (atlas
+# p. 81; C.I.P. sheets) and fires in .22 LR guns (COTW 18 p. 659).
 name = ".22 LR"
-differ_by = ["bore"]
-calibres = [".22 LR", ".21 Sharp"]
+differ_by = ["bore", "length"]
+calibres = [".22 LR", ".21 Sharp", ".22 Extra LR"]
 
 [[group]]
 # COTW 18 pp. 657 and 660: smokeless-only rounds for the Winchester 1903 and the Remington Model 16
@@ -590,6 +622,12 @@ calibres = [".22 Winchester Automatic", ".22 Remington Automatic"]
 name = ".22 BB Cap"
 differ_by = ["bore", "length", "seating"]
 calibres = [".22 BB Cap", ".22 CB Cap", "5.6 mm Flobert à balle", "6 mm Flobert à balle", "6 mm ME Flobert Court"]
+
+[[group]]
+# C.I.P. 4 mm Randz. court and long: case 6.60 against 8.50 mm (atlas p. 59).
+name = "4 mm Randz."
+differ_by = ["length"]
+calibres = ["4 mm Randz. Court", "4 mm Randz. Long"]
 
 [[group]]
 # COTW 18 p. 661: the short one fires in .25 Stevens rifles.

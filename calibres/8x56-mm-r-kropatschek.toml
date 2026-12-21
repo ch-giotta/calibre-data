@@ -1,0 +1,66 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Portugal's infantry round of 1889: the 8x60 mm R Guedes case with a neck 4 mm shorter and the
+# bullet seated 4 mm less deep, so both rounds are as long (atlas p. 197).
+name = "8x56 mm R Kropatschek"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 197; the atlas describes a cylindrical bullet with a round point.
+profile = "round"
+aliases = [
+  "8x56 r m89 port. krop.",
+  "8x56 m 89 port. krop.",
+  "8 mm kropatschek short",
+  "8 mm kropatschek mod. 2",
+  "8 mm kropatschek portuguese",
+  "8.2x56.2 r",
+]
+
+origin = "PT"
+origin_sources = [
+  "book:krcma p. 197",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/8-x-56-r-m89-p-k-220214-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 15.9
+base = 13.85
+shoulder = 12.0
+shoulder_at = 38.65
+neck_at = 44.25
+neck_base = 9.0
+# Half the cone angle alpha on the C.I.P. sheet (29°59'25").
+shoulder_angle = 15.0
+neck = 9.0
+case_length = 56.0
+overall_length = 81.0
+bullet = 8.2
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/8-x-56-r-m89-p-k-220214-en.pdf",
+  "book:krcma p. 197",
+]
+
+[introduced]
+# COTW 18 (p. 557) has the 60 mm Kropatschek round adopted in 1896 and shortened to 56 mm later; the
+# atlas's 1889 is the earlier year and is kept.
+year = 1889
+sources = ["book:krcma p. 197"]
+
+[primer]
+# Not checked: the 8x60 mm R Guedes case it is made from takes the .254 in. Berdan Nitro primer
+# (headstamp photos).
+size = "berdan-nitro"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 2.0
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/8-x-56-r-m89-p-k-220214-en.pdf"]
+
+[bullet]
+# The atlas: a lead core in a jacket of cupronickel or of cupronickel-plated steel.
+type = "jacketed"
+jacket = "cupronickel"
+sources = ["book:krcma p. 197"]

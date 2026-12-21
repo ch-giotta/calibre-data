@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas (p. 421) prints its own rim,
+# base, mouth, case length and bullet, within 0.28 mm of these.
+# A long-range round between the .416 Barrett and the .408 CheyTac (atlas p. 421).
+name = ".416 TYR"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 421.
+profile = "spitzer"
+aliases = ["416 tyr", "10.6x80"]
+
+# The C.I.P. sheet names TR, likelier its maker's state. The atlas names only its designer, the
+# Austrian Horst Grillmayer.
+origin_candidates = ["TR", "AT"]
+origin_sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-tyr-en.pdf",
+  "book:krcma p. 421",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 17.78
+base = 17.78
+shoulder = 16.8
+shoulder_at = 64.06
+neck_at = 69.0
+neck_base = 11.55
+# Half the cone angle alpha on the C.I.P. sheet (56°).
+shoulder_angle = 28.0
+neck = 11.55
+case_length = 80.3
+overall_length = 118.5
+bullet = 10.57
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-tyr-en.pdf",
+]
+
+[introduced]
+year = 2006
+sources = ["book:krcma p. 421"]
+
+[primer]
+# Not checked: no source names it; large rifle, as on the .408 CheyTac.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 2.0
+ramp_top = 5.31
+groove_diameter = 15.0
+ramp_angle = 45
+groove_width = 1.92
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/416-tyr-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

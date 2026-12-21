@@ -1,0 +1,64 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Holland & Holland's rimmed .300 H&H Magnum, for double rifles, loaded a little lighter (atlas
+# p. 334; COTW 18 p. 583).
+name = ".30 Super Flanged H&H"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 334.
+profile = "round"
+aliases = [
+  "30 super fl. h&h",
+  "300 fl. n.e.",
+  "30 flanged magnum",
+  "30 holland & holland flanged",
+  "300 h&h magnum flanged",
+]
+
+origin = "GB"
+origin_sources = [
+  "book:krcma p. 334",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/30-super-fi-h-h-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 14.53
+base = 13.13
+shoulder = 11.43
+shoulder_at = 55.63
+neck_at = 65.15
+neck_base = 8.59
+# Half the cone angle alpha on the C.I.P. sheet (16°58'03").
+shoulder_angle = 8.5
+neck = 8.59
+case_length = 74.68
+overall_length = 93.73
+bullet = 7.82
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/30-super-fi-h-h-en.pdf",
+  "book:krcma p. 334",
+]
+
+[introduced]
+year = 1925
+sources = [
+  "book:krcma p. 334",
+  "book:cotw-18 p. 583",
+]
+
+[primer]
+# Not checked: COTW's table gives only the belted twin a primer, a .217 in. Berdan one (the large
+# size).
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.52
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/30-super-fi-h-h-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

@@ -1,0 +1,63 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth and
+# bullet, and a case of 63.30 mm.
+# The .30-06 Springfield fired in a chamber with a straighter body and a steeper shoulder (atlas
+# p. 337; COTW 18 p. 312).
+name = ".30-06 Ackley Improved"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 337.
+profile = "spitzer"
+aliases = ["30-06 ai", "30-06 ackley"]
+
+origin = "US"
+origin_sources = [
+  "book:krcma p. 337",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-06-ackley-improved-en.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.01
+base = 11.96
+shoulder = 11.52
+shoulder_at = 51.58
+neck_at = 53.3
+neck_base = 8.63
+# Half the cone angle alpha on the C.I.P. sheet (80°).
+shoulder_angle = 40.0
+neck = 8.63
+case_length = 63.35
+cite.case_length = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-06-ackley-improved-en.pdf"]
+overall_length = 84.84
+bullet = 7.85
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-06-ackley-improved-en.pdf",
+  "book:krcma p. 337",
+]
+
+[introduced]
+unknown = "A wildcat of 1944 (atlas); the year it became a factory round was not found. C.I.P. dates its sheet 20 May 2014."
+sources = [
+  "book:krcma p. 337",
+  "book:cotw-18 p. 312",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-06-ackley-improved-en.pdf",
+]
+
+[primer]
+# Not checked: the .30-06 Springfield case takes large rifle primers.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.24
+ramp_top = 3.16
+groove_diameter = 10.39
+ramp_angle = 36
+groove_width = 0.84
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/30-06-ackley-improved-en.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

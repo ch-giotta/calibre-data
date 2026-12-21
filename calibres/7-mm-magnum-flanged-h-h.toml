@@ -1,0 +1,68 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Holland & Holland's rimmed version of the .275 H&H Magnum, for its double rifles (atlas p. 152;
+# COTW 18 p. 581).
+name = "7 mm Magnum Flanged H&H"
+guns = ["rifle"]
+kind = "rimmed"
+# Nose: atlas photo, p. 152.
+profile = "spitzer"
+aliases = [
+  "7 mm mag. fl. h&h",
+  "7 mm holland & holland rimmed",
+  "7 mm holland & holland flanged",
+  "7 mm rimmed magnum (hh)",
+  "275 flanged magnum",
+  "275 h&h flanged",
+]
+
+origin = "GB"
+origin_sources = [
+  "book:krcma p. 152",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page23.pdf",
+]
+# The atlas: it never caught on, and production ended before the Second World War. COTW 18 (p. 581)
+# still finds both H&H 7 mm magnums on Holland's list; obsolete, as the belted twin.
+obsolete = true
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.95
+base = 11.68
+shoulder = 10.29
+shoulder_at = 49.53
+neck_at = 54.61
+neck_base = 8.08
+# Half the cone angle alpha on the C.I.P. sheet (24°31'59").
+shoulder_angle = 12.3
+neck = 8.08
+case_length = 63.5
+overall_length = 82.8
+bullet = 7.21
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page23.pdf",
+  "book:krcma p. 152",
+]
+
+[introduced]
+year = 1911
+sources = [
+  "book:krcma p. 152",
+  "book:cotw-18 p. 581",
+]
+
+[primer]
+# Not checked: COTW's table gives only the belted twin a primer, a .217 in. Berdan one (the large
+# size).
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.09
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-ii/tabiical-en-page23.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

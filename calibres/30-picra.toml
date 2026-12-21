@@ -1,0 +1,57 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# Czech round for metal-silhouette and field-pistol shooting: the .357 Magnum case necked down to
+# 7.82 mm (atlas p. 330).
+# The sheet's chamber has its shoulder much further forward than its cartridge (L2 28.98, alpha
+# 18°52'05"); the file takes the cartridge's.
+name = ".30 PICRA"
+guns = ["handgun"]
+kind = "rimmed"
+# Nose: atlas photo, p. 330.
+profile = "spitzer"
+aliases = ["30 picra"]
+
+origin = "CZ"
+origin_sources = [
+  "book:krcma p. 330",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page39.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 11.18
+base = 9.6
+shoulder = 9.57
+shoulder_at = 25.72
+neck_at = 27.03
+neck_base = 8.47
+# Half the cone angle alpha on the C.I.P. sheet (45°33').
+shoulder_angle = 22.8
+neck = 8.47
+case_length = 32.8
+overall_length = 56.0
+bullet = 7.82
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page39.pdf",
+  "book:krcma p. 330",
+]
+
+[introduced]
+# The atlas has it developed in 1997; C.I.P. dates its sheet 20 April 1999.
+year = 1999
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page39.pdf"]
+
+[primer]
+# Not checked: the .357 Magnum takes small pistol primers.
+size = "small-pistol"
+sources = []
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.5
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-iv/tabivcal-en-page39.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

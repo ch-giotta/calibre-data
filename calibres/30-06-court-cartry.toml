@@ -1,0 +1,58 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base, mouth,
+# case length and bullet.
+# The .30-06 Springfield shortened, for France, where military calibres were banned for sport and
+# hunting after the Second World War (atlas p. 336).
+name = ".30-06 Court Cartry"
+guns = ["rifle"]
+kind = "rimless"
+# Nose: atlas photo, p. 336.
+profile = "spitzer"
+aliases = ["30-06 court"]
+
+origin = "FR"
+origin_sources = [
+  "book:krcma p. 336",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page110.pdf",
+]
+# Not counted on gun marketplaces yet (see Rare in docs/format.md); marked rare meanwhile.
+rare = true
+
+[mm]
+rim = 12.01
+base = 11.96
+shoulder = 11.2
+shoulder_at = 49.49
+neck_at = 53.56
+neck_base = 8.63
+# Half the cone angle alpha on the C.I.P. sheet (35°02'39").
+shoulder_angle = 17.5
+neck = 8.63
+case_length = 60.8
+overall_length = 82.3
+bullet = 7.85
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page110.pdf",
+  "book:krcma p. 336",
+]
+
+[introduced]
+unknown = "The atlas: made and used in France after the Second World War; it gives no year."
+sources = ["book:krcma p. 336"]
+
+[primer]
+# Not checked: the .30-06 Springfield case takes large rifle primers.
+size = "large-rifle"
+sources = []
+
+[case_head]
+# R and the extractor groove on the C.I.P. sheet.
+rim_thickness = 1.24
+ramp_top = 3.16
+groove_diameter = 10.39
+ramp_angle = 36
+groove_width = 0.84
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-i/tabical-en-page110.pdf"]
+
+[bullet]
+type = "jacketed"
+sources = []

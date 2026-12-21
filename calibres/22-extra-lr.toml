@@ -1,0 +1,52 @@
+# Measurements from the C.I.P. sheet (maximum cartridge); the atlas prints its rim, base and case
+# length, and 5.72 mm for mouth and bullet.
+# A hyper-velocity .22 LR with a longer case and a lighter hollow-point bullet, such as CCI's
+# Stinger (atlas p. 81; COTW 18 p. 658).
+name = ".22 Extra LR"
+# Guns: book:cotw-18 p. 659 (fired in rifles and handguns).
+guns = ["rifle", "handgun"]
+kind = "rimfire"
+# Nose: atlas photo, p. 81 (a hollow point with a flat tip).
+profile = "flat"
+aliases = ["22 extra l.r.", "22 extra long rifle", "22 stinger"]
+
+origin = "US"
+origin_sources = [
+  "book:krcma p. 81",
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-extra-lr-en.pdf",
+]
+# No gun is sold in this calibre (it fires in .22 LR guns), so it has no listings of its own on gun
+# marketplaces (see Rare in docs/format.md); marked rare, and a photo of one matches the .22 LR first.
+rare = true
+
+[mm]
+rim = 7.06
+base = 5.74
+neck = 5.74
+cite.neck = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-extra-lr-en.pdf"]
+case_length = 17.78
+overall_length = 25.4
+bullet = 5.73
+cite.bullet = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-extra-lr-en.pdf"]
+sources = [
+  "https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-extra-lr-en.pdf",
+  "book:krcma p. 81",
+]
+
+[introduced]
+# COTW 18: CCI's Stinger, the first of them, came early in 1977; the atlas has the 1970s and 1980s.
+year = 1977
+sources = [
+  "book:cotw-18 p. 658",
+  "book:krcma p. 81",
+]
+
+[case_head]
+# R on the C.I.P. sheet.
+rim_thickness = 1.09
+sources = ["https://bobp.cip-bobp.org/uploads/tdcc/tab-v/22-extra-lr-en.pdf"]
+
+[bullet]
+# The atlas: a 2.07 g hollow point.
+type = "hollowpoint"
+sources = ["book:krcma p. 81", "book:cotw-18 p. 658"]
